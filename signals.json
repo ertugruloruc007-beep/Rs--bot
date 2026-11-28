@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "NEARUSDT",
-   "d": -1,
-   "entry": 2.93,
-   "t0": 1795886726699
-  }
- ],
+ "signals": [],
  "sent": {
   "DOGEUSDT|low": 1795873240186,
   "ETHUSDT|low": 1795873539867,
@@ -17,13 +10,12 @@
   "SOLUSDT|low": 1795873240186,
   "ZECUSDT|low": 1795872928904,
   "NEARUSDT|low": 1795886726699,
-  "PEPEUSDT|low": 1795872329630,
   "UNIUSDT|low": 1795873240186,
   "WLFIUSDT|low": 1795885835871
  },
  "stats": {
-  "n": 311,
+  "n": 312,
   "win": 140,
-  "sum": 106.04198332749236
+  "sum": 105.63242701349918
  }
 }
