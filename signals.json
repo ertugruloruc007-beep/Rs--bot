@@ -60,6 +60,12 @@
    "d": -1,
    "entry": 0.9345,
    "t0": 1795873539867
+  },
+  {
+   "sym": "PORTALUSDT",
+   "d": -1,
+   "entry": 0.01481,
+   "t0": 1795877438017
   }
  ],
  "sent": {
@@ -67,7 +73,7 @@
   "HYPEUSDT|low": 1795862438494,
   "ETHUSDT|low": 1795873539867,
   "XRPUSDT|low": 1795873539867,
-  "PORTALUSDT|low": 1795870527058,
+  "PORTALUSDT|low": 1795877438017,
   "BTCUSDT|low": 1795873240186,
   "SOLUSDT|low": 1795873240186,
   "ZECUSDT|low": 1795872928904,
