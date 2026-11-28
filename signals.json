@@ -54,13 +54,25 @@
    "d": -1,
    "entry": 0.05629,
    "t0": 1795873240186
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1639.31,
+   "t0": 1795873539867
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": -1,
+   "entry": 0.9345,
+   "t0": 1795873539867
   }
  ],
  "sent": {
   "DOGEUSDT|low": 1795873240186,
   "HYPEUSDT|low": 1795862438494,
-  "ETHUSDT|low": 1795863931443,
-  "XRPUSDT|low": 1795863931443,
+  "ETHUSDT|low": 1795873539867,
+  "XRPUSDT|low": 1795873539867,
   "PORTALUSDT|low": 1795870527058,
   "BTCUSDT|low": 1795873240186,
   "SOLUSDT|low": 1795873240186,
