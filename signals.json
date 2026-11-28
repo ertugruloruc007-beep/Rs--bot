@@ -2,8 +2,7 @@
  "version": 2,
  "signals": [],
  "sent": {
-  "NEARUSDT|low": 1795886726699,
-  "WLFIUSDT|low": 1795885835871
+  "NEARUSDT|low": 1795886726699
  },
  "stats": {
   "n": 312,
