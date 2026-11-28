@@ -1,9 +1,7 @@
 {
  "version": 2,
  "signals": [],
- "sent": {
-  "NEARUSDT|low": 1795886726699
- },
+ "sent": {},
  "stats": {
   "n": 312,
   "win": 140,
