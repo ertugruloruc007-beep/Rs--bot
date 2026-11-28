@@ -30,19 +30,44 @@
    "d": -1,
    "entry": 715.67,
    "t0": 1795872928904
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": -1,
+   "entry": 59076.35,
+   "t0": 1795873240186
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 70.31,
+   "t0": 1795873240186
+  },
+  {
+   "sym": "UNIUSDT",
+   "d": -1,
+   "entry": 4.642,
+   "t0": 1795873240186
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": -1,
+   "entry": 0.05629,
+   "t0": 1795873240186
   }
  ],
  "sent": {
-  "DOGEUSDT|low": 1795863037761,
+  "DOGEUSDT|low": 1795873240186,
   "HYPEUSDT|low": 1795862438494,
   "ETHUSDT|low": 1795863931443,
   "XRPUSDT|low": 1795863931443,
   "PORTALUSDT|low": 1795870527058,
-  "BTCUSDT|low": 1795861528625,
-  "SOLUSDT|low": 1795863037761,
+  "BTCUSDT|low": 1795873240186,
+  "SOLUSDT|low": 1795873240186,
   "ZECUSDT|low": 1795872928904,
   "NEARUSDT|low": 1795871141761,
-  "PEPEUSDT|low": 1795872329630
+  "PEPEUSDT|low": 1795872329630,
+  "UNIUSDT|low": 1795873240186
  },
  "stats": {
   "n": 297,
