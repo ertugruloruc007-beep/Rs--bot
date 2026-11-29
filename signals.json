@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 754.9,
-   "t0": 1795976134874
-  },
-  {
    "sym": "BTCUSDT",
    "d": 0,
    "entry": 60753.27,
