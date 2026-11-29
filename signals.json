@@ -1,7 +1,16 @@
 {
  "version": 2,
- "signals": [],
- "sent": {},
+ "signals": [
+  {
+   "sym": "WLFIUSDT",
+   "d": -1,
+   "entry": 0.0153,
+   "t0": 1795913135603
+  }
+ ],
+ "sent": {
+  "WLFIUSDT|low": 1795913135603
+ },
  "stats": {
   "n": 312,
   "win": 140,
