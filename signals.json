@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "SOXLBUSDT",
-   "d": 0,
-   "entry": 38.86,
-   "t0": 1795980649531
-  }
- ],
+ "signals": [],
  "sent": {
   "BTCUSDT|high": 1795977046464,
   "SOLUSDT|high": 1795969848266,
