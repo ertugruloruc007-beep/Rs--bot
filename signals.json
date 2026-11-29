@@ -1,10 +1,46 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": -1,
+   "entry": 58706.86,
+   "t0": 1795940726606
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1622.36,
+   "t0": 1795940726606
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": -1,
+   "entry": 702.19,
+   "t0": 1795940726606
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": -1,
+   "entry": 0.9213,
+   "t0": 1795940726606
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": -1,
+   "entry": 546.78,
+   "t0": 1795940726606
+  }
+ ],
  "sent": {
   "ZECUSDT|high": 1795921528188,
   "BTCUSDT|high": 1795931594829,
-  "HYPEUSDT|high": 1795932055772
+  "HYPEUSDT|high": 1795932055772,
+  "BTCUSDT|low": 1795940726606,
+  "ETHUSDT|low": 1795940726606,
+  "ZECUSDT|low": 1795940726606,
+  "XRPUSDT|low": 1795940726606,
+  "BNBUSDT|low": 1795940726606
  },
  "stats": {
   "n": 316,
