@@ -18,13 +18,19 @@
    "d": 0,
    "entry": 38.56,
    "t0": 1795971331711
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 754.9,
+   "t0": 1795976134874
   }
  ],
  "sent": {
   "BTCUSDT|high": 1795958726299,
   "ETHUSDT|high": 1795963534390,
   "SOLUSDT|high": 1795969848266,
-  "ZECUSDT|high": 1795966527418,
+  "ZECUSDT|high": 1795976134874,
   "XRPUSDT|high": 1795970434091,
   "BNBUSDT|high": 1795958726299,
   "NEARUSDT|high": 1795958726299,
