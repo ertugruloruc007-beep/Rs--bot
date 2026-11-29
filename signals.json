@@ -30,6 +30,12 @@
    "d": 0,
    "entry": 0.9467,
    "t0": 1795970434091
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 0,
+   "entry": 38.56,
+   "t0": 1795971331711
   }
  ],
  "sent": {
@@ -41,7 +47,7 @@
   "BNBUSDT|high": 1795958726299,
   "NEARUSDT|high": 1795958726299,
   "HYPEUSDT|high": 1795962926288,
-  "SOXLBUSDT|high": 1795966527418
+  "SOXLBUSDT|high": 1795971331711
  },
  "stats": {
   "n": 332,
