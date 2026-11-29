@@ -1,8 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "d": -1,
+   "entry": 732.1,
+   "t0": 1795921528188
+  }
+ ],
  "sent": {
-  "WLFIUSDT|low": 1795913135603
+  "WLFIUSDT|low": 1795913135603,
+  "ZECUSDT|high": 1795921528188
  },
  "stats": {
   "n": 313,
