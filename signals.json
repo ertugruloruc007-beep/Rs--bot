@@ -60,6 +60,12 @@
    "d": 0,
    "entry": 64.07,
    "t0": 1795962926288
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 0,
+   "entry": 1662.35,
+   "t0": 1795963534390
   }
  ],
  "sent": {
@@ -67,7 +73,7 @@
   "NEARUSDT|low": 1795945541008,
   "HYPEUSDT|low": 1795947634535,
   "BTCUSDT|high": 1795958726299,
-  "ETHUSDT|high": 1795958726299,
+  "ETHUSDT|high": 1795963534390,
   "SOLUSDT|high": 1795958726299,
   "ZECUSDT|high": 1795958726299,
   "XRPUSDT|high": 1795962926288,
