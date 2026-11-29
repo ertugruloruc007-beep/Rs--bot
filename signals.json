@@ -6,12 +6,19 @@
    "d": -1,
    "entry": 59612.01,
    "t0": 1795931594829
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 63.47,
+   "t0": 1795932055772
   }
  ],
  "sent": {
   "WLFIUSDT|low": 1795913135603,
   "ZECUSDT|high": 1795921528188,
-  "BTCUSDT|high": 1795931594829
+  "BTCUSDT|high": 1795931594829,
+  "HYPEUSDT|high": 1795932055772
  },
  "stats": {
   "n": 314,
