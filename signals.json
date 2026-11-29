@@ -1,21 +1,14 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "HYPEUSDT",
-   "d": -1,
-   "entry": 63.47,
-   "t0": 1795932055772
-  }
- ],
+ "signals": [],
  "sent": {
   "ZECUSDT|high": 1795921528188,
   "BTCUSDT|high": 1795931594829,
   "HYPEUSDT|high": 1795932055772
  },
  "stats": {
-  "n": 315,
-  "win": 142,
-  "sum": 98.33769738733412
+  "n": 316,
+  "win": 143,
+  "sum": 99.3618032641263
  }
 }
