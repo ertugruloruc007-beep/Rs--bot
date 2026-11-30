@@ -12,13 +12,27 @@
    "d": -1,
    "entry": 545.32,
    "t0": 1796069438621
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": -1,
+   "entry": 0.295,
+   "t0": 1796072455745
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": -1,
+   "entry": 137.78,
+   "t0": 1796072455745
   }
  ],
  "sent": {
   "BTCUSDT|low": 1796067478644,
   "HYPEUSDT|low": 1796052649104,
   "WLFIUSDT|low": 1796052649104,
-  "BNBUSDT|low": 1796069438621
+  "BNBUSDT|low": 1796069438621,
+  "TRXUSDT|low": 1796072455745,
+  "SPCXBUSDT|high": 1796072455745
  },
  "stats": {
   "n": 346,
