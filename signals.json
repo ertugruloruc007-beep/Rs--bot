@@ -36,15 +36,27 @@
    "d": -1,
    "entry": 58893.22,
    "t0": 1796048135741
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 63.83,
+   "t0": 1796052649104
+  },
+  {
+   "sym": "WLFIUSDT",
+   "d": -1,
+   "entry": 0.0125,
+   "t0": 1796052649104
   }
  ],
  "sent": {
   "BTCUSDT|low": 1796048135741,
   "TRXUSDT|low": 1796046635588,
   "DOGEUSDT|high": 1796036129179,
-  "HYPEUSDT|low": 1796046635588,
+  "HYPEUSDT|low": 1796052649104,
   "NVDABUSDT|low": 1796040063978,
-  "WLFIUSDT|low": 1796046635588,
+  "WLFIUSDT|low": 1796052649104,
   "ETHUSDT|low": 1796047528353,
   "SOLUSDT|low": 1796047554129
  },
