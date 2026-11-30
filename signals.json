@@ -30,6 +30,12 @@
    "d": -1,
    "entry": 3.067,
    "t0": 1796077240202
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": -1,
+   "entry": 0.05912,
+   "t0": 1796079929196
   }
  ],
  "sent": {
@@ -41,7 +47,8 @@
   "HYPEUSDT|high": 1796076936306,
   "PEPEUSDT|high": 1796076936306,
   "SOLUSDT|high": 1796077240202,
-  "NEARUSDT|high": 1796077240202
+  "NEARUSDT|high": 1796077240202,
+  "DOGEUSDT|high": 1796079929196
  },
  "stats": {
   "n": 350,
