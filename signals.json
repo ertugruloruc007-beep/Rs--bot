@@ -1,9 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.05846,
+   "t0": 1796036129179
+  }
+ ],
  "sent": {
   "BTCUSDT|low": 1796027131814,
-  "TRXUSDT|low": 1796028334584
+  "TRXUSDT|low": 1796028334584,
+  "DOGEUSDT|high": 1796036129179
  },
  "stats": {
   "n": 341,
