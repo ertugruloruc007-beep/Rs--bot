@@ -1,9 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": 0,
+   "entry": 59455.04,
+   "t0": 1796027131814
+  }
+ ],
  "sent": {
   "WLFIUSDT|low": 1796007331508,
-  "HYPEUSDT|high": 1796010928943
+  "HYPEUSDT|high": 1796010928943,
+  "BTCUSDT|low": 1796027131814
  },
  "stats": {
   "n": 341,
