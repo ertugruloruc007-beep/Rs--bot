@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.297,
-   "t0": 1796028334584
-  }
- ],
+ "signals": [],
  "sent": {
   "BTCUSDT|low": 1796027131814,
   "TRXUSDT|low": 1796028334584
