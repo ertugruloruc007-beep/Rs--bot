@@ -18,13 +18,20 @@
    "d": -1,
    "entry": 137.78,
    "t0": 1796072455745
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": -1,
+   "entry": 807.16,
+   "t0": 1796076641442
   }
  ],
  "sent": {
   "BTCUSDT|low": 1796067478644,
   "BNBUSDT|low": 1796069438621,
   "TRXUSDT|low": 1796072455745,
-  "SPCXBUSDT|high": 1796072455745
+  "SPCXBUSDT|high": 1796072455745,
+  "ZECUSDT|high": 1796076641442
  },
  "stats": {
   "n": 347,
