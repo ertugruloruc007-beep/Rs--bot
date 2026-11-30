@@ -30,6 +30,18 @@
    "d": -1,
    "entry": 3.56e-06,
    "t0": 1796076936306
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 72.1,
+   "t0": 1796077240202
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 3.067,
+   "t0": 1796077240202
   }
  ],
  "sent": {
@@ -39,7 +51,9 @@
   "SPCXBUSDT|high": 1796072455745,
   "ZECUSDT|high": 1796076641442,
   "HYPEUSDT|high": 1796076936306,
-  "PEPEUSDT|high": 1796076936306
+  "PEPEUSDT|high": 1796076936306,
+  "SOLUSDT|high": 1796077240202,
+  "NEARUSDT|high": 1796077240202
  },
  "stats": {
   "n": 348,
