@@ -1,8 +1,15 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": -1,
+   "entry": 58090.03,
+   "t0": 1796067478644
+  }
+ ],
  "sent": {
-  "BTCUSDT|low": 1796048135741,
+  "BTCUSDT|low": 1796067478644,
   "TRXUSDT|low": 1796046635588,
   "HYPEUSDT|low": 1796052649104,
   "WLFIUSDT|low": 1796052649104,
