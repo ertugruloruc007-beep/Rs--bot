@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "HYPEUSDT",
-   "d": 0,
-   "entry": 65.22,
-   "t0": 1796039730352
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 147.91,
