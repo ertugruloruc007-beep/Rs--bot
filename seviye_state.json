@@ -1,0 +1,72 @@
+{
+ "levels": {
+  "date": "2026-12-01",
+  "data": {
+   "BTCUSDT": [
+    60652.01,
+    57873.0
+   ],
+   "ETHUSDT": [
+    1691.27,
+    1618.21
+   ],
+   "ZECUSDT": [
+    849.85,
+    742.05
+   ],
+   "SOLUSDT": [
+    72.86,
+    70.16
+   ],
+   "NEARUSDT": [
+    3.142,
+    2.9
+   ],
+   "XRPUSDT": [
+    0.9502,
+    0.9222
+   ],
+   "BNBUSDT": [
+    561.25,
+    544.5
+   ],
+   "NVDABUSDT": [
+    153.51,
+    146.4
+   ],
+   "TRUMPUSDT": [
+    0.768,
+    0.685
+   ],
+   "HYPEUSDT": [
+    68.14,
+    63.58
+   ],
+   "PEPEUSDT": [
+    3.63e-06,
+    3.42e-06
+   ],
+   "SOXLBUSDT": [
+    41.44,
+    37.43
+   ],
+   "TRXUSDT": [
+    0.2989,
+    0.293
+   ],
+   "WLFIUSDT": [
+    0.0155,
+    0.0122
+   ]
+  }
+ },
+ "sent": {
+  "2026-12-01|BTCUSDT|yaklasiyor_zirve": 1796156614,
+  "2026-12-01|ETHUSDT|yaklasiyor_zirve": 1796156614,
+  "2026-12-01|SOLUSDT|kirdi_zirve": 1796156614,
+  "2026-12-01|XRPUSDT|kirdi_zirve": 1796156614,
+  "2026-12-01|BNBUSDT|kirdi_zirve": 1796156614,
+  "2026-12-01|HYPEUSDT|kirdi_zirve": 1796156614,
+  "2026-12-01|TRXUSDT|kirdi_dip": 1796156614
+ }
+}
