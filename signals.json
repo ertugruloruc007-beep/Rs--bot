@@ -84,6 +84,18 @@
    "d": 0,
    "entry": 0.015,
    "t0": 1796094060044
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 0,
+   "entry": 42.83,
+   "t0": 1796094329485
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": 0,
+   "entry": 139.11,
+   "t0": 1796094329485
   }
  ],
  "sent": {
@@ -99,7 +111,9 @@
   "BNBUSDT|high": 1796092247553,
   "UNIUSDT|high": 1796092837101,
   "NVDABUSDT|high": 1796093436699,
-  "XRPUSDT|high": 1796093492738
+  "XRPUSDT|high": 1796093492738,
+  "SOXLBUSDT|high": 1796094329485,
+  "SPCXBUSDT|high": 1796094329485
  },
  "stats": {
   "n": 360,
