@@ -12,6 +12,12 @@
    "d": 1,
    "entry": 3.356,
    "t0": 1796151035617
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 1,
+   "entry": 45.9,
+   "t0": 1796152839869
   }
  ],
  "sent": {
@@ -21,7 +27,8 @@
   "TRUMPUSDT|high": 1796136638193,
   "WLFIUSDT|high": 1796139050014,
   "ZECUSDT|high": 1796150440431,
-  "NEARUSDT|high": 1796151035617
+  "NEARUSDT|high": 1796151035617,
+  "SOXLBUSDT|high": 1796152839869
  },
  "stats": {
   "n": 387,
