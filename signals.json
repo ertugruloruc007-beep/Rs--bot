@@ -6,6 +6,12 @@
    "d": 1,
    "entry": 877.26,
    "t0": 1796150440431
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 3.356,
+   "t0": 1796151035617
   }
  ],
  "sent": {
@@ -15,7 +21,8 @@
   "DOGEUSDT|low": 1796135451634,
   "TRUMPUSDT|high": 1796136638193,
   "WLFIUSDT|high": 1796139050014,
-  "ZECUSDT|high": 1796150440431
+  "ZECUSDT|high": 1796150440431,
+  "NEARUSDT|high": 1796151035617
  },
  "stats": {
   "n": 387,
