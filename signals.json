@@ -24,10 +24,16 @@
    "d": 1,
    "entry": 159.25,
    "t0": 1796127042310
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 71.0,
+   "t0": 1796127337885
   }
  ],
  "sent": {
-  "HYPEUSDT|high": 1796123435205,
+  "HYPEUSDT|high": 1796127337885,
   "BTCUSDT|high": 1796121638176,
   "XRPUSDT|high": 1796118336129,
   "BNBUSDT|high": 1796116239235,
