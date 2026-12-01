@@ -6,6 +6,12 @@
    "d": 0,
    "entry": 3.125,
    "t0": 1796084136527
+  },
+  {
+   "sym": "WLFIUSDT",
+   "d": 0,
+   "entry": 0.014,
+   "t0": 1796090130352
   }
  ],
  "sent": {
@@ -18,7 +24,8 @@
   "SOLUSDT|high": 1796080845451,
   "NEARUSDT|high": 1796084136527,
   "DOGEUSDT|high": 1796079929196,
-  "ETHUSDT|high": 1796080239132
+  "ETHUSDT|high": 1796080239132,
+  "WLFIUSDT|high": 1796090130352
  },
  "stats": {
   "n": 360,
