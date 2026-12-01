@@ -12,6 +12,18 @@
    "d": 1,
    "entry": 3.56e-06,
    "t0": 1796133661424
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 60268.8,
+   "t0": 1796135451634
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.05856,
+   "t0": 1796135451634
   }
  ],
  "sent": {
@@ -22,7 +34,9 @@
   "NVDABUSDT|high": 1796127042310,
   "SOXLBUSDT|high": 1796124648179,
   "ENAUSDT|high": 1796129730739,
-  "PEPEUSDT|low": 1796133661424
+  "PEPEUSDT|low": 1796133661424,
+  "BTCUSDT|low": 1796135451634,
+  "DOGEUSDT|low": 1796135451634
  },
  "stats": {
   "n": 381,
