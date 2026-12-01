@@ -60,6 +60,12 @@
    "d": 0,
    "entry": 0.06047,
    "t0": 1796097929814
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 0,
+   "entry": 0.2874,
+   "t0": 1796100636301
   }
  ],
  "sent": {
@@ -77,7 +83,8 @@
   "NVDABUSDT|high": 1796093436699,
   "XRPUSDT|high": 1796097334326,
   "SOXLBUSDT|high": 1796094329485,
-  "SPCXBUSDT|high": 1796094329485
+  "SPCXBUSDT|high": 1796094329485,
+  "TRXUSDT|low": 1796100636301
  },
  "stats": {
   "n": 370,
