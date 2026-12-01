@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": 0,
-   "entry": 3.75e-06,
-   "t0": 1796095852581
-  },
-  {
    "sym": "BTCUSDT",
    "d": 0,
    "entry": 60517.97,
@@ -42,11 +36,17 @@
    "d": 0,
    "entry": 60696.74,
    "t0": 1796102435153
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 0,
+   "entry": 69.59,
+   "t0": 1796103328034
   }
  ],
  "sent": {
   "ZECUSDT|high": 1796092247553,
-  "HYPEUSDT|high": 1796097334326,
+  "HYPEUSDT|high": 1796103328034,
   "PEPEUSDT|high": 1796095852581,
   "SOLUSDT|high": 1796091633823,
   "NEARUSDT|high": 1796091334487,
