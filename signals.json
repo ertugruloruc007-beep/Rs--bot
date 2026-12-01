@@ -24,6 +24,12 @@
    "d": 1,
    "entry": 71.0,
    "t0": 1796127337885
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": 1,
+   "entry": 0.1111,
+   "t0": 1796129730739
   }
  ],
  "sent": {
@@ -32,7 +38,8 @@
   "XRPUSDT|high": 1796118336129,
   "BNBUSDT|high": 1796116239235,
   "NVDABUSDT|high": 1796127042310,
-  "SOXLBUSDT|high": 1796124648179
+  "SOXLBUSDT|high": 1796124648179,
+  "ENAUSDT|high": 1796129730739
  },
  "stats": {
   "n": 377,
