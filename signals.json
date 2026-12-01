@@ -24,6 +24,12 @@
    "d": 1,
    "entry": 0.05856,
    "t0": 1796135451634
+  },
+  {
+   "sym": "TRUMPUSDT",
+   "d": 1,
+   "entry": 0.861,
+   "t0": 1796136638193
   }
  ],
  "sent": {
@@ -36,7 +42,8 @@
   "ENAUSDT|high": 1796129730739,
   "PEPEUSDT|low": 1796133661424,
   "BTCUSDT|low": 1796135451634,
-  "DOGEUSDT|low": 1796135451634
+  "DOGEUSDT|low": 1796135451634,
+  "TRUMPUSDT|high": 1796136638193
  },
  "stats": {
   "n": 381,
