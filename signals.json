@@ -66,6 +66,12 @@
    "d": -1,
    "entry": 4.898,
    "t0": 1796092837101
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": -1,
+   "entry": 154.4,
+   "t0": 1796093436699
   }
  ],
  "sent": {
@@ -81,7 +87,8 @@
   "WLFIUSDT|high": 1796090130352,
   "BTCUSDT|high": 1796091633823,
   "BNBUSDT|high": 1796092247553,
-  "UNIUSDT|high": 1796092837101
+  "UNIUSDT|high": 1796092837101,
+  "NVDABUSDT|high": 1796093436699
  },
  "stats": {
   "n": 360,
