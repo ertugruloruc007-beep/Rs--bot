@@ -102,6 +102,12 @@
    "d": 0,
    "entry": 3.75e-06,
    "t0": 1796095852581
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 0,
+   "entry": 60517.97,
+   "t0": 1796096129126
   }
  ],
  "sent": {
@@ -113,7 +119,7 @@
   "DOGEUSDT|high": 1796091633823,
   "ETHUSDT|high": 1796091633823,
   "WLFIUSDT|high": 1796094060044,
-  "BTCUSDT|high": 1796091633823,
+  "BTCUSDT|high": 1796096129126,
   "BNBUSDT|high": 1796092247553,
   "UNIUSDT|high": 1796092837101,
   "NVDABUSDT|high": 1796093436699,
