@@ -1,12 +1,19 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 60970.0,
+   "t0": 1796115327932
+  }
+ ],
  "sent": {
   "HYPEUSDT|high": 1796103328034,
   "PEPEUSDT|high": 1796095852581,
   "DOGEUSDT|high": 1796097929814,
   "WLFIUSDT|high": 1796094060044,
-  "BTCUSDT|high": 1796102435153,
+  "BTCUSDT|high": 1796115327932,
   "XRPUSDT|high": 1796097334326,
   "SOXLBUSDT|high": 1796094329485,
   "SPCXBUSDT|high": 1796094329485,
