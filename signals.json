@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 3.125,
-   "t0": 1796084136527
-  },
-  {
    "sym": "WLFIUSDT",
    "d": 0,
    "entry": 0.014,
@@ -18,6 +12,30 @@
    "d": -1,
    "entry": 3.178,
    "t0": 1796091334487
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": -1,
+   "entry": 60294.58,
+   "t0": 1796091633823
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1688.95,
+   "t0": 1796091633823
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 73.43,
+   "t0": 1796091633823
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": -1,
+   "entry": 0.06038,
+   "t0": 1796091633823
   }
  ],
  "sent": {
@@ -26,11 +44,12 @@
   "ZECUSDT|high": 1796076641442,
   "HYPEUSDT|high": 1796080845451,
   "PEPEUSDT|high": 1796080845451,
-  "SOLUSDT|high": 1796080845451,
+  "SOLUSDT|high": 1796091633823,
   "NEARUSDT|high": 1796091334487,
-  "DOGEUSDT|high": 1796079929196,
-  "ETHUSDT|high": 1796080239132,
-  "WLFIUSDT|high": 1796090130352
+  "DOGEUSDT|high": 1796091633823,
+  "ETHUSDT|high": 1796091633823,
+  "WLFIUSDT|high": 1796090130352,
+  "BTCUSDT|high": 1796091633823
  },
  "stats": {
   "n": 360,
