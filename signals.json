@@ -24,6 +24,12 @@
    "d": 1,
    "entry": 0.861,
    "t0": 1796136638193
+  },
+  {
+   "sym": "WLFIUSDT",
+   "d": 1,
+   "entry": 0.0151,
+   "t0": 1796139050014
   }
  ],
  "sent": {
@@ -36,7 +42,8 @@
   "PEPEUSDT|low": 1796133661424,
   "BTCUSDT|low": 1796135451634,
   "DOGEUSDT|low": 1796135451634,
-  "TRUMPUSDT|high": 1796136638193
+  "TRUMPUSDT|high": 1796136638193,
+  "WLFIUSDT|high": 1796139050014
  },
  "stats": {
   "n": 382,
