@@ -18,6 +18,12 @@
    "d": 1,
    "entry": 43.03,
    "t0": 1796124648179
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 1,
+   "entry": 159.25,
+   "t0": 1796127042310
   }
  ],
  "sent": {
@@ -25,7 +31,7 @@
   "BTCUSDT|high": 1796121638176,
   "XRPUSDT|high": 1796118336129,
   "BNBUSDT|high": 1796116239235,
-  "NVDABUSDT|high": 1796119260146,
+  "NVDABUSDT|high": 1796127042310,
   "SOXLBUSDT|high": 1796124648179
  },
  "stats": {
