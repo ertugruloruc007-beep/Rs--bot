@@ -108,11 +108,23 @@
    "d": 0,
    "entry": 60517.97,
    "t0": 1796096129126
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 0,
+   "entry": 0.9561,
+   "t0": 1796097334326
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 0,
+   "entry": 69.21,
+   "t0": 1796097334326
   }
  ],
  "sent": {
   "ZECUSDT|high": 1796092247553,
-  "HYPEUSDT|high": 1796092837101,
+  "HYPEUSDT|high": 1796097334326,
   "PEPEUSDT|high": 1796095852581,
   "SOLUSDT|high": 1796091633823,
   "NEARUSDT|high": 1796091334487,
@@ -123,7 +135,7 @@
   "BNBUSDT|high": 1796092247553,
   "UNIUSDT|high": 1796092837101,
   "NVDABUSDT|high": 1796093436699,
-  "XRPUSDT|high": 1796093492738,
+  "XRPUSDT|high": 1796097334326,
   "SOXLBUSDT|high": 1796094329485,
   "SPCXBUSDT|high": 1796094329485
  },
