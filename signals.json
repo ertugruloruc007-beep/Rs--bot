@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "WLFIUSDT",
-   "d": 1,
-   "entry": 0.0151,
-   "t0": 1796139050014
-  }
- ],
+ "signals": [],
  "sent": {
   "HYPEUSDT|high": 1796127337885,
   "NVDABUSDT|high": 1796127042310,
@@ -19,7 +12,7 @@
   "WLFIUSDT|high": 1796139050014
  },
  "stats": {
-  "n": 386,
+  "n": 387,
   "win": 170,
   "sum": 85.93625947497088
  }
