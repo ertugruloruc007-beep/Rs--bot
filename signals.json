@@ -114,6 +114,12 @@
    "d": 0,
    "entry": 69.21,
    "t0": 1796097334326
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.06047,
+   "t0": 1796097929814
   }
  ],
  "sent": {
@@ -122,7 +128,7 @@
   "PEPEUSDT|high": 1796095852581,
   "SOLUSDT|high": 1796091633823,
   "NEARUSDT|high": 1796091334487,
-  "DOGEUSDT|high": 1796091633823,
+  "DOGEUSDT|high": 1796097929814,
   "ETHUSDT|high": 1796091633823,
   "WLFIUSDT|high": 1796094060044,
   "BTCUSDT|high": 1796096129126,
