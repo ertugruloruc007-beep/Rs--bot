@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 0,
-   "entry": 60696.74,
-   "t0": 1796102435153
-  },
-  {
    "sym": "HYPEUSDT",
    "d": 0,
    "entry": 69.59,
