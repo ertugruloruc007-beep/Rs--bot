@@ -413,6 +413,18 @@
    "IDOLUSDT": [
     0.025514,
     0.018174
+   ],
+   "ACEUSDT": [
+    0.08697,
+    0.07488
+   ],
+   "HOODUSDT": [
+    75.94,
+    71.63
+   ],
+   "AAOIUSDT": [
+    45.46,
+    41.2
    ]
   }
  },
@@ -439,6 +451,16 @@
   "2026-12-02|XRPUSDT|yaklasiyor_dip": 1796174152,
   "2026-12-02|HYPEUSDT|kirdi_dip": 1796180143,
   "2026-12-02|NVDABUSDT|yaklasiyor_dip": 1796181349,
-  "2026-12-02|PEPEUSDT|kirdi_dip": 1796181349
+  "2026-12-02|PEPEUSDT|kirdi_dip": 1796181349,
+  "2026-12-02|CLUSDT|yaklasiyor_zirve": 1796186143,
+  "2026-12-02|GOOGLUSDT|yaklasiyor_dip": 1796186143,
+  "2026-12-02|MRVLUSDT|kirdi_dip": 1796186143,
+  "2026-12-02|AMZNUSDT|yaklasiyor_zirve": 1796186143,
+  "2026-12-02|PAXGUSDT|yaklasiyor_dip": 1796186143,
+  "2026-12-02|TAOUSDT|yaklasiyor_dip": 1796186143,
+  "2026-12-02|AVAXUSDT|yaklasiyor_dip": 1796186143,
+  "2026-12-02|XMRUSDT|kirdi_zirve": 1796186143,
+  "2026-12-02|TRXUSDT|yaklasiyor_zirve": 1796186143,
+  "2026-12-02|ORCLUSDT|yaklasiyor_dip": 1796186143
  }
 }
