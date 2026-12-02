@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "WLFIUSDT",
-   "d": 0,
-   "entry": 0.0135,
-   "t0": 1796207741289
-  }
- ],
+ "signals": [],
  "sent": {
   "TRXUSDT|high": 1796200248187,
   "ETHUSDT|high": 1796198727900,
