@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 817.16,
-   "t0": 1796170838155
-  },
-  {
    "sym": "NEARUSDT",
    "d": 0,
    "entry": 3.123,
@@ -21,7 +15,6 @@
   }
  ],
  "sent": {
-  "SOXLBUSDT|high": 1796156603234,
   "BNBUSDT|high": 1796157936768,
   "BTCUSDT|low": 1796164846586,
   "ETHUSDT|low": 1796164846586,
