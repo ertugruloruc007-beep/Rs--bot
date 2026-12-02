@@ -12,6 +12,12 @@
    "d": 0,
    "entry": 817.16,
    "t0": 1796170838155
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 3.123,
+   "t0": 1796173529013
   }
  ],
  "sent": {
@@ -21,7 +27,7 @@
   "ETHUSDT|low": 1796164846586,
   "ZECUSDT|low": 1796170838155,
   "SOLUSDT|low": 1796164846586,
-  "NEARUSDT|low": 1796169669225,
+  "NEARUSDT|low": 1796173529013,
   "HYPEUSDT|low": 1796164846586,
   "PEPEUSDT|low": 1796164846586,
   "UNIUSDT|low": 1796164846586,
