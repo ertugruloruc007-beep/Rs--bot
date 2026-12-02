@@ -12,6 +12,12 @@
    "d": 0,
    "entry": 154.08,
    "t0": 1796180128393
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 0,
+   "entry": 41.52,
+   "t0": 1796181336659
   }
  ],
  "sent": {
@@ -25,7 +31,8 @@
   "UNIUSDT|low": 1796164846586,
   "DOGEUSDT|low": 1796165137399,
   "ENAUSDT|low": 1796165137399,
-  "NVDABUSDT|low": 1796180128393
+  "NVDABUSDT|low": 1796180128393,
+  "SOXLBUSDT|low": 1796181336659
  },
  "stats": {
   "n": 402,
