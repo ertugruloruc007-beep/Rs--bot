@@ -18,6 +18,18 @@
    "d": 0,
    "entry": 796.41,
    "t0": 1796181934580
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 3.08,
+   "t0": 1796182531700
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 0,
+   "entry": 66.29,
+   "t0": 1796182531700
   }
  ],
  "sent": {
@@ -25,8 +37,8 @@
   "ETHUSDT|low": 1796164846586,
   "ZECUSDT|low": 1796181934580,
   "SOLUSDT|low": 1796164846586,
-  "NEARUSDT|low": 1796173529013,
-  "HYPEUSDT|low": 1796164846586,
+  "NEARUSDT|low": 1796182531700,
+  "HYPEUSDT|low": 1796182531700,
   "PEPEUSDT|low": 1796164846586,
   "UNIUSDT|low": 1796164846586,
   "DOGEUSDT|low": 1796165137399,
