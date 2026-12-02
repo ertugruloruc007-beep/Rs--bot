@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 809.73,
-   "t0": 1796174439016
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 154.08,
@@ -18,12 +12,18 @@
    "d": 0,
    "entry": 41.52,
    "t0": 1796181336659
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 796.41,
+   "t0": 1796181934580
   }
  ],
  "sent": {
   "BTCUSDT|low": 1796164846586,
   "ETHUSDT|low": 1796164846586,
-  "ZECUSDT|low": 1796174439016,
+  "ZECUSDT|low": 1796181934580,
   "SOLUSDT|low": 1796164846586,
   "NEARUSDT|low": 1796173529013,
   "HYPEUSDT|low": 1796164846586,
