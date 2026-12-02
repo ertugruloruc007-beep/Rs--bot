@@ -18,6 +18,12 @@
    "d": 1,
    "entry": 0.05998,
    "t0": 1796198727900
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2919,
+   "t0": 1796200248187
   }
  ],
  "sent": {
@@ -26,7 +32,7 @@
   "HYPEUSDT|low": 1796182531700,
   "NVDABUSDT|low": 1796180128393,
   "SOXLBUSDT|low": 1796181336659,
-  "TRXUSDT|high": 1796186128831,
+  "TRXUSDT|high": 1796200248187,
   "ETHUSDT|high": 1796198727900,
   "SOLUSDT|high": 1796198727900,
   "DOGEUSDT|high": 1796198727900
