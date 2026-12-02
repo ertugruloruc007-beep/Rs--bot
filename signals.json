@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 3.08,
-   "t0": 1796182531700
-  },
-  {
-   "sym": "HYPEUSDT",
-   "d": 0,
-   "entry": 66.29,
-   "t0": 1796182531700
-  },
-  {
    "sym": "TRXUSDT",
    "d": 0,
    "entry": 0.2914,
