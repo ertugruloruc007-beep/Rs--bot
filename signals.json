@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 3.153,
-   "t0": 1796169669225
-  },
-  {
    "sym": "ZECUSDT",
    "d": 0,
    "entry": 817.16,
