@@ -1,81 +1,70 @@
 {
  "levels": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "data": {
    "BTCUSDT": [
-    60652.01,
-    57873.0
+    61500.0,
+    59266.66
    ],
    "ETHUSDT": [
-    1691.27,
-    1618.21
+    1726.0,
+    1650.0
    ],
    "ZECUSDT": [
-    849.85,
-    742.05
+    883.48,
+    820.72
    ],
    "SOLUSDT": [
-    72.86,
-    70.16
-   ],
-   "NEARUSDT": [
-    3.142,
-    2.9
-   ],
-   "XRPUSDT": [
-    0.9502,
-    0.9222
+    74.25,
+    71.96
    ],
    "BNBUSDT": [
-    561.25,
-    544.5
+    572.94,
+    552.57
    ],
-   "NVDABUSDT": [
-    153.51,
-    146.4
+   "NEARUSDT": [
+    3.357,
+    3.076
+   ],
+   "XRPUSDT": [
+    0.9642,
+    0.9351
    ],
    "TRUMPUSDT": [
-    0.768,
-    0.685
+    1.11,
+    0.735
    ],
-   "HYPEUSDT": [
-    68.14,
-    63.58
-   ],
-   "PEPEUSDT": [
-    3.63e-06,
-    3.42e-06
+   "NVDABUSDT": [
+    160.79,
+    151.5
    ],
    "SOXLBUSDT": [
-    41.44,
-    37.43
+    46.42,
+    39.03
+   ],
+   "PEPEUSDT": [
+    3.87e-06,
+    3.43e-06
+   ],
+   "HYPEUSDT": [
+    72.21,
+    66.85
    ],
    "TRXUSDT": [
-    0.2989,
-    0.293
+    0.2931,
+    0.285
    ],
    "WLFIUSDT": [
-    0.0155,
-    0.0122
+    0.0169,
+    0.0125
    ]
   }
  },
  "sent": {
-  "2026-12-01|BTCUSDT|yaklasiyor_zirve": 1796156614,
-  "2026-12-01|ETHUSDT|yaklasiyor_zirve": 1796156614,
-  "2026-12-01|SOLUSDT|kirdi_zirve": 1796156614,
-  "2026-12-01|XRPUSDT|kirdi_zirve": 1796156614,
-  "2026-12-01|BNBUSDT|kirdi_zirve": 1796156614,
-  "2026-12-01|HYPEUSDT|kirdi_zirve": 1796156614,
-  "2026-12-01|TRXUSDT|kirdi_dip": 1796156614,
-  "2026-12-01|BTCUSDT|kirdi_zirve": 1796156741,
-  "2026-12-01|ZECUSDT|kirdi_zirve": 1796157065,
-  "2026-12-01|ZECUSDT|yaklasiyor_zirve": 1796158545,
-  "2026-12-01|HYPEUSDT|yaklasiyor_zirve": 1796161850,
-  "2026-12-01|SOLUSDT|yaklasiyor_zirve": 1796164856,
-  "2026-12-01|NEARUSDT|kirdi_zirve": 1796164856,
-  "2026-12-01|XRPUSDT|yaklasiyor_zirve": 1796164856,
-  "2026-12-01|NVDABUSDT|kirdi_zirve": 1796164856,
-  "2026-12-01|PEPEUSDT|yaklasiyor_dip": 1796164856
+  "2026-12-02|BTCUSDT|yaklasiyor_dip": 1796169679,
+  "2026-12-02|ETHUSDT|yaklasiyor_dip": 1796169679,
+  "2026-12-02|ZECUSDT|yaklasiyor_dip": 1796169679,
+  "2026-12-02|SOLUSDT|yaklasiyor_dip": 1796169679,
+  "2026-12-02|PEPEUSDT|yaklasiyor_dip": 1796169679
  }
 }
