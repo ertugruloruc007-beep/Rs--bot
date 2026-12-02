@@ -1,10 +1,18 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 3.198,
+   "t0": 1796242836724
+  }
+ ],
  "sent": {
   "NVDABUSDT|low": 1796222439207,
   "MUBUSDT|high": 1796223039754,
-  "ZECUSDT|low": 1796224836172
+  "ZECUSDT|low": 1796224836172,
+  "NEARUSDT|high": 1796242836724
  },
  "stats": {
   "n": 407,
