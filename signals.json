@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "MUBUSDT",
-   "d": 0,
-   "entry": 746.36,
-   "t0": 1796223039754
-  },
-  {
    "sym": "ZECUSDT",
    "d": -1,
    "entry": 785.89,
