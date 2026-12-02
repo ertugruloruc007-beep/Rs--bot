@@ -2,21 +2,22 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": 1,
-   "entry": 0.2919,
-   "t0": 1796200248187
+   "sym": "TRUMPUSDT",
+   "d": 0,
+   "entry": 0.794,
+   "t0": 1796207454432
   }
  ],
  "sent": {
   "TRXUSDT|high": 1796200248187,
   "ETHUSDT|high": 1796198727900,
   "SOLUSDT|high": 1796198727900,
-  "DOGEUSDT|high": 1796198727900
+  "DOGEUSDT|high": 1796198727900,
+  "TRUMPUSDT|low": 1796207454432
  },
  "stats": {
-  "n": 405,
-  "win": 176,
-  "sum": 70.18743448701734
+  "n": 406,
+  "win": 177,
+  "sum": 70.73556740925098
  }
 }
