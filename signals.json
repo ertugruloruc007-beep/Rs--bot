@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "WLFIUSDT",
-   "d": 0,
-   "entry": 0.013,
-   "t0": 1796219435149
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 150.95,
