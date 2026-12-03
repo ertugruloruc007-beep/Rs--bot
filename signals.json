@@ -30,6 +30,18 @@
    "d": -1,
    "entry": 3.41e-06,
    "t0": 1796308840422
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 65.13,
+   "t0": 1796311250623
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 45.42,
+   "t0": 1796311250623
   }
  ],
  "sent": {
@@ -55,7 +67,9 @@
   "WBTCUSDT|low": 1796304929130,
   "ZECUSDT|high": 1796306461202,
   "NEARUSDT|high": 1796308250221,
-  "PEPEUSDT|high": 1796308840422
+  "PEPEUSDT|high": 1796308840422,
+  "HYPEUSDT|high": 1796311250623,
+  "SOXLBUSDT|high": 1796311250623
  },
  "stats": {
   "n": 484,
