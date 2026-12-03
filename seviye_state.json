@@ -409,6 +409,10 @@
    "PEPEUSDT": [
     3.51e-06,
     3.33e-06
+   ],
+   "NVDABUSDT": [
+    157.22,
+    149.41
    ]
   }
  },
@@ -440,6 +444,7 @@
   "2026-12-03|ETHUSDT|kirdi_dip": 1796275538,
   "2026-12-03|NEARUSDT|yaklasiyor_dip": 1796277340,
   "2026-12-03|NEARUSDT|kirdi_dip": 1796277668,
-  "2026-12-03|PEPEUSDT|kirdi_dip": 1796278853
+  "2026-12-03|PEPEUSDT|kirdi_dip": 1796278853,
+  "2026-12-03|PEPEUSDT|yaklasiyor_dip": 1796279140
  }
 }
