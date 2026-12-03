@@ -48,6 +48,12 @@
    "d": -1,
    "entry": 1608.99,
    "t0": 1796313343792
+  },
+  {
+   "sym": "SUIUSDT",
+   "d": -1,
+   "entry": 0.6538,
+   "t0": 1796313660572
   }
  ],
  "sent": {
@@ -77,7 +83,8 @@
   "HYPEUSDT|high": 1796311250623,
   "SOXLBUSDT|high": 1796311250623,
   "ANTBUSDT|high": 1796312739318,
-  "ETHUSDT|high": 1796313343792
+  "ETHUSDT|high": 1796313343792,
+  "SUIUSDT|high": 1796313660572
  },
  "stats": {
   "n": 485,
