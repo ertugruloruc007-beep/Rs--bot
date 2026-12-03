@@ -1,15 +1,21 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 63.62,
+   "t0": 1796264727641
+  }
+ ],
  "sent": {
-  "NEARUSDT|high": 1796242836724,
   "BTCUSDT|low": 1796247936038,
   "ETHUSDT|low": 1796253928026,
   "PEPEUSDT|low": 1796253336561,
   "DOGEUSDT|low": 1796253928026,
   "SOLUSDT|low": 1796252462387,
   "BNBUSDT|low": 1796253928026,
-  "HYPEUSDT|low": 1796253928026,
+  "HYPEUSDT|low": 1796264727641,
   "ZECUSDT|low": 1796254247591,
   "SOXLBUSDT|low": 1796255729749
  },
