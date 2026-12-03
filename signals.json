@@ -30,6 +30,18 @@
    "d": -1,
    "entry": 776.04,
    "t0": 1796306461202
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 3.442,
+   "t0": 1796308250221
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.0384,
+   "t0": 1796308250221
   }
  ],
  "sent": {
@@ -49,13 +61,14 @@
   "NVDABUSDT|low": 1796295933789,
   "SOXLBUSDT|low": 1796300136293,
   "LINKUSDT|low": 1796297449164,
-  "STRKUSDT|high": 1796298635342,
+  "STRKUSDT|high": 1796308250221,
   "LTCUSDT|low": 1796299834875,
   "XAUTUSDT|high": 1796300444539,
   "PAXGUSDT|high": 1796300444539,
   "ALGOUSDT|high": 1796301328769,
   "WBTCUSDT|low": 1796304929130,
-  "ZECUSDT|high": 1796306461202
+  "ZECUSDT|high": 1796306461202,
+  "NEARUSDT|high": 1796308250221
  },
  "stats": {
   "n": 481,
