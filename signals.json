@@ -12,13 +12,17 @@
    "d": -1,
    "entry": 0.8547,
    "t0": 1796321438703
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": -1,
+   "entry": 505.91,
+   "t0": 1796322036420
   }
  ],
  "sent": {
   "DOGEUSDT|low": 1796302528669,
-  "ADAUSDT|low": 1796300136293,
   "SUIUSDT|low": 1796301945763,
-  "SOXLBUSDT|low": 1796300136293,
   "STRKUSDT|high": 1796308250221,
   "XAUTUSDT|high": 1796300444539,
   "PAXGUSDT|high": 1796300444539,
@@ -37,7 +41,8 @@
   "LINKUSDT|high": 1796313928886,
   "TAOUSDT|high": 1796313928886,
   "AVAXUSDT|high": 1796313928886,
-  "XRPUSDT|low": 1796321438703
+  "XRPUSDT|low": 1796321438703,
+  "BNBUSDT|low": 1796322036420
  },
  "stats": {
   "n": 499,
