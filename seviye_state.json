@@ -421,6 +421,10 @@
    "ASTERUSDT": [
     0.4856,
     0.4676
+   ],
+   "TRXUSDT": [
+    0.2947,
+    0.2885
    ]
   }
  },
@@ -459,6 +463,10 @@
   "2026-12-03|SOXLBUSDT|kirdi_dip": 1796301967,
   "2026-12-03|ZECUSDT|kirdi_zirve": 1796307059,
   "2026-12-03|NEARUSDT|kirdi_zirve": 1796308274,
-  "2026-12-03|ADAUSDT|kirdi_dip": 1796308274
+  "2026-12-03|ADAUSDT|kirdi_dip": 1796308274,
+  "2026-12-03|ENAUSDT|kirdi_dip": 1796308558,
+  "2026-12-03|LINKUSDT|kirdi_dip": 1796308558,
+  "2026-12-03|TAOUSDT|kirdi_dip": 1796308558,
+  "2026-12-03|TRXUSDT|kirdi_dip": 1796308558
  }
 }

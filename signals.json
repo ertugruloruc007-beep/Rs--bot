@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ALGOUSDT",
-   "d": -1,
-   "entry": 0.103,
-   "t0": 1796301328769
-  },
-  {
    "sym": "SUIUSDT",
    "d": -1,
    "entry": 0.6013,
@@ -53,7 +47,6 @@
   "UNIUSDT|low": 1796299531996,
   "PEPEUSDT|low": 1796299834875,
   "ENAUSDT|low": 1796299259508,
-  "MEMEUSDT|low": 1796286927862,
   "ADAUSDT|low": 1796300136293,
   "SUIUSDT|low": 1796301945763,
   "TRXUSDT|low": 1796295338905,
@@ -71,8 +64,8 @@
   "NEARUSDT|high": 1796308250221
  },
  "stats": {
-  "n": 481,
+  "n": 482,
   "win": 226,
-  "sum": 66.31530660867074
+  "sum": 65.05317068634062
  }
 }
