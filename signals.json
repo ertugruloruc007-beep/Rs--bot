@@ -108,6 +108,12 @@
    "d": -1,
    "entry": 4.532,
    "t0": 1796280636744
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": -1,
+   "entry": 726.23,
+   "t0": 1796280929143
   }
  ],
  "sent": {
@@ -116,7 +122,7 @@
   "SOLUSDT|low": 1796279602953,
   "BNBUSDT|low": 1796280636744,
   "HYPEUSDT|low": 1796275234690,
-  "ZECUSDT|low": 1796273728695,
+  "ZECUSDT|low": 1796280929143,
   "SOXLBUSDT|high": 1796269536382,
   "MUBUSDT|high": 1796269835626,
   "NEARUSDT|high": 1796271338277,
