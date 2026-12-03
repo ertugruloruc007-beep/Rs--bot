@@ -37,6 +37,10 @@
    "SOXLBUSDT": [
     44.85,
     40.18
+   ],
+   "HYPEUSDT": [
+    68.18,
+    64.22
    ]
   }
  },
@@ -49,6 +53,7 @@
   "2026-12-03|BNBUSDT|yaklasiyor_dip": 1796256072,
   "2026-12-03|SOXLBUSDT|yaklasiyor_dip": 1796256072,
   "2026-12-03|SOXLBUSDT|yaklasiyor_zirve": 1796269843,
-  "2026-12-03|SOXLBUSDT|kirdi_zirve": 1796270734
+  "2026-12-03|SOXLBUSDT|kirdi_zirve": 1796270734,
+  "2026-12-03|HYPEUSDT|yaklasiyor_dip": 1796271944
  }
 }
