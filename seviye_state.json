@@ -433,6 +433,54 @@
    "MSTRBUSDT": [
     86.35,
     82.3
+   ],
+   "DOTUSDT": [
+    0.6767,
+    0.6544
+   ],
+   "XLMUSDT": [
+    0.12453,
+    0.12049
+   ],
+   "MINIMAXUSDT": [
+    15.52,
+    13.49
+   ],
+   "MSTUUSDT": [
+    10.75,
+    9.75
+   ],
+   "VVVUSDT": [
+    25.46,
+    22.931
+   ],
+   "AKEUSDT": [
+    0.000961,
+    0.000836
+   ],
+   "ZROUSDT": [
+    1.1118,
+    1.0438
+   ],
+   "ONDOUSDT": [
+    0.285,
+    0.2739
+   ],
+   "BMNRUSDT": [
+    14.49,
+    13.82
+   ],
+   "HBARUSDT": [
+    0.05169,
+    0.04959
+   ],
+   "XAUTUSDT": [
+    3670.85,
+    3567.41
+   ],
+   "FETUSDT": [
+    0.124,
+    0.1182
    ]
   }
  },
@@ -484,6 +532,16 @@
   "2026-12-03|LINKUSDT|yaklasiyor_dip": 1796313686,
   "2026-12-03|SUIUSDT|yaklasiyor_dip": 1796313954,
   "2026-12-03|ENAUSDT|yaklasiyor_dip": 1796313954,
-  "2026-12-03|TAOUSDT|yaklasiyor_dip": 1796313954
+  "2026-12-03|TAOUSDT|yaklasiyor_dip": 1796313954,
+  "2026-12-03|NVDAUSDT|yaklasiyor_dip": 1796315475,
+  "2026-12-03|SPCXUSDT|yaklasiyor_zirve": 1796315475,
+  "2026-12-03|BZUSDT|kirdi_dip": 1796315475,
+  "2026-12-03|CLUSDT|kirdi_dip": 1796315475,
+  "2026-12-03|TRUMPUSDT|kirdi_zirve": 1796315475,
+  "2026-12-03|GOOGLUSDT|yaklasiyor_dip": 1796315475,
+  "2026-12-03|INTCUSDT|kirdi_zirve": 1796315475,
+  "2026-12-03|AVAXUSDT|kirdi_dip": 1796315475,
+  "2026-12-03|TSLAUSDT|yaklasiyor_zirve": 1796315475,
+  "2026-12-03|LTCUSDT|kirdi_dip": 1796315475
  }
 }
