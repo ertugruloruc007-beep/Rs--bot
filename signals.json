@@ -6,10 +6,15 @@
    "d": -1,
    "entry": 63.62,
    "t0": 1796264727641
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 44.32,
+   "t0": 1796269536382
   }
  ],
  "sent": {
-  "BTCUSDT|low": 1796247936038,
   "ETHUSDT|low": 1796253928026,
   "PEPEUSDT|low": 1796253336561,
   "DOGEUSDT|low": 1796253928026,
@@ -17,7 +22,8 @@
   "BNBUSDT|low": 1796253928026,
   "HYPEUSDT|low": 1796264727641,
   "ZECUSDT|low": 1796254247591,
-  "SOXLBUSDT|low": 1796255729749
+  "SOXLBUSDT|low": 1796255729749,
+  "SOXLBUSDT|high": 1796269536382
  },
  "stats": {
   "n": 420,
