@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": -1,
-   "entry": 907.63,
-   "t0": 1796323235152
-  },
-  {
    "sym": "XRPUSDT",
    "d": -1,
    "entry": 0.8427,
@@ -16,7 +10,6 @@
  ],
  "sent": {
   "ZECUSDT|high": 1796323235152,
-  "PEPEUSDT|high": 1796308840422,
   "HYPEUSDT|high": 1796311250623,
   "SOXLBUSDT|high": 1796311250623,
   "ANTBUSDT|high": 1796312739318,
@@ -32,8 +25,8 @@
   "TRXUSDT|low": 1796322327459
  },
  "stats": {
-  "n": 503,
+  "n": 504,
   "win": 238,
-  "sum": 57.69642618003286
+  "sum": 57.66447483422015
  }
 }
