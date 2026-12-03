@@ -36,6 +36,12 @@
    "d": -1,
    "entry": 45.42,
    "t0": 1796311250623
+  },
+  {
+   "sym": "ANTBUSDT",
+   "d": -1,
+   "entry": 121.25,
+   "t0": 1796312739318
   }
  ],
  "sent": {
@@ -63,7 +69,8 @@
   "NEARUSDT|high": 1796308250221,
   "PEPEUSDT|high": 1796308840422,
   "HYPEUSDT|high": 1796311250623,
-  "SOXLBUSDT|high": 1796311250623
+  "SOXLBUSDT|high": 1796311250623,
+  "ANTBUSDT|high": 1796312739318
  },
  "stats": {
   "n": 485,
