@@ -222,6 +222,16 @@
      45.68,
      39.5
     ]
+   },
+   "KORUBUSDT": {
+    "D": [
+     9.3,
+     7.65
+    ],
+    "W": [
+     6.82,
+     4.41
+    ]
    }
   }
  },
@@ -233,7 +243,8 @@
   "2026-11-30|NEARUSDT|W|retest_zirve": 1796380859,
   "2026-11-30|PEPEUSDT|W|kirdi_dip": 1796380859,
   "2026-12-04|TRXUSDT|D|kirdi_dip": 1796380859,
-  "2026-11-30|MSTRBUSDT|W|kirdi_dip": 1796381745
+  "2026-11-30|MSTRBUSDT|W|kirdi_dip": 1796381745,
+  "2026-11-30|STRKUSDT|W|kirdi_zirve": 1796386553
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -298,7 +309,7 @@
   },
   "2026-11-30|ZECUSDT|W|1": {
    "level": 903.48,
-   "away": 1.8473015451365764,
+   "away": 2.5733829193784032,
    "retested": false,
    "t": 1796382075333
   },
@@ -400,6 +411,16 @@
    "entry": 70.22,
    "level": 70.5,
    "t0": 1796381745522,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "STRKUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": 1,
+   "entry": 0.0343,
+   "level": 0.03413,
+   "t0": 1796386553090,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
