@@ -78,6 +78,12 @@
    "d": -1,
    "entry": 3758.98,
    "t0": 1796416246498
+  },
+  {
+   "sym": "PAXGUSDT",
+   "d": -1,
+   "entry": 3768.29,
+   "t0": 1796420129177
   }
  ],
  "sent": {
@@ -94,7 +100,7 @@
   "WBTCUSDT|low": 1796413826391,
   "ALGOUSDT|low": 1796410527859,
   "ZECUSDT|high": 1796411436971,
-  "PAXGUSDT|high": 1796416246498,
+  "PAXGUSDT|high": 1796420129177,
   "DOGEUSDT|low": 1796415929743,
   "TAOUSDT|low": 1796415929743,
   "ADAUSDT|low": 1796416246498
