@@ -380,46 +380,6 @@
  },
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": 1,
-   "entry": 906.5,
-   "level": 903.48,
-   "t0": 1796395558011,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOXLBUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 39.23,
-   "level": 39.55,
-   "t0": 1796395558011,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "UNIUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 4.193,
-   "level": 4.228,
-   "t0": 1796395558011,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "MSTRBUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 68.09,
-   "level": 68.12,
-   "t0": 1796395558011,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "UNIUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -462,19 +422,19 @@
  ],
  "stats": {
   "all": {
-   "n": 17,
-   "win": 9,
-   "sum": 22.11162114255208
+   "n": 21,
+   "win": 11,
+   "sum": 25.096702529244798
   },
   "kirdi_dip": {
-   "n": 9,
-   "win": 2,
-   "sum": -0.003166968433443884
+   "n": 12,
+   "win": 4,
+   "sum": 4.468952476725896
   },
   "kirdi_zirve": {
-   "n": 2,
+   "n": 3,
    "win": 2,
-   "sum": 5.1805813234385045
+   "sum": 3.693543264971877
   },
   "retest_zirve": {
    "n": 2,
