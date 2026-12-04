@@ -96,10 +96,40 @@
    "d": -1,
    "entry": 158.8,
    "t0": 1796415929743
+  },
+  {
+   "sym": "SUIUSDT",
+   "d": -1,
+   "entry": 0.5989,
+   "t0": 1796416246498
+  },
+  {
+   "sym": "ADAUSDT",
+   "d": -1,
+   "entry": 0.1324,
+   "t0": 1796416246498
+  },
+  {
+   "sym": "XAUTUSDT",
+   "d": -1,
+   "entry": 3760.76,
+   "t0": 1796416246498
+  },
+  {
+   "sym": "LINKUSDT",
+   "d": -1,
+   "entry": 8.042,
+   "t0": 1796416246498
+  },
+  {
+   "sym": "PAXGUSDT",
+   "d": -1,
+   "entry": 3758.98,
+   "t0": 1796416246498
   }
  ],
  "sent": {
-  "XAUTUSDT|high": 1796411129749,
+  "XAUTUSDT|high": 1796416246498,
   "MUBUSDT|low": 1796396729807,
   "SOXLBUSDT|low": 1796397334709,
   "MSTRBUSDT|low": 1796405447193,
@@ -107,16 +137,17 @@
   "XRPUSDT|low": 1796414727736,
   "TRXUSDT|low": 1796406037171,
   "BNBUSDT|low": 1796415036774,
-  "SUIUSDT|low": 1796410855804,
-  "LINKUSDT|low": 1796410855804,
+  "SUIUSDT|low": 1796416246498,
+  "LINKUSDT|low": 1796416246498,
   "LTCUSDT|low": 1796415036774,
   "BTCUSDT|low": 1796413826391,
   "WBTCUSDT|low": 1796413826391,
   "ALGOUSDT|low": 1796410527859,
   "ZECUSDT|high": 1796411436971,
-  "PAXGUSDT|high": 1796412040502,
+  "PAXGUSDT|high": 1796416246498,
   "DOGEUSDT|low": 1796415929743,
-  "TAOUSDT|low": 1796415929743
+  "TAOUSDT|low": 1796415929743,
+  "ADAUSDT|low": 1796416246498
  },
  "stats": {
   "n": 548,
