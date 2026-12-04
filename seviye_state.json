@@ -232,18 +232,19 @@
   "2026-12-04|XRPUSDT|D|kirdi_dip": 1796380345,
   "2026-11-30|NEARUSDT|W|retest_zirve": 1796380859,
   "2026-11-30|PEPEUSDT|W|kirdi_dip": 1796380859,
-  "2026-12-04|TRXUSDT|D|kirdi_dip": 1796380859
+  "2026-12-04|TRXUSDT|D|kirdi_dip": 1796380859,
+  "2026-11-30|MSTRBUSDT|W|kirdi_dip": 1796381745
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
    "level": 1603.23,
-   "away": 2.005326746630246,
+   "away": 2.0090691915695214,
    "retested": false,
    "t": 1796380345135
   },
   "2026-12-04|XRPUSDT|D|-1": {
    "level": 0.8359,
-   "away": 2.261036009092,
+   "away": 2.5840411532479903,
    "retested": false,
    "t": 1796380345135
   },
@@ -255,19 +256,19 @@
   },
   "2026-11-30|UNIUSDT|W|-1": {
    "level": 4.365,
-   "away": 2.0160366552119147,
+   "away": 2.245131729667809,
    "retested": false,
    "t": 1796380345135
   },
   "2026-12-04|NVDABUSDT|D|-1": {
    "level": 145.33,
-   "away": 0.31652102112434316,
+   "away": 0.7568980939929971,
    "retested": false,
    "t": 1796380548370
   },
   "2026-11-30|PEPEUSDT|W|-1": {
    "level": 3.25e-06,
-   "away": 0.6153846153846095,
+   "away": 1.230769230769219,
    "retested": false,
    "t": 1796380859481
   },
@@ -282,6 +283,18 @@
    "away": 0.12658227848100545,
    "retested": false,
    "t": 1796380859481
+  },
+  "2026-12-04|BNBUSDT|D|-1": {
+   "level": 500.01,
+   "away": 0.007999840003192659,
+   "retested": false,
+   "t": 1796381745522
+  },
+  "2026-11-30|MSTRBUSDT|W|-1": {
+   "level": 70.5,
+   "away": 0.39716312056737746,
+   "retested": false,
+   "t": 1796381745522
   }
  },
  "signals": [
@@ -353,6 +366,16 @@
    "entry": 0.2805,
    "level": 0.2806,
    "t0": 1796380859481,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "MSTRBUSDT",
+   "kind": "kirdi_dip",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": -1,
+   "entry": 70.22,
+   "level": 70.5,
+   "t0": 1796381745522,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
