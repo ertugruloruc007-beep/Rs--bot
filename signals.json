@@ -90,12 +90,18 @@
    "d": -1,
    "entry": 38.07,
    "t0": 1796410855804
+  },
+  {
+   "sym": "XAUTUSDT",
+   "d": -1,
+   "entry": 3751.56,
+   "t0": 1796411129749
   }
  ],
  "sent": {
   "STRKUSDT|high": 1796393137027,
   "TRXUSDT|high": 1796389711454,
-  "XAUTUSDT|high": 1796399139399,
+  "XAUTUSDT|high": 1796411129749,
   "NVDABUSDT|low": 1796392857290,
   "MUBUSDT|low": 1796396729807,
   "SOXLBUSDT|low": 1796397334709,
