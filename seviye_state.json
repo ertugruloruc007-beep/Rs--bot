@@ -246,7 +246,8 @@
   "2026-11-30|MSTRBUSDT|W|kirdi_dip": 1796381745,
   "2026-11-30|STRKUSDT|W|kirdi_zirve": 1796386553,
   "2026-11-30|PEPEUSDT|W|retest_dip": 1796386856,
-  "2026-11-30|STRKUSDT|W|retest_zirve": 1796387157
+  "2026-11-30|STRKUSDT|W|retest_zirve": 1796387157,
+  "2026-11-30|SOLUSDT|W|kirdi_dip": 1796389554
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -338,6 +339,12 @@
    "away": 1.9607843137254948,
    "retested": false,
    "t": 1796388943780
+  },
+  "2026-11-30|SOLUSDT|W|-1": {
+   "level": 65.84,
+   "away": 0.12150668286755513,
+   "retested": false,
+   "t": 1796389554492
   }
  },
  "signals": [
@@ -369,6 +376,16 @@
    "entry": 0.03419,
    "level": 0.03413,
    "t0": 1796387157060,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "kirdi_dip",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": -1,
+   "entry": 65.76,
+   "level": 65.84,
+   "t0": 1796389554492,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
