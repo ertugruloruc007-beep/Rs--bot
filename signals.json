@@ -108,11 +108,35 @@
    "d": -1,
    "entry": 5.682,
    "t0": 1796424341726
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 2.921,
+   "t0": 1796424635800
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": -1,
+   "entry": 0.0856,
+   "t0": 1796424635800
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.02964,
+   "t0": 1796424635800
+  },
+  {
+   "sym": "MSTRBUSDT",
+   "d": -1,
+   "entry": 62.11,
+   "t0": 1796424635800
   }
  ],
  "sent": {
   "XAUTUSDT|high": 1796420436696,
-  "MSTRBUSDT|low": 1796405447193,
+  "MSTRBUSDT|low": 1796424635800,
   "SOLUSDT|low": 1796424037683,
   "XRPUSDT|low": 1796424341726,
   "TRXUSDT|low": 1796406037171,
@@ -132,7 +156,10 @@
   "PEPEUSDT|low": 1796423896301,
   "ETHUSDT|low": 1796424037683,
   "UNIUSDT|low": 1796424341726,
-  "AVAXUSDT|low": 1796424341726
+  "AVAXUSDT|low": 1796424341726,
+  "NEARUSDT|low": 1796424635800,
+  "ENAUSDT|low": 1796424635800,
+  "STRKUSDT|low": 1796424635800
  },
  "stats": {
   "n": 569,
