@@ -1,8 +1,23 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 49.75,
+   "t0": 1796346637768
+  },
+  {
+   "sym": "ANTBUSDT",
+   "d": -1,
+   "entry": 125.2,
+   "t0": 1796346637768
+  }
+ ],
  "sent": {
-  "XRPUSDT|low": 1796325335564
+  "XRPUSDT|low": 1796325335564,
+  "SOXLBUSDT|high": 1796346637768,
+  "ANTBUSDT|high": 1796346637768
  },
  "stats": {
   "n": 505,
