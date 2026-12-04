@@ -380,16 +380,6 @@
  },
  "signals": [
   {
-   "sym": "KORUBUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 7.62,
-   "level": 7.65,
-   "t0": 1796392258818,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "MSTRBUSDT",
    "kind": "retest_dip",
    "nm": "ge\u00e7en haftan\u0131n",
@@ -482,12 +472,12 @@
  ],
  "stats": {
   "all": {
-   "n": 15,
+   "n": 16,
    "win": 8,
    "sum": 16.92601615530358
   },
   "kirdi_dip": {
-   "n": 8,
+   "n": 9,
    "win": 2,
    "sum": -0.003166968433443884
   },
