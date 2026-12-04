@@ -336,46 +336,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": -1,
-   "entry": 1582.79,
-   "level": 1603.23,
-   "t0": 1796380345135,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "NEARUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": 1,
-   "entry": 3.3,
-   "level": 3.28,
-   "t0": 1796380345135,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "UNIUSDT",
-   "kind": "kirdi_dip",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": -1,
-   "entry": 4.311,
-   "level": 4.365,
-   "t0": 1796380345135,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.8248,
-   "level": 0.8359,
-   "t0": 1796380345135,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "retest_zirve",
    "nm": "ge\u00e7en haftan\u0131n",
@@ -446,5 +406,21 @@
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
- "stats": {}
+ "stats": {
+  "all": {
+   "n": 4,
+   "win": 1,
+   "sum": -0.4931534278987737
+  },
+  "kirdi_dip": {
+   "n": 3,
+   "win": 0,
+   "sum": -1.7961837309290907
+  },
+  "kirdi_zirve": {
+   "n": 1,
+   "win": 1,
+   "sum": 1.303030303030317
+  }
+ }
 }
