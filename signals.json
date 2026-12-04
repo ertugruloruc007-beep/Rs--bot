@@ -30,6 +30,12 @@
    "d": -1,
    "entry": 139.67,
    "t0": 1796392857290
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.03617,
+   "t0": 1796393137027
   }
  ],
  "sent": {
@@ -37,7 +43,7 @@
   "TAOUSDT|low": 1796373054783,
   "BNBUSDT|low": 1796373054783,
   "XAUTUSDT|low": 1796374414331,
-  "STRKUSDT|high": 1796387450787,
+  "STRKUSDT|high": 1796393137027,
   "ALGOUSDT|high": 1796388335845,
   "TRXUSDT|high": 1796389711454,
   "XAUTUSDT|high": 1796391634733,
