@@ -259,7 +259,8 @@
   "2026-12-04|MSTRBUSDT|D|kirdi_dip": 1796395558,
   "2026-12-04|UNIUSDT|D|retest_dip": 1796396150,
   "2026-11-30|ZECUSDT|W|retest_zirve": 1796396472,
-  "2026-12-04|BNBUSDT|D|retest_dip": 1796398552
+  "2026-12-04|BNBUSDT|D|retest_dip": 1796398552,
+  "2026-11-30|SUIUSDT|W|yaklasiyor_dip": 1796398855
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -379,16 +380,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "retest_dip",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": -1,
-   "entry": 65.91,
-   "level": 65.84,
-   "t0": 1796391351032,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "KORUBUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -487,13 +478,23 @@
    "level": 500.01,
    "t0": 1796398552905,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SUIUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": 1,
+   "entry": 0.6183,
+   "level": 0.6141,
+   "t0": 1796398855321,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 13,
-   "win": 6,
-   "sum": 11.465508056792794
+   "n": 14,
+   "win": 7,
+   "sum": 13.923405189246129
   },
   "kirdi_dip": {
    "n": 8,
@@ -511,9 +512,9 @@
    "sum": 6.288093701787734
   },
   "retest_dip": {
-   "n": 1,
-   "win": 0,
-   "sum": 0.0
+   "n": 2,
+   "win": 1,
+   "sum": 2.457897132453335
   }
  }
 }
