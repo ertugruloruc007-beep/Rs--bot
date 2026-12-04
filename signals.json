@@ -138,6 +138,12 @@
    "d": -1,
    "entry": 36.96,
    "t0": 1796424931922
+  },
+  {
+   "sym": "KORUBUSDT",
+   "d": -1,
+   "entry": 6.99,
+   "t0": 1796425259963
   }
  ],
  "sent": {
@@ -166,7 +172,8 @@
   "NEARUSDT|low": 1796424635800,
   "ENAUSDT|low": 1796424635800,
   "STRKUSDT|low": 1796424635800,
-  "SOXLBUSDT|low": 1796424931922
+  "SOXLBUSDT|low": 1796424931922,
+  "KORUBUSDT|low": 1796425259963
  },
  "stats": {
   "n": 569,
