@@ -301,7 +301,7 @@
   },
   "2026-12-04|TRXUSDT|D|-1": {
    "level": 0.2806,
-   "away": 0.32074126870991154,
+   "away": 0.3563791874554529,
    "retested": false,
    "t": 1796380859481
   },
@@ -380,16 +380,6 @@
  },
  "signals": [
   {
-   "sym": "UNIUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 4.237,
-   "level": 4.228,
-   "t0": 1796396150030,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "retest_zirve",
    "nm": "ge\u00e7en haftan\u0131n",
@@ -422,9 +412,9 @@
  ],
  "stats": {
   "all": {
-   "n": 21,
-   "win": 11,
-   "sum": 25.096702529244798
+   "n": 22,
+   "win": 12,
+   "sum": 27.83448869870431
   },
   "kirdi_dip": {
    "n": 12,
@@ -442,9 +432,9 @@
    "sum": 6.288093701787734
   },
   "retest_dip": {
-   "n": 4,
-   "win": 3,
-   "sum": 10.646113085759291
+   "n": 5,
+   "win": 4,
+   "sum": 13.383899255218802
   }
  }
 }
