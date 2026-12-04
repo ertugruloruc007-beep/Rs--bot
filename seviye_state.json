@@ -275,7 +275,7 @@
   },
   "2026-12-04|NVDABUSDT|D|-1": {
    "level": 145.33,
-   "away": 0.9633248469001621,
+   "away": 1.004610197481599,
    "retested": false,
    "t": 1796380548370
   },
@@ -329,42 +329,12 @@
   },
   "2026-11-30|STRKUSDT|W|1": {
    "level": 0.03413,
-   "away": 1.3184881336067946,
+   "away": 5.01025490770582,
    "retested": true,
    "t": 1796386257317
   }
  },
  "signals": [
-  {
-   "sym": "NEARUSDT",
-   "kind": "retest_zirve",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": 1,
-   "entry": 3.275,
-   "level": 3.28,
-   "t0": 1796380859481,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "PEPEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": -1,
-   "entry": 3.24e-06,
-   "level": 3.25e-06,
-   "t0": 1796380859481,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "TRXUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.2805,
-   "level": 0.2806,
-   "t0": 1796380859481,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "MSTRBUSDT",
    "kind": "kirdi_dip",
@@ -408,19 +378,24 @@
  ],
  "stats": {
   "all": {
-   "n": 4,
-   "win": 1,
-   "sum": -0.4931534278987737
+   "n": 7,
+   "win": 2,
+   "sum": -0.19835844922411194
   },
   "kirdi_dip": {
-   "n": 3,
+   "n": 5,
    "win": 0,
-   "sum": -1.7961837309290907
+   "sum": -3.5777246301170296
   },
   "kirdi_zirve": {
    "n": 1,
    "win": 1,
    "sum": 1.303030303030317
+  },
+  "retest_zirve": {
+   "n": 1,
+   "win": 1,
+   "sum": 2.0763358778626007
   }
  }
 }
