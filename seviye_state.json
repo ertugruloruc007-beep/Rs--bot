@@ -1,553 +1,114 @@
 {
  "levels": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "data": {
    "BTCUSDT": [
-    60751.05,
-    58800.0
+    59639.82,
+    50855.0
    ],
    "ETHUSDT": [
-    1698.48,
-    1637.38
+    1670.97,
+    1480.0
    ],
    "SOLUSDT": [
-    73.75,
-    70.38
+    71.53,
+    62.35
    ],
    "ZECUSDT": [
-    830.13,
-    766.71
-   ],
-   "NEARUSDT": [
-    3.433,
-    3.058
+    979.78,
+    683.12
    ],
    "XRPUSDT": [
-    0.9574,
-    0.9241
+    0.9349,
+    0.8359
+   ],
+   "NEARUSDT": [
+    3.559,
+    2.997
    ],
    "BNBUSDT": [
-    574.35,
-    557.37
-   ],
-   "MEMEUSDT": [
-    0.0011,
-    0.000288
-   ],
-   "SOXLBUSDT": [
-    44.85,
-    40.18
+    564.36,
+    500.01
    ],
    "HYPEUSDT": [
-    68.18,
-    64.22
-   ],
-   "SOXLUSDT": [
-    44.91,
-    40.23
-   ],
-   "XAUUSDT": [
-    3686.66,
-    3576.81
-   ],
-   "SNDKUSDT": [
-    92.91,
-    86.19
-   ],
-   "SKHYNIXUSDT": [
-    1002.75,
-    954.79
-   ],
-   "EVAAUSDT": [
-    20.82,
-    12.4634
-   ],
-   "ANTUSDT": [
-    114.85,
-    105.58
-   ],
-   "XAGUSDT": [
-    45.01,
-    42.32
-   ],
-   "NVDAUSDT": [
-    157.34,
-    149.5
-   ],
-   "MUUSDT": [
-    760.93,
-    703.79
-   ],
-   "SOXSUSDT": [
-    46.85,
-    42.25
-   ],
-   "KORUUSDT": [
-    8.133,
-    7.409
-   ],
-   "FIGHTUSDT": [
-    0.029888,
-    0.020547
-   ],
-   "SKHYUSDT": [
-    136.27,
-    129.87
-   ],
-   "BZUSDT": [
-    96.66,
-    94.56
-   ],
-   "SNXXUSDT": [
-    2.254,
-    1.925
-   ],
-   "RIVERUSDT": [
-    0.919,
-    0.672
-   ],
-   "CLUSDT": [
-    88.19,
-    86.19
-   ],
-   "QQQUSDT": [
-    670.65,
-    661.81
-   ],
-   "SPCXUSDT": [
-    140.44,
-    134.62
-   ],
-   "DOGEUSDT": [
-    0.06035,
-    0.05742
-   ],
-   "INTCUSDT": [
-    62.61,
-    58.94
-   ],
-   "1000PEPEUSDT": [
-    0.003508,
-    0.0033239
-   ],
-   "GOOGLUSDT": [
-    300.8,
-    290.16
-   ],
-   "MSTRUSDT": [
-    86.46,
-    82.34
-   ],
-   "BTWUSDT": [
-    2.5461,
-    2.1304
-   ],
-   "TRUMPUSDT": [
-    0.845,
-    0.769
-   ],
-   "TQQQUSDT": [
-    53.17,
-    51.1
-   ],
-   "MUUUSDT": [
-    14.82,
-    12.67
-   ],
-   "SAMSUNGUSDT": [
-    152.34,
-    145.0
-   ],
-   "AMDUSDT": [
-    470.52,
-    444.47
-   ],
-   "EWYUSDT": [
-    150.71,
-    146.13
-   ],
-   "MRVLUSDT": [
-    155.41,
-    140.54
-   ],
-   "ENAUSDT": [
-    0.10861,
-    0.1034
-   ],
-   "NBISUSDT": [
-    105.46,
-    97.39
-   ],
-   "SPYUSDT": [
-    742.16,
-    736.25
-   ],
-   "CRCLUSDT": [
-    51.41,
-    47.96
-   ],
-   "DRAMUSDT": [
-    43.56,
-    41.29
-   ],
-   "VANAUSDT": [
-    0.8888,
-    0.656
-   ],
-   "BLESSUSDT": [
-    0.018686,
-    0.014375
-   ],
-   "TSLAUSDT": [
-    428.36,
-    415.82
-   ],
-   "ADAUSDT": [
-    0.1509,
-    0.1429
-   ],
-   "CRWVUSDT": [
-    53.95,
-    48.15
-   ],
-   "SUIUSDT": [
-    0.6816,
-    0.6545
-   ],
-   "CBRSUSDT": [
-    125.44,
-    110.92
-   ],
-   "MARSCOINUSDT": [
-    0.0502,
-    0.03374
-   ],
-   "APEUSDT": [
-    0.072,
-    0.0552
-   ],
-   "PIEVERSEUSDT": [
-    3.3778,
-    2.5735
-   ],
-   "UNIUSDT": [
-    4.953,
-    4.709
-   ],
-   "LINKUSDT": [
-    9.039,
-    8.776
-   ],
-   "AGTUSDT": [
-    0.02283,
-    0.01431
-   ],
-   "BEUSDT": [
-    229.94,
-    211.05
-   ],
-   "LITEUSDT": [
-    595.97,
-    526.74
-   ],
-   "MONUSDT": [
-    0.01003,
-    0.00826
-   ],
-   "EULUSDT": [
-    1.298,
-    0.9629
-   ],
-   "WLDUSDT": [
-    0.2464,
-    0.2368
-   ],
-   "WLFIUSDT": [
-    0.01527,
-    0.01291
-   ],
-   "AAPLUSDT": [
-    354.83,
-    350.0
-   ],
-   "FILUSDT": [
-    0.5434,
-    0.5073
-   ],
-   "BARDUSDT": [
-    0.0842,
-    0.0693
-   ],
-   "TAOUSDT": [
-    186.38,
-    179.91
-   ],
-   "PAXGUSDT": [
-    3671.53,
-    3566.27
-   ],
-   "AMZNUSDT": [
-    267.4,
-    260.98
-   ],
-   "RAREUSDT": [
-    0.0132,
-    0.01029
-   ],
-   "BULLAUSDT": [
-    0.06398,
-    0.04711
-   ],
-   "METAUSDT": [
-    656.87,
-    638.77
-   ],
-   "BILLUSDT": [
-    0.006098,
-    0.00416
-   ],
-   "AAVEUSDT": [
-    98.53,
-    94.16
-   ],
-   "NATGASUSDT": [
-    3.645,
-    3.464
-   ],
-   "SAHARAUSDT": [
-    0.005675,
-    0.0044
-   ],
-   "SQQQUSDT": [
-    43.64,
-    41.98
-   ],
-   "AVAXUSDT": [
-    6.559,
-    6.348
-   ],
-   "MVLLUSDT": [
-    9.484,
-    7.686
-   ],
-   "XMRUSDT": [
-    403.86,
-    379.08
-   ],
-   "ZHIPUUSDT": [
-    49.57,
-    41.0
-   ],
-   "PUMPUSDT": [
-    0.002963,
-    0.002796
-   ],
-   "LTCUSDT": [
-    43.34,
-    41.51
-   ],
-   "MMTUSDT": [
-    0.1294,
-    0.1103
-   ],
-   "COINUSDT": [
-    111.2,
-    106.53
-   ],
-   "ORCLUSDT": [
-    108.98,
-    104.44
-   ],
-   "INJUSDT": [
-    6.245,
-    5.933
-   ],
-   "AVGOUSDT": [
-    344.38,
-    333.51
-   ],
-   "BCHUSDT": [
-    217.15,
-    211.28
-   ],
-   "ZHONGJIUSDT": [
-    78.43,
-    73.65
-   ],
-   "HOODUSDT": [
-    75.88,
-    72.23
-   ],
-   "USELESSUSDT": [
-    0.10443,
-    0.08891
-   ],
-   "ARBUSDT": [
-    0.11984,
-    0.11451
-   ],
-   "CSOPSKHYNIX2LUSDT": [
-    2.327,
-    2.117
-   ],
-   "LITUSDT": [
-    2.9506,
-    2.6922
-   ],
-   "QNTUSDT": [
-    153.14,
-    141.57
-   ],
-   "HUSDT": [
-    0.00837,
-    0.0064
-   ],
-   "INTWUSDT": [
-    6.208,
-    5.484
+    67.07,
+    57.1
    ],
    "PEPEUSDT": [
-    3.51e-06,
-    3.33e-06
+    3.44e-06,
+    3.07e-06
    ],
-   "NVDABUSDT": [
-    157.22,
-    149.41
+   "SOXLBUSDT": [
+    48.72,
+    39.55
+   ],
+   "DOGEUSDT": [
+    0.0583,
+    0.0526
    ],
    "STRKUSDT": [
-    0.02768,
-    0.02482
+    0.04425,
+    0.02447
    ],
-   "ASTERUSDT": [
-    0.4856,
-    0.4676
+   "UNIUSDT": [
+    4.847,
+    4.228
+   ],
+   "SUIUSDT": [
+    0.6681,
+    0.5913
+   ],
+   "NVDABUSDT": [
+    153.15,
+    145.33
+   ],
+   "ENAUSDT": [
+    0.1085,
+    0.0917
+   ],
+   "ADAUSDT": [
+    0.146,
+    0.1323
+   ],
+   "LINKUSDT": [
+    8.943,
+    8.152
    ],
    "TRXUSDT": [
-    0.2947,
-    0.2885
+    0.292,
+    0.2806
    ],
    "ALGOUSDT": [
-    0.0817,
-    0.0789
+    0.1109,
+    0.0781
+   ],
+   "TAOUSDT": [
+    184.5,
+    162.3
    ],
    "MSTRBUSDT": [
-    86.35,
-    82.3
+    84.7,
+    68.12
    ],
-   "DOTUSDT": [
-    0.6767,
-    0.6544
+   "ASTERUSDT": [
+    0.4746,
+    0.3792
    ],
-   "XLMUSDT": [
-    0.12453,
-    0.12049
-   ],
-   "MINIMAXUSDT": [
-    15.52,
-    13.49
-   ],
-   "MSTUUSDT": [
-    10.75,
-    9.75
-   ],
-   "VVVUSDT": [
-    25.46,
-    22.931
-   ],
-   "AKEUSDT": [
-    0.000961,
-    0.000836
-   ],
-   "ZROUSDT": [
-    1.1118,
-    1.0438
-   ],
-   "ONDOUSDT": [
-    0.285,
-    0.2739
-   ],
-   "BMNRUSDT": [
-    14.49,
-    13.82
-   ],
-   "HBARUSDT": [
-    0.05169,
-    0.04959
+   "LTCUSDT": [
+    41.89,
+    38.31
    ],
    "XAUTUSDT": [
-    3670.85,
-    3567.41
-   ],
-   "FETUSDT": [
-    0.124,
-    0.1182
+    3764.52,
+    3630.92
    ],
    "WBTCUSDT": [
-    60716.87,
-    58821.5
+    59641.39,
+    50702.19
    ]
   }
  },
  "sent": {
-  "2026-12-03|BTCUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|ETHUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|SOLUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|ZECUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|XRPUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|BNBUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|SOXLBUSDT|yaklasiyor_dip": 1796256072,
-  "2026-12-03|SOXLBUSDT|yaklasiyor_zirve": 1796269843,
-  "2026-12-03|SOXLBUSDT|kirdi_zirve": 1796270734,
-  "2026-12-03|HYPEUSDT|yaklasiyor_dip": 1796271944,
-  "2026-12-03|BTCUSDT|kirdi_dip": 1796273154,
-  "2026-12-03|SOXLUSDT|yaklasiyor_zirve": 1796273154,
-  "2026-12-03|XAUUSDT|yaklasiyor_zirve": 1796273154,
-  "2026-12-03|SNDKUSDT|yaklasiyor_zirve": 1796273154,
-  "2026-12-03|ANTUSDT|yaklasiyor_zirve": 1796273154,
-  "2026-12-03|ZECUSDT|kirdi_dip": 1796273154,
-  "2026-12-03|SOXSUSDT|kirdi_dip": 1796273154,
-  "2026-12-03|SKHYUSDT|kirdi_zirve": 1796273154,
-  "2026-12-03|BZUSDT|yaklasiyor_dip": 1796273154,
-  "2026-12-03|SNXXUSDT|yaklasiyor_zirve": 1796273154,
-  "2026-12-03|HYPEUSDT|kirdi_dip": 1796273739,
-  "2026-12-03|XRPUSDT|kirdi_dip": 1796274065,
-  "2026-12-03|BNBUSDT|kirdi_dip": 1796274065,
-  "2026-12-03|SOLUSDT|kirdi_dip": 1796274353,
-  "2026-12-03|ETHUSDT|kirdi_dip": 1796275538,
-  "2026-12-03|NEARUSDT|yaklasiyor_dip": 1796277340,
-  "2026-12-03|NEARUSDT|kirdi_dip": 1796277668,
-  "2026-12-03|PEPEUSDT|kirdi_dip": 1796278853,
-  "2026-12-03|PEPEUSDT|yaklasiyor_dip": 1796279140,
-  "2026-12-03|NVDABUSDT|yaklasiyor_dip": 1796291148,
-  "2026-12-03|NVDABUSDT|kirdi_dip": 1796291751,
-  "2026-12-03|SOXLBUSDT|kirdi_dip": 1796301967,
-  "2026-12-03|ZECUSDT|kirdi_zirve": 1796307059,
-  "2026-12-03|NEARUSDT|kirdi_zirve": 1796308274,
-  "2026-12-03|ADAUSDT|kirdi_dip": 1796308274,
-  "2026-12-03|ENAUSDT|kirdi_dip": 1796308558,
-  "2026-12-03|LINKUSDT|kirdi_dip": 1796308558,
-  "2026-12-03|TAOUSDT|kirdi_dip": 1796308558,
-  "2026-12-03|TRXUSDT|kirdi_dip": 1796308558,
-  "2026-12-03|NEARUSDT|yaklasiyor_zirve": 1796309460,
-  "2026-12-03|UNIUSDT|kirdi_dip": 1796312155,
-  "2026-12-03|SUIUSDT|kirdi_dip": 1796312155,
-  "2026-12-03|ADAUSDT|yaklasiyor_dip": 1796312155,
-  "2026-12-03|DOGEUSDT|kirdi_dip": 1796313359,
-  "2026-12-03|LINKUSDT|yaklasiyor_dip": 1796313686,
-  "2026-12-03|SUIUSDT|yaklasiyor_dip": 1796313954,
-  "2026-12-03|ENAUSDT|yaklasiyor_dip": 1796313954,
-  "2026-12-03|TAOUSDT|yaklasiyor_dip": 1796313954,
-  "2026-12-03|NVDAUSDT|yaklasiyor_dip": 1796315475,
-  "2026-12-03|SPCXUSDT|yaklasiyor_zirve": 1796315475,
-  "2026-12-03|BZUSDT|kirdi_dip": 1796315475,
-  "2026-12-03|CLUSDT|kirdi_dip": 1796315475,
-  "2026-12-03|TRUMPUSDT|kirdi_zirve": 1796315475,
-  "2026-12-03|GOOGLUSDT|yaklasiyor_dip": 1796315475,
-  "2026-12-03|INTCUSDT|kirdi_zirve": 1796315475,
-  "2026-12-03|AVAXUSDT|kirdi_dip": 1796315475,
-  "2026-12-03|TSLAUSDT|yaklasiyor_zirve": 1796315475,
-  "2026-12-03|LTCUSDT|kirdi_dip": 1796315475,
-  "2026-12-03|XAUTUSDT|kirdi_zirve": 1796332252,
-  "2026-12-03|DOGEUSDT|yaklasiyor_dip": 1796333147
+  "2026-12-04|TRXUSDT|yaklasiyor_dip": 1796342473
  }
 }
