@@ -1,142 +1,303 @@
 {
+ "version": 3,
  "levels": {
   "date": "2026-12-04",
   "data": {
-   "BTCUSDT": [
-    59639.82,
-    50855.0
-   ],
-   "ETHUSDT": [
-    1670.97,
-    1480.0
-   ],
-   "SOLUSDT": [
-    71.53,
-    62.35
-   ],
-   "ZECUSDT": [
-    979.78,
-    683.12
-   ],
-   "XRPUSDT": [
-    0.9349,
-    0.8359
-   ],
-   "NEARUSDT": [
-    3.559,
-    2.997
-   ],
-   "BNBUSDT": [
-    564.36,
-    500.01
-   ],
-   "HYPEUSDT": [
-    67.07,
-    57.1
-   ],
-   "PEPEUSDT": [
-    3.44e-06,
-    3.07e-06
-   ],
-   "SOXLBUSDT": [
-    48.72,
-    39.55
-   ],
-   "DOGEUSDT": [
-    0.0583,
-    0.0526
-   ],
-   "STRKUSDT": [
-    0.04425,
-    0.02447
-   ],
-   "UNIUSDT": [
-    4.847,
-    4.228
-   ],
-   "SUIUSDT": [
-    0.6681,
-    0.5913
-   ],
-   "NVDABUSDT": [
-    153.15,
-    145.33
-   ],
-   "ENAUSDT": [
-    0.1085,
-    0.0917
-   ],
-   "ADAUSDT": [
-    0.146,
-    0.1323
-   ],
-   "LINKUSDT": [
-    8.943,
-    8.152
-   ],
-   "TRXUSDT": [
-    0.292,
-    0.2806
-   ],
-   "ALGOUSDT": [
-    0.1109,
-    0.0781
-   ],
-   "TAOUSDT": [
-    184.5,
-    162.3
-   ],
-   "MSTRBUSDT": [
-    84.7,
-    68.12
-   ],
-   "ASTERUSDT": [
-    0.4746,
-    0.3792
-   ],
-   "LTCUSDT": [
-    41.89,
-    38.31
-   ],
-   "XAUTUSDT": [
-    3764.52,
-    3630.92
-   ],
-   "WBTCUSDT": [
-    59641.39,
-    50702.19
-   ],
-   "PAXGUSDT": [
-    3768.0,
-    3629.98
-   ]
+   "BTCUSDT": {
+    "D": [
+     59639.82,
+     50855.0
+    ],
+    "W": [
+     64603.12,
+     57300.38
+    ]
+   },
+   "ETHUSDT": {
+    "D": [
+     1670.97,
+     1480.0
+    ],
+    "W": [
+     1845.07,
+     1603.23
+    ]
+   },
+   "ZECUSDT": {
+    "D": [
+     979.78,
+     683.12
+    ],
+    "W": [
+     903.48,
+     662.62
+    ]
+   },
+   "SOLUSDT": {
+    "D": [
+     71.53,
+     62.35
+    ],
+    "W": [
+     78.48,
+     65.84
+    ]
+   },
+   "XRPUSDT": {
+    "D": [
+     0.9349,
+     0.8359
+    ],
+    "W": [
+     1.026,
+     0.8889
+    ]
+   },
+   "NEARUSDT": {
+    "D": [
+     3.559,
+     2.997
+    ],
+    "W": [
+     3.28,
+     2.714
+    ]
+   },
+   "BNBUSDT": {
+    "D": [
+     564.36,
+     500.01
+    ],
+    "W": [
+     587.36,
+     526.72
+    ]
+   },
+   "HYPEUSDT": {
+    "D": [
+     67.07,
+     57.1
+    ],
+    "W": [
+     69.8,
+     56.12
+    ]
+   },
+   "PEPEUSDT": {
+    "D": [
+     3.44e-06,
+     3.07e-06
+    ],
+    "W": [
+     3.77e-06,
+     3.25e-06
+    ]
+   },
+   "SOXLBUSDT": {
+    "D": [
+     48.72,
+     39.55
+    ],
+    "W": [
+     45.38,
+     24.65
+    ]
+   },
+   "DOGEUSDT": {
+    "D": [
+     0.0583,
+     0.0526
+    ],
+    "W": [
+     0.06024,
+     0.05221
+    ]
+   },
+   "STRKUSDT": {
+    "D": [
+     0.04425,
+     0.02447
+    ],
+    "W": [
+     0.03413,
+     0.02848
+    ]
+   },
+   "NVDABUSDT": {
+    "D": [
+     153.15,
+     145.33
+    ],
+    "W": [
+     171.47,
+     130.54
+    ]
+   },
+   "UNIUSDT": {
+    "D": [
+     4.847,
+     4.228
+    ],
+    "W": [
+     5.312,
+     4.365
+    ]
+   },
+   "SUIUSDT": {
+    "D": [
+     0.6681,
+     0.5913
+    ],
+    "W": [
+     0.7337,
+     0.6141
+    ]
+   },
+   "ENAUSDT": {
+    "D": [
+     0.1085,
+     0.0917
+    ],
+    "W": [
+     0.1155,
+     0.0904
+    ]
+   },
+   "TRXUSDT": {
+    "D": [
+     0.292,
+     0.2806
+    ],
+    "W": [
+     0.3125,
+     0.2967
+    ]
+   },
+   "ALGOUSDT": {
+    "D": [
+     0.1109,
+     0.0781
+    ],
+    "W": [
+     0.0879,
+     0.0746
+    ]
+   },
+   "ADAUSDT": {
+    "D": [
+     0.146,
+     0.1323
+    ],
+    "W": [
+     0.1564,
+     0.1356
+    ]
+   },
+   "LINKUSDT": {
+    "D": [
+     8.943,
+     8.152
+    ],
+    "W": [
+     9.718,
+     8.463
+    ]
+   },
+   "MSTRBUSDT": {
+    "D": [
+     84.7,
+     68.12
+    ],
+    "W": [
+     93.43,
+     70.5
+    ]
+   },
+   "LTCUSDT": {
+    "D": [
+     41.89,
+     38.31
+    ],
+    "W": [
+     45.68,
+     39.5
+    ]
+   }
   }
  },
  "sent": {
-  "2026-12-04|TRXUSDT|yaklasiyor_dip": 1796342473,
-  "2026-12-04|NEARUSDT|yaklasiyor_zirve": 1796344559,
-  "2026-12-04|SOXLBUSDT|yaklasiyor_zirve": 1796346105,
-  "2026-12-04|XAUTUSDT|yaklasiyor_zirve": 1796346105,
-  "2026-12-04|PAXGUSDT|yaklasiyor_zirve": 1796346105,
-  "2026-12-04|SOXLBUSDT|kirdi_zirve": 1796346358,
-  "2026-12-04|SUIUSDT|yaklasiyor_zirve": 1796346663,
-  "2026-12-04|NVDABUSDT|yaklasiyor_dip": 1796353288,
-  "2026-12-04|NVDABUSDT|kirdi_dip": 1796357461,
-  "2026-12-04|XRPUSDT|yaklasiyor_dip": 1796357764,
-  "2026-12-04|XAUTUSDT|yaklasiyor_dip": 1796359862,
-  "2026-12-04|TRXUSDT|kirdi_dip": 1796360148,
-  "2026-12-04|PAXGUSDT|yaklasiyor_dip": 1796360148,
-  "2026-12-04|XRPUSDT|kirdi_dip": 1796363755,
-  "2026-12-04|SOXLBUSDT|yaklasiyor_dip": 1796363755,
-  "2026-12-04|XAUTUSDT|kirdi_dip": 1796364655,
-  "2026-12-04|BTCUSDT|yaklasiyor_dip": 1796367683,
-  "2026-12-04|BTCUSDT|kirdi_dip": 1796370661,
-  "2026-12-04|BNBUSDT|yaklasiyor_dip": 1796370661,
-  "2026-12-04|UNIUSDT|yaklasiyor_dip": 1796370661,
-  "2026-12-04|MSTRBUSDT|yaklasiyor_dip": 1796370950,
-  "2026-12-04|WBTCUSDT|yaklasiyor_dip": 1796371288,
-  "2026-12-04|UNIUSDT|kirdi_dip": 1796372159,
-  "2026-12-04|WBTCUSDT|kirdi_dip": 1796372159,
-  "2026-12-04|BNBUSDT|kirdi_dip": 1796373072
- }
+  "2026-11-30|ETHUSDT|W|kirdi_dip": 1796380345,
+  "2026-11-30|NEARUSDT|W|kirdi_zirve": 1796380345,
+  "2026-11-30|UNIUSDT|W|kirdi_dip": 1796380345,
+  "2026-12-04|XRPUSDT|D|kirdi_dip": 1796380345
+ },
+ "breaks": {
+  "2026-11-30|ETHUSDT|W|-1": {
+   "level": 1603.23,
+   "away": 1.2749262426476584,
+   "retested": false,
+   "t": 1796380345135
+  },
+  "2026-12-04|XRPUSDT|D|-1": {
+   "level": 0.8359,
+   "away": 1.3279100370857757,
+   "retested": false,
+   "t": 1796380345135
+  },
+  "2026-11-30|NEARUSDT|W|1": {
+   "level": 3.28,
+   "away": 0.6097560975609762,
+   "retested": false,
+   "t": 1796380345135
+  },
+  "2026-11-30|UNIUSDT|W|-1": {
+   "level": 4.365,
+   "away": 1.237113402061862,
+   "retested": false,
+   "t": 1796380345135
+  }
+ },
+ "signals": [
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_dip",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": -1,
+   "entry": 1582.79,
+   "level": 1603.23,
+   "t0": 1796380345135,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": 1,
+   "entry": 3.3,
+   "level": 3.28,
+   "t0": 1796380345135,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "UNIUSDT",
+   "kind": "kirdi_dip",
+   "nm": "ge\u00e7en haftan\u0131n",
+   "d": -1,
+   "entry": 4.311,
+   "level": 4.365,
+   "t0": 1796380345135,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.8248,
+   "level": 0.8359,
+   "t0": 1796380345135,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
+ "stats": {}
 }
