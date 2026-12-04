@@ -335,22 +335,12 @@
   },
   "2026-12-04|KORUBUSDT|D|-1": {
    "level": 7.65,
-   "away": 0.6535947712418394,
+   "away": 1.9607843137254948,
    "retested": false,
    "t": 1796388943780
   }
  },
  "signals": [
-  {
-   "sym": "MSTRBUSDT",
-   "kind": "kirdi_dip",
-   "nm": "ge\u00e7en haftan\u0131n",
-   "d": -1,
-   "entry": 70.22,
-   "level": 70.5,
-   "t0": 1796381745522,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "STRKUSDT",
    "kind": "kirdi_zirve",
@@ -384,14 +374,14 @@
  ],
  "stats": {
   "all": {
-   "n": 7,
+   "n": 8,
    "win": 2,
-   "sum": -0.19835844922411194
+   "sum": -2.1493695571705773
   },
   "kirdi_dip": {
-   "n": 5,
+   "n": 6,
    "win": 0,
-   "sum": -3.5777246301170296
+   "sum": -5.528735738063495
   },
   "kirdi_zirve": {
    "n": 1,
