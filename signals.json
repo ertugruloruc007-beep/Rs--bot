@@ -84,16 +84,40 @@
    "d": -1,
    "entry": 154.4,
    "t0": 1796424037683
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": -1,
+   "entry": 0.7495,
+   "t0": 1796424341726
+  },
+  {
+   "sym": "UNIUSDT",
+   "d": -1,
+   "entry": 3.91,
+   "t0": 1796424341726
+  },
+  {
+   "sym": "SUIUSDT",
+   "d": -1,
+   "entry": 0.5834,
+   "t0": 1796424341726
+  },
+  {
+   "sym": "AVAXUSDT",
+   "d": -1,
+   "entry": 5.682,
+   "t0": 1796424341726
   }
  ],
  "sent": {
   "XAUTUSDT|high": 1796420436696,
   "MSTRBUSDT|low": 1796405447193,
   "SOLUSDT|low": 1796424037683,
-  "XRPUSDT|low": 1796414727736,
+  "XRPUSDT|low": 1796424341726,
   "TRXUSDT|low": 1796406037171,
   "BNBUSDT|low": 1796424037683,
-  "SUIUSDT|low": 1796416246498,
+  "SUIUSDT|low": 1796424341726,
   "LINKUSDT|low": 1796424037683,
   "LTCUSDT|low": 1796423131120,
   "BTCUSDT|low": 1796424037683,
@@ -106,7 +130,9 @@
   "ADAUSDT|low": 1796424037683,
   "NVDABUSDT|low": 1796421036929,
   "PEPEUSDT|low": 1796423896301,
-  "ETHUSDT|low": 1796424037683
+  "ETHUSDT|low": 1796424037683,
+  "UNIUSDT|low": 1796424341726,
+  "AVAXUSDT|low": 1796424341726
  },
  "stats": {
   "n": 569,
