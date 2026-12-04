@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": -1,
-   "entry": 63.54,
-   "t0": 1796407539192
-  },
-  {
    "sym": "BTCUSDT",
    "d": -1,
    "entry": 49546.52,
@@ -90,10 +84,21 @@
    "d": -1,
    "entry": 0.7688,
    "t0": 1796414727736
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": -1,
+   "entry": 479.11,
+   "t0": 1796415036774
+  },
+  {
+   "sym": "LTCUSDT",
+   "d": -1,
+   "entry": 37.6,
+   "t0": 1796415036774
   }
  ],
  "sent": {
-  "STRKUSDT|high": 1796393137027,
   "XAUTUSDT|high": 1796411129749,
   "MUBUSDT|low": 1796396729807,
   "SOXLBUSDT|low": 1796397334709,
@@ -101,10 +106,10 @@
   "SOLUSDT|low": 1796413826391,
   "XRPUSDT|low": 1796414727736,
   "TRXUSDT|low": 1796406037171,
-  "BNBUSDT|low": 1796407254846,
+  "BNBUSDT|low": 1796415036774,
   "SUIUSDT|low": 1796410855804,
   "LINKUSDT|low": 1796410855804,
-  "LTCUSDT|low": 1796410855804,
+  "LTCUSDT|low": 1796415036774,
   "BTCUSDT|low": 1796413826391,
   "WBTCUSDT|low": 1796413826391,
   "ALGOUSDT|low": 1796410527859,
@@ -112,8 +117,8 @@
   "PAXGUSDT|high": 1796412040502
  },
  "stats": {
-  "n": 545,
-  "win": 265,
-  "sum": 90.83213467100225
+  "n": 546,
+  "win": 266,
+  "sum": 93.05120926968024
  }
 }
