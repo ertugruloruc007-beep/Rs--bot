@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "XAUTUSDT",
-   "d": -1,
-   "entry": 3687.96,
-   "t0": 1796391634733
-  },
-  {
    "sym": "NVDABUSDT",
    "d": -1,
    "entry": 139.67,
@@ -42,13 +36,19 @@
    "d": -1,
    "entry": 64.27,
    "t0": 1796397934271
+  },
+  {
+   "sym": "XAUTUSDT",
+   "d": -1,
+   "entry": 3715.59,
+   "t0": 1796399139399
   }
  ],
  "sent": {
   "STRKUSDT|high": 1796393137027,
   "ALGOUSDT|high": 1796388335845,
   "TRXUSDT|high": 1796389711454,
-  "XAUTUSDT|high": 1796391634733,
+  "XAUTUSDT|high": 1796399139399,
   "NVDABUSDT|low": 1796392857290,
   "MUBUSDT|low": 1796396729807,
   "SOXLBUSDT|low": 1796397334709,
@@ -56,8 +56,8 @@
   "SOLUSDT|low": 1796397934271
  },
  "stats": {
-  "n": 530,
+  "n": 531,
   "win": 255,
-  "sum": 88.10597257410882
+  "sum": 87.70385324526578
  }
 }

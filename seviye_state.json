@@ -301,7 +301,7 @@
   },
   "2026-12-04|TRXUSDT|D|-1": {
    "level": 0.2806,
-   "away": 0.10691375623664379,
+   "away": 0.2494654312188289,
    "retested": false,
    "t": 1796380859481
   },
@@ -379,16 +379,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "KORUBUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 7.66,
-   "level": 7.65,
-   "t0": 1796391657611,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "KORUBUSDT",
    "kind": "kirdi_dip",
@@ -492,9 +482,9 @@
  ],
  "stats": {
   "all": {
-   "n": 14,
-   "win": 7,
-   "sum": 13.923405189246129
+   "n": 15,
+   "win": 8,
+   "sum": 16.92601615530358
   },
   "kirdi_dip": {
    "n": 8,
@@ -512,9 +502,9 @@
    "sum": 6.288093701787734
   },
   "retest_dip": {
-   "n": 2,
-   "win": 1,
-   "sum": 2.457897132453335
+   "n": 3,
+   "win": 2,
+   "sum": 5.460508098510786
   }
  }
 }
