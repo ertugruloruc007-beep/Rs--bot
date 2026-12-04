@@ -90,6 +90,24 @@
    "d": -1,
    "entry": 3763.17,
    "t0": 1796412040502
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": -1,
+   "entry": 48811.52,
+   "t0": 1796413826391
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 62.4,
+   "t0": 1796413826391
+  },
+  {
+   "sym": "WBTCUSDT",
+   "d": -1,
+   "entry": 48898.38,
+   "t0": 1796413826391
   }
  ],
  "sent": {
@@ -99,15 +117,15 @@
   "MUBUSDT|low": 1796396729807,
   "SOXLBUSDT|low": 1796397334709,
   "MSTRBUSDT|low": 1796405447193,
-  "SOLUSDT|low": 1796407539192,
+  "SOLUSDT|low": 1796413826391,
   "XRPUSDT|low": 1796409936336,
   "TRXUSDT|low": 1796406037171,
   "BNBUSDT|low": 1796407254846,
   "SUIUSDT|low": 1796410855804,
   "LINKUSDT|low": 1796410855804,
   "LTCUSDT|low": 1796410855804,
-  "BTCUSDT|low": 1796408434784,
-  "WBTCUSDT|low": 1796408434784,
+  "BTCUSDT|low": 1796413826391,
+  "WBTCUSDT|low": 1796413826391,
   "ALGOUSDT|low": 1796410527859,
   "ZECUSDT|high": 1796411436971,
   "PAXGUSDT|high": 1796412040502
