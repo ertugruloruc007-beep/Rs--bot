@@ -18,6 +18,12 @@
    "d": -1,
    "entry": 0.2846,
    "t0": 1796389711454
+  },
+  {
+   "sym": "XAUTUSDT",
+   "d": -1,
+   "entry": 3687.96,
+   "t0": 1796391634733
   }
  ],
  "sent": {
@@ -28,7 +34,8 @@
   "XAUTUSDT|low": 1796374414331,
   "STRKUSDT|high": 1796387450787,
   "ALGOUSDT|high": 1796388335845,
-  "TRXUSDT|high": 1796389711454
+  "TRXUSDT|high": 1796389711454,
+  "XAUTUSDT|high": 1796391634733
  },
  "stats": {
   "n": 527,

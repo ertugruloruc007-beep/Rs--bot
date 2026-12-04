@@ -249,7 +249,8 @@
   "2026-11-30|STRKUSDT|W|retest_zirve": 1796387157,
   "2026-11-30|SOLUSDT|W|kirdi_dip": 1796389554,
   "2026-12-04|NVDABUSDT|D|kirdi_dip": 1796390156,
-  "2026-11-30|SOLUSDT|W|retest_dip": 1796391351
+  "2026-11-30|SOLUSDT|W|retest_dip": 1796391351,
+  "2026-12-04|KORUBUSDT|D|retest_dip": 1796391657
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -339,7 +340,7 @@
   "2026-12-04|KORUBUSDT|D|-1": {
    "level": 7.65,
    "away": 2.0915032679738577,
-   "retested": false,
+   "retested": true,
    "t": 1796388943780
   },
   "2026-11-30|SOLUSDT|W|-1": {
@@ -408,6 +409,16 @@
    "entry": 65.91,
    "level": 65.84,
    "t0": 1796391351032,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "KORUBUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 7.66,
+   "level": 7.65,
+   "t0": 1796391657611,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
