@@ -1,8 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 56.67,
+   "t0": 1796466646031
+  }
+ ],
  "sent": {
-  "STRKUSDT|high": 1796445328177
+  "STRKUSDT|high": 1796445328177,
+  "HYPEUSDT|low": 1796466646031
  },
  "stats": {
   "n": 629,
