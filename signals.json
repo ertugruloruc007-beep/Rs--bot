@@ -18,6 +18,12 @@
    "d": -1,
    "entry": 0.1344,
    "t0": 1796505578733
+  },
+  {
+   "sym": "HBARUSDT",
+   "d": -1,
+   "entry": 0.0476,
+   "t0": 1796506529965
   }
  ],
  "sent": {
@@ -26,7 +32,7 @@
   "ASTERUSDT|high": 1796491528458,
   "GRAMUSDT|high": 1796501129511,
   "PEPEUSDT|high": 1796495727143,
-  "HBARUSDT|high": 1796492439780,
+  "HBARUSDT|high": 1796506529965,
   "CKBUSDT|high": 1796505336219,
   "ALGOUSDT|high": 1796505578733
  },
