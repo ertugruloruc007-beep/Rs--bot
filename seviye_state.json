@@ -629,32 +629,12 @@
   },
   "2026-12-05|ALGOUSDT|D|1": {
    "level": 0.1095,
-   "away": 4.840182648401826,
+   "away": 6.027397260273968,
    "retested": false,
    "t": 1796480464955
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 41899.2,
-   "level": 42000.0,
-   "t0": 1796475066689,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04299,
-   "level": 0.04302,
-   "t0": 1796475066689,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "LINKUSDT",
    "kind": "yaklasiyor_dip",
@@ -728,14 +708,14 @@
  ],
  "stats": {
   "all": {
-   "n": 32,
+   "n": 34,
    "win": 19,
-   "sum": 38.53555470968395
+   "sum": 34.0824892746816
   },
   "kirdi_dip": {
-   "n": 15,
+   "n": 17,
    "win": 7,
-   "sum": 8.412564414896561
+   "sum": 3.9594989798942155
   },
   "kirdi_zirve": {
    "n": 3,
