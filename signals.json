@@ -1,19 +1,11 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "STRKUSDT",
-   "d": -1,
-   "entry": 0.03841,
-   "t0": 1796445328177
-  }
- ],
+ "signals": [],
  "sent": {
   "MSTRBUSDT|low": 1796435135211,
   "SOLUSDT|low": 1796434835408,
   "SUIUSDT|low": 1796435135211,
   "LINKUSDT|low": 1796433041622,
-  "LTCUSDT|low": 1796430929332,
   "BTCUSDT|low": 1796435727077,
   "WBTCUSDT|low": 1796433041622,
   "DOGEUSDT|low": 1796437529689,
@@ -32,8 +24,8 @@
   "STRKUSDT|high": 1796445328177
  },
  "stats": {
-  "n": 628,
+  "n": 629,
   "win": 319,
-  "sum": 192.0314491469905
+  "sum": 190.10486752762054
  }
 }
