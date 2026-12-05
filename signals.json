@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": -1,
-   "entry": 2.66e-06,
-   "t0": 1796438746224
-  },
-  {
    "sym": "XPLUSDT",
    "d": -1,
    "entry": 0.02808,
@@ -23,7 +17,6 @@
  "sent": {
   "MSTRBUSDT|low": 1796435135211,
   "SOLUSDT|low": 1796434835408,
-  "XRPUSDT|low": 1796424341726,
   "SUIUSDT|low": 1796435135211,
   "LINKUSDT|low": 1796433041622,
   "LTCUSDT|low": 1796430929332,
@@ -52,8 +45,8 @@
   "STRKUSDT|high": 1796445328177
  },
  "stats": {
-  "n": 626,
+  "n": 627,
   "win": 319,
-  "sum": 200.67378147353335
+  "sum": 196.16250327804462
  }
 }
