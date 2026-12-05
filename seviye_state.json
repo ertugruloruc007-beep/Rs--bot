@@ -629,22 +629,12 @@
   },
   "2026-12-05|ALGOUSDT|D|1": {
    "level": 0.1095,
-   "away": 7.305936073059355,
+   "away": 9.315068493150685,
    "retested": false,
    "t": 1796480464955
   }
  },
  "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1300.45,
-   "level": 1300.0,
-   "t0": 1796478956326,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ALGOUSDT",
    "kind": "kirdi_zirve",
@@ -658,9 +648,9 @@
  ],
  "stats": {
   "all": {
-   "n": 39,
-   "win": 20,
-   "sum": 32.22712794014661
+   "n": 40,
+   "win": 21,
+   "sum": 32.61853091603956
   },
   "kirdi_dip": {
    "n": 18,
@@ -683,9 +673,9 @@
    "sum": 16.307822264641437
   },
   "yaklasiyor_dip": {
-   "n": 4,
-   "win": 2,
-   "sum": 3.924664536897382
+   "n": 5,
+   "win": 3,
+   "sum": 4.316067512790333
   }
  },
  "perps": {
