@@ -636,16 +636,6 @@
  },
  "signals": [
   {
-   "sym": "LINKUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 6.941,
-   "level": 6.926,
-   "t0": 1796476261051,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -708,9 +698,9 @@
  ],
  "stats": {
   "all": {
-   "n": 34,
-   "win": 19,
-   "sum": 34.0824892746816
+   "n": 35,
+   "win": 20,
+   "sum": 36.63255410683836
   },
   "kirdi_dip": {
    "n": 17,
@@ -733,9 +723,9 @@
    "sum": 19.82200224207168
   },
   "yaklasiyor_dip": {
-   "n": 3,
-   "win": 1,
-   "sum": 1.37459970474062
+   "n": 4,
+   "win": 2,
+   "sum": 3.924664536897382
   }
  },
  "perps": {
