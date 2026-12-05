@@ -630,16 +630,6 @@
  "signals": [
   {
    "sym": "NEARUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.7,
-   "level": 2.7,
-   "t0": 1796471756226,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "NEARUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -751,9 +741,9 @@
  ],
  "stats": {
   "all": {
-   "n": 28,
-   "win": 16,
-   "sum": 34.2257493482652
+   "n": 29,
+   "win": 17,
+   "sum": 36.447971570487425
   },
   "kirdi_dip": {
    "n": 14,
@@ -771,9 +761,9 @@
    "sum": 5.2328450830032125
   },
   "retest_dip": {
-   "n": 7,
-   "win": 6,
-   "sum": 17.599780019849455
+   "n": 8,
+   "win": 7,
+   "sum": 19.82200224207168
   },
   "yaklasiyor_dip": {
    "n": 1,
