@@ -599,7 +599,7 @@
   },
   "2026-12-05|STRKUSDT|D|1": {
    "level": 0.03657,
-   "away": 27.97374897456933,
+   "away": 29.778506972928643,
    "retested": false,
    "t": 1796442354273
   },
@@ -635,16 +635,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1285.84,
-   "level": 1300.0,
-   "t0": 1796477152330,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "BTCUSDT",
    "kind": "retest_dip",
@@ -698,14 +688,14 @@
  ],
  "stats": {
   "all": {
-   "n": 35,
+   "n": 36,
    "win": 20,
-   "sum": 36.63255410683836
+   "sum": 35.741307917576854
   },
   "kirdi_dip": {
-   "n": 17,
+   "n": 18,
    "win": 7,
-   "sum": 3.9594989798942155
+   "sum": 3.068252790632708
   },
   "kirdi_zirve": {
    "n": 3,
