@@ -333,7 +333,9 @@
   "2026-12-05|NEARUSDT|D|retest_dip": 1796471756,
   "2026-12-05|NEARUSDT|D|yaklasiyor_dip": 1796472082,
   "2026-12-05|NEARUSDT|D|kirdi_dip": 1796472352,
-  "2026-12-05|BTCUSDT|D|yaklasiyor_dip": 1796473555
+  "2026-12-05|BTCUSDT|D|yaklasiyor_dip": 1796473555,
+  "2026-12-05|BTCUSDT|D|kirdi_dip": 1796475066,
+  "2026-12-05|DOGEUSDT|D|kirdi_dip": 1796475066
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -560,7 +562,7 @@
   },
   "2026-12-05|NEARUSDT|D|-1": {
    "level": 2.7,
-   "away": 2.111111111111125,
+   "away": 3.9259259259259376,
    "retested": true,
    "t": 1796436073397
   },
@@ -572,13 +574,13 @@
   },
   "2026-12-05|ZECUSDT|D|-1": {
    "level": 858.18,
-   "away": 9.867393786851238,
+   "away": 10.974387657600964,
    "retested": false,
    "t": 1796436846754
   },
   "2026-12-05|HYPEUSDT|D|-1": {
    "level": 57.76,
-   "away": 3.064404432132957,
+   "away": 3.5145429362880907,
    "retested": true,
    "t": 1796437877845
   },
@@ -599,19 +601,21 @@
    "away": 1.9911504424778719,
    "retested": false,
    "t": 1796451355802
+  },
+  "2026-12-05|BTCUSDT|D|-1": {
+   "level": 42000.0,
+   "away": 0.24000000000000693,
+   "retested": false,
+   "t": 1796475066689
+  },
+  "2026-12-05|DOGEUSDT|D|-1": {
+   "level": 0.04302,
+   "away": 0.06973500697350592,
+   "retested": false,
+   "t": 1796475066689
   }
  },
  "signals": [
-  {
-   "sym": "TRXUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.2601,
-   "level": 0.2615,
-   "t0": 1796467560545,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "NEARUSDT",
    "kind": "retest_dip",
@@ -651,18 +655,38 @@
    "level": 42000.0,
    "t0": 1796473555415,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 41899.2,
+   "level": 42000.0,
+   "t0": 1796475066689,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.04299,
+   "level": 0.04302,
+   "t0": 1796475066689,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 27,
-   "win": 15,
-   "sum": 33.687494830771925
+   "n": 28,
+   "win": 16,
+   "sum": 34.2257493482652
   },
   "kirdi_dip": {
-   "n": 13,
-   "win": 5,
-   "sum": 7.355407006372905
+   "n": 14,
+   "win": 6,
+   "sum": 7.8936615238661805
   },
   "kirdi_zirve": {
    "n": 3,
