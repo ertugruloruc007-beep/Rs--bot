@@ -599,7 +599,7 @@
   },
   "2026-12-05|STRKUSDT|D|1": {
    "level": 0.03657,
-   "away": 29.778506972928643,
+   "away": 32.07547169811322,
    "retested": false,
    "t": 1796442354273
   },
@@ -629,22 +629,12 @@
   },
   "2026-12-05|ALGOUSDT|D|1": {
    "level": 0.1095,
-   "away": 6.849315068493158,
+   "away": 7.305936073059355,
    "retested": false,
    "t": 1796480464955
   }
  },
  "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1299.2,
-   "level": 1300.0,
-   "t0": 1796478356266,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ETHUSDT",
    "kind": "yaklasiyor_dip",
@@ -668,9 +658,9 @@
  ],
  "stats": {
   "all": {
-   "n": 38,
+   "n": 39,
    "win": 20,
-   "sum": 32.71512055098404
+   "sum": 32.22712794014661
   },
   "kirdi_dip": {
    "n": 18,
@@ -688,9 +678,9 @@
    "sum": 5.2328450830032125
   },
   "retest_dip": {
-   "n": 10,
+   "n": 11,
    "win": 7,
-   "sum": 16.795814875478865
+   "sum": 16.307822264641437
   },
   "yaklasiyor_dip": {
    "n": 4,
