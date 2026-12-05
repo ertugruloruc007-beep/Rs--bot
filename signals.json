@@ -42,6 +42,12 @@
    "d": -1,
    "entry": 0.02574,
    "t0": 1796484033826
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.04683,
+   "t0": 1796484328051
   }
  ],
  "sent": {
@@ -79,7 +85,7 @@
   "ANTBUSDT|high": 1796476241685,
   "TRUMPUSDT|low": 1796476241685,
   "FILUSDT|low": 1796476241685,
-  "STRKUSDT|high": 1796480436525,
+  "STRKUSDT|high": 1796484328051,
   "ALGOUSDT|high": 1796480726997,
   "BCHUSDT|low": 1796483734888
  },
