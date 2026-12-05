@@ -603,16 +603,6 @@
  },
  "signals": [
   {
-   "sym": "HYPEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 57.51,
-   "level": 57.76,
-   "t0": 1796467255437,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "TRXUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -665,14 +655,14 @@
  ],
  "stats": {
   "all": {
-   "n": 26,
-   "win": 14,
-   "sum": 30.801040301124914
+   "n": 27,
+   "win": 15,
+   "sum": 33.687494830771925
   },
   "kirdi_dip": {
-   "n": 12,
-   "win": 4,
-   "sum": 4.468952476725896
+   "n": 13,
+   "win": 5,
+   "sum": 7.355407006372905
   },
   "kirdi_zirve": {
    "n": 3,
