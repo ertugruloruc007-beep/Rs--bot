@@ -336,7 +336,8 @@
   "2026-12-05|BTCUSDT|D|yaklasiyor_dip": 1796473555,
   "2026-12-05|BTCUSDT|D|kirdi_dip": 1796475066,
   "2026-12-05|DOGEUSDT|D|kirdi_dip": 1796475066,
-  "2026-12-05|LINKUSDT|D|yaklasiyor_dip": 1796476261
+  "2026-12-05|LINKUSDT|D|yaklasiyor_dip": 1796476261,
+  "2026-12-05|ETHUSDT|D|kirdi_dip": 1796477152
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -614,6 +615,12 @@
    "away": 1.999070199907019,
    "retested": false,
    "t": 1796475066689
+  },
+  "2026-12-05|ETHUSDT|D|-1": {
+   "level": 1300.0,
+   "away": 1.0892307692307754,
+   "retested": false,
+   "t": 1796477152330
   }
  },
  "signals": [
@@ -685,6 +692,16 @@
    "entry": 6.941,
    "level": 6.926,
    "t0": 1796476261051,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1285.84,
+   "level": 1300.0,
+   "t0": 1796477152330,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
