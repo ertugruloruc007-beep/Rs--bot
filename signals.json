@@ -186,6 +186,24 @@
    "d": -1,
    "entry": 0.1872,
    "t0": 1796429439338
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 36.26,
+   "t0": 1796429738520
+  },
+  {
+   "sym": "AVAXUSDT",
+   "d": -1,
+   "entry": 5.383,
+   "t0": 1796429738520
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": -1,
+   "entry": 129.51,
+   "t0": 1796429738520
   }
  ],
  "sent": {
@@ -209,14 +227,15 @@
   "PEPEUSDT|low": 1796423896301,
   "ETHUSDT|low": 1796429439338,
   "UNIUSDT|low": 1796429129509,
-  "AVAXUSDT|low": 1796424341726,
+  "AVAXUSDT|low": 1796429738520,
   "NEARUSDT|low": 1796429439338,
   "ENAUSDT|low": 1796428528543,
   "STRKUSDT|low": 1796424635800,
-  "SOXLBUSDT|low": 1796424931922,
+  "SOXLBUSDT|low": 1796429738520,
   "KORUBUSDT|low": 1796425259963,
   "ALGOUSDT|high": 1796428855824,
-  "WLDUSDT|low": 1796429439338
+  "WLDUSDT|low": 1796429439338,
+  "SPCXBUSDT|low": 1796429738520
  },
  "stats": {
   "n": 572,
