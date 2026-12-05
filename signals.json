@@ -42,6 +42,18 @@
    "d": -1,
    "entry": 0.001705,
    "t0": 1796492736155
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": -1,
+   "entry": 2.99e-06,
+   "t0": 1796495727143
+  },
+  {
+   "sym": "GRAMUSDT",
+   "d": -1,
+   "entry": 0.775,
+   "t0": 1796495727143
   }
  ],
  "sent": {
@@ -71,8 +83,8 @@
   "ALGOUSDT|high": 1796480726997,
   "BCHUSDT|low": 1796488529587,
   "ASTERUSDT|high": 1796491528458,
-  "GRAMUSDT|high": 1796491528458,
-  "PEPEUSDT|high": 1796491849676,
+  "GRAMUSDT|high": 1796495727143,
+  "PEPEUSDT|high": 1796495727143,
   "HBARUSDT|high": 1796492439780,
   "CKBUSDT|high": 1796492736155
  },
