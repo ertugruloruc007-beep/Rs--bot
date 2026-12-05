@@ -599,7 +599,7 @@
   },
   "2026-12-05|STRKUSDT|D|1": {
    "level": 0.03657,
-   "away": 23.161060978944487,
+   "away": 23.57123325129889,
    "retested": false,
    "t": 1796442354273
   },
@@ -629,22 +629,12 @@
   },
   "2026-12-05|ALGOUSDT|D|1": {
    "level": 0.1095,
-   "away": 2.648401826484018,
+   "away": 2.8310502283105072,
    "retested": false,
    "t": 1796480464955
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 42087.37,
-   "level": 42000.0,
-   "t0": 1796473555415,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "BTCUSDT",
    "kind": "kirdi_dip",
@@ -738,9 +728,9 @@
  ],
  "stats": {
   "all": {
-   "n": 31,
-   "win": 18,
-   "sum": 36.15386633143651
+   "n": 32,
+   "win": 19,
+   "sum": 38.53555470968395
   },
   "kirdi_dip": {
    "n": 15,
@@ -763,9 +753,9 @@
    "sum": 19.82200224207168
   },
   "yaklasiyor_dip": {
-   "n": 2,
-   "win": 0,
-   "sum": -1.0070886735068174
+   "n": 3,
+   "win": 1,
+   "sum": 1.37459970474062
   }
  },
  "perps": {
