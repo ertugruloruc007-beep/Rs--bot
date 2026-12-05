@@ -36,6 +36,12 @@
    "d": -1,
    "entry": 0.0468,
    "t0": 1796492439780
+  },
+  {
+   "sym": "CKBUSDT",
+   "d": -1,
+   "entry": 0.001705,
+   "t0": 1796492736155
   }
  ],
  "sent": {
@@ -79,7 +85,8 @@
   "ASTERUSDT|high": 1796491528458,
   "GRAMUSDT|high": 1796491528458,
   "PEPEUSDT|high": 1796491849676,
-  "HBARUSDT|high": 1796492439780
+  "HBARUSDT|high": 1796492439780,
+  "CKBUSDT|high": 1796492736155
  },
  "stats": {
   "n": 673,
