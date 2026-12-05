@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -11,6 +12,13 @@ MANUAL = os.environ.get("MANUAL_RUN") == "true"   # sadece elle "Run workflow" i
 
 SPOT = "https://data-api.binance.vision/api/v3"
 FUT = "https://fapi.binance.com/fapi/v1"
+S3_LIST = "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision"   # halka acik Binance veri deposu
+
+# ---- NE UYARISI GELSIN ----
+USE_WEEKLY = False           # True: gecen haftanin zirve/dibi de izlenir (kapali: sadece dunun)
+SEND_BREAKS = True           # dunun zirve/dibini kirma uyarilari
+SEND_RETESTS = True          # kirilimdan sonra geri test uyarilari
+USE_PERP_FILTER = True       # sadece Binance vadeli (perpetual) kontrati olan coinler taranir
 
 # ---- SEVIYE AYARLARI ----
 NEAR_PCT = 0.7               # fiyat seviyeye bu yuzdeden yakinsa "yaklasiyor"
@@ -114,7 +122,7 @@ def looks_stable(t):
 def send(text):
     requests.post(
         f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-        json={"chat_id": CHAT_ID, "text": text},
+        json={"chat_id": CHAT_ID, "text": text, "disable_web_page_preview": True},
         timeout=20,
     )
 
@@ -163,15 +171,45 @@ def rsi_last(closes, period=14):
     return r
 
 
+def fetch_perp_symbols():
+    """Binance USD-M vadeli (perpetual) sembol listesi (halka acik veri deposundan). Alinamazsa None."""
+    syms, marker = set(), ""
+    try:
+        for _ in range(4):
+            params = {"delimiter": "/", "prefix": "data/futures/um/daily/klines/"}
+            if marker:
+                params["marker"] = marker
+            r = requests.get(S3_LIST, params=params, timeout=30)
+            if r.status_code != 200:
+                return None
+            xml = r.text
+            found = re.findall(r"<Prefix>data/futures/um/daily/klines/([^/<]+)/</Prefix>", xml)
+            syms.update(found)
+            if "<IsTruncated>true</IsTruncated>" not in xml or not found:
+                break
+            m = re.search(r"<NextMarker>([^<]+)</NextMarker>", xml)
+            marker = m.group(1) if m else f"data/futures/um/daily/klines/{found[-1]}/"
+    except Exception:
+        return None
+    return sorted(syms) or None
+
+
+def has_perp(sym, perps):
+    """Spot sembolunun vadeli karsiligi var mi? (1000PEPEUSDT gibi carpanli adlar dahil)"""
+    cands = {sym, "1000" + sym, "10000" + sym, "1000000" + sym, "1M" + sym}
+    return any(c in perps for c in cands)
+
+
 def get_levels(base, sym, today_ms, week_ms):
-    """Dunun ve gecen haftanin (UTC) en yuksek / en dusuk fiyatlari."""
+    """Dunun ve (istenirse) gecen haftanin (UTC) en yuksek / en dusuk fiyatlari."""
     out = {}
     k = get_list(base + "/klines", {"symbol": sym, "interval": "1d", "limit": 3})
     if k and len(k) >= 2 and abs(int(k[-2][0]) - (today_ms - 86400000)) <= 1000:
         out["D"] = [float(k[-2][2]), float(k[-2][3])]
-    k = get_list(base + "/klines", {"symbol": sym, "interval": "1w", "limit": 3})
-    if k and len(k) >= 2 and abs(int(k[-2][0]) - (week_ms - 7 * 86400000)) <= 1000:
-        out["W"] = [float(k[-2][2]), float(k[-2][3])]
+    if USE_WEEKLY:
+        k = get_list(base + "/klines", {"symbol": sym, "interval": "1w", "limit": 3})
+        if k and len(k) >= 2 and abs(int(k[-2][0]) - (week_ms - 7 * 86400000)) <= 1000:
+            out["W"] = [float(k[-2][2]), float(k[-2][3])]
     return out
 
 
@@ -204,6 +242,7 @@ def load_state():
     st.setdefault("breaks", {})
     st.setdefault("signals", [])
     st.setdefault("stats", {})
+    st.setdefault("perps", {"date": "", "list": []})
     return st
 
 
@@ -326,6 +365,17 @@ def main():
         and float(t["quoteVolume"]) >= MIN_VOL_24H
         and not looks_stable(t)
     ]
+    perp_note = ""
+    if USE_PERP_FILTER and base == SPOT:               # spot verisiyle calisiyorsak vadeli olmayanlari ele
+        if state["perps"].get("date") != date or not state["perps"].get("list"):
+            lst = fetch_perp_symbols()
+            if lst:
+                state["perps"] = {"date": date, "list": lst}
+        perps = set(state["perps"].get("list", []))
+        if perps:
+            pairs = [t for t in pairs if has_perp(t["symbol"], perps)]
+        else:
+            perp_note = " (vadeli listesi alınamadı, tüm coinler tarandı)"
     pairs.sort(key=lambda t: float(t["quoteVolume"]), reverse=True)
     top = pairs[:TOP_N]
 
@@ -346,7 +396,7 @@ def main():
                 lv = get_levels(base, sym, today_ms, week_ms)
                 levels[sym] = lv
             cands = []                                   # (kind, lname, hi, lo, lid, bk)
-            for lname in ("W", "D"):
+            for lname in (("W", "D") if USE_WEEKLY else ("D",)):
                 if lname not in lv:
                     continue
                 hi, lo = lv[lname]
@@ -364,13 +414,15 @@ def main():
                         rec = breaks[bk] = {"level": lvl, "away": dist, "retested": False, "t": now_ms}
                     elif rec is not None and dist > rec["away"]:
                         rec["away"] = dist
-                    if (rec and not rec["retested"] and rec["away"] >= RETEST_AWAY_PCT
+                    if (SEND_RETESTS and rec and not rec["retested"] and rec["away"] >= RETEST_AWAY_PCT
                             and abs(dist) <= RETEST_PCT):
                         cands.append(("retest_zirve" if dr == 1 else "retest_dip", lname, hi, lo, lid, bk))
                 if 0 < -d_hi <= BREAK_MAX_PCT:
-                    cands.append(("kirdi_zirve", lname, hi, lo, lid, None))
+                    if SEND_BREAKS:
+                        cands.append(("kirdi_zirve", lname, hi, lo, lid, None))
                 elif 0 < -d_lo <= BREAK_MAX_PCT:
-                    cands.append(("kirdi_dip", lname, hi, lo, lid, None))
+                    if SEND_BREAKS:
+                        cands.append(("kirdi_dip", lname, hi, lo, lid, None))
                 elif 0 <= d_hi <= NEAR_PCT:
                     cands.append(("yaklasiyor_zirve", lname, hi, lo, lid, None))
                 elif 0 <= d_lo <= NEAR_PCT:
@@ -421,7 +473,8 @@ def main():
                         f"{period}: en yüksek {fp(hi)} | en düşük {fp(lo)}\n"
                         f"Şu an: {fp(price)} ({gap})\n"
                         f"Teyit: {teyit} | Beklenen yön: {idea_txt}\n"
-                        f"24s hacim: {fmt_usd(vol24)}")
+                        f"24s hacim: {fmt_usd(vol24)}\n"
+                        f"Grafik: https://www.tradingview.com/chart/?symbol=BINANCE%3A{sym}.P")
                 sig = {"sym": sym, "kind": kind, "nm": nm, "d": idea, "entry": price,
                        "level": lvl, "t0": now_ms, "base": base}
                 alerts.append((0 if lname == "W" else 1, -vol24, key, text, sig, bk))
@@ -442,7 +495,8 @@ def main():
                 breaks[a[5]]["retested"] = True
         for a in shown:
             state["signals"].append(a[4])
-        outgoing.append(f"📍 SEVİYE UYARILARI (dünün ve geçen haftanın zirve/dibi)\nVeri: {label}\n"
+        outgoing.append(f"📍 SEVİYE UYARILARI ({'dünün ve geçen haftanın' if USE_WEEKLY else 'dünün'} zirve/dibi)\n"
+                        f"Veri: {label}{perp_note}\n"
                         f"Dün = UTC günü (İstanbul saatiyle 03:00-03:00)")
         outgoing += [a[3] for a in shown]
         if rest:
@@ -452,7 +506,7 @@ def main():
                         "işlem sinyali değildir. 'Beklenen yön' bir tahmin değil, sonucu ölçmek için "
                         "kullanılan varsayımdır. Yatırım tavsiyesi değildir.")
     elif MANUAL and not fu_blocks:
-        outgoing.append(f"Seviye botu test başarılı. Veri: {label}. {len(top)} coin tarandı, "
+        outgoing.append(f"Seviye botu test başarılı. Veri: {label}{perp_note}. {len(top)} coin tarandı, "
                         f"şu an teyitli seviye uyarısı yok.")
     outgoing += fu_blocks
     if outgoing:
