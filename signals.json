@@ -204,6 +204,24 @@
    "d": -1,
    "entry": 0.3722,
    "t0": 1796476241685
+  },
+  {
+   "sym": "ADAUSDT",
+   "d": -1,
+   "entry": 0.115,
+   "t0": 1796477731505
+  },
+  {
+   "sym": "AVAXUSDT",
+   "d": -1,
+   "entry": 5.125,
+   "t0": 1796477731505
+  },
+  {
+   "sym": "INJUSDT",
+   "d": -1,
+   "entry": 4.508,
+   "t0": 1796477731505
   }
  ],
  "sent": {
@@ -218,12 +236,12 @@
   "NEARUSDT|low": 1796473526328,
   "SUIUSDT|low": 1796473526328,
   "LINKUSDT|low": 1796473526328,
-  "ADAUSDT|low": 1796473526328,
+  "ADAUSDT|low": 1796477731505,
   "WBTCUSDT|low": 1796473844720,
-  "AVAXUSDT|low": 1796473844720,
+  "AVAXUSDT|low": 1796477731505,
   "XPLUSDT|low": 1796473844720,
   "CRCLBUSDT|low": 1796473844720,
-  "INJUSDT|low": 1796473844720,
+  "INJUSDT|low": 1796477731505,
   "PUMPUSDT|low": 1796473844720,
   "SOLUSDT|low": 1796475040502,
   "XRPUSDT|low": 1796475040502,
