@@ -327,7 +327,8 @@
   "2026-11-30|ZECUSDT|W|retest_zirve": 1796396472,
   "2026-12-04|BNBUSDT|D|retest_dip": 1796398552,
   "2026-11-30|SUIUSDT|W|yaklasiyor_dip": 1796398855,
-  "2026-12-05|HYPEUSDT|D|retest_dip": 1796467132
+  "2026-12-05|HYPEUSDT|D|retest_dip": 1796467132,
+  "2026-12-05|HYPEUSDT|D|kirdi_dip": 1796467255
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -604,6 +605,16 @@
    "entry": 57.64,
    "level": 57.76,
    "t0": 1796467132090,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 57.51,
+   "level": 57.76,
+   "t0": 1796467255437,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
