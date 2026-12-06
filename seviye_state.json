@@ -601,16 +601,6 @@
  },
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 446.72,
-   "level": 447.72,
-   "t0": 1796559957190,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -663,9 +653,9 @@
  ],
  "stats": {
   "all": {
-   "n": 56,
+   "n": 57,
    "win": 31,
-   "sum": 54.393437762945155
+   "sum": 53.02121355091077
   },
   "kirdi_dip": {
    "n": 18,
@@ -693,9 +683,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 6,
+   "n": 7,
    "win": 2,
-   "sum": 2.5107161056427856
+   "sum": 1.138491893608407
   }
  },
  "perps": {
