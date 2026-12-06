@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": -1,
-   "entry": 0.2594,
-   "t0": 1796553052688
-  },
-  {
    "sym": "BNBUSDT",
    "d": -1,
    "entry": 444.4,
@@ -102,10 +96,34 @@
    "d": -1,
    "entry": 153.8,
    "t0": 1796560246187
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1439.06,
+   "t0": 1796560488932
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 61.34,
+   "t0": 1796560488932
+  },
+  {
+   "sym": "LTCUSDT",
+   "d": -1,
+   "entry": 33.68,
+   "t0": 1796560488932
+  },
+  {
+   "sym": "LINKUSDT",
+   "d": -1,
+   "entry": 7.558,
+   "t0": 1796560488932
   }
  ],
  "sent": {
-  "ETHUSDT|high": 1796554857366,
+  "ETHUSDT|high": 1796560488932,
   "TRXUSDT|high": 1796553052688,
   "PEPEUSDT|high": 1796556334858,
   "DOGEUSDT|high": 1796552435660,
@@ -113,19 +131,20 @@
   "BTCUSDT|high": 1796558727453,
   "WBTCUSDT|high": 1796551529517,
   "TAOUSDT|high": 1796560246187,
-  "SOLUSDT|high": 1796556647057,
+  "SOLUSDT|high": 1796560488932,
   "BNBUSDT|high": 1796559938619,
   "HYPEUSDT|high": 1796553327979,
   "ENAUSDT|high": 1796560246187,
-  "LINKUSDT|high": 1796553327979,
+  "LINKUSDT|high": 1796560488932,
   "NEARUSDT|high": 1796555129814,
   "SUIUSDT|high": 1796557534308,
   "XRPUSDT|high": 1796560246187,
-  "ADAUSDT|high": 1796560246187
+  "ADAUSDT|high": 1796560246187,
+  "LTCUSDT|high": 1796560488932
  },
  "stats": {
-  "n": 710,
+  "n": 711,
   "win": 342,
-  "sum": 61.5491377462765
+  "sum": 61.125082233554835
  }
 }
