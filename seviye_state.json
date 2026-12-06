@@ -498,7 +498,7 @@
   },
   "2026-12-06|PEPEUSDT|D|1": {
    "level": 3.04e-06,
-   "away": 1.6447368421052613,
+   "away": 2.30263157894736,
    "retested": true,
    "t": 1796515856010
   },
@@ -523,16 +523,6 @@
  },
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.06394,
-   "level": 0.064,
-   "t0": 1796527246035,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "UNIUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -545,9 +535,9 @@
  ],
  "stats": {
   "all": {
-   "n": 48,
+   "n": 49,
    "win": 26,
-   "sum": 54.22675774125478
+   "sum": 44.2486532683114
   },
   "kirdi_dip": {
    "n": 18,
@@ -560,9 +550,9 @@
    "sum": 16.55068553858162
   },
   "retest_zirve": {
-   "n": 4,
+   "n": 5,
    "win": 2,
-   "sum": 5.2328450830032125
+   "sum": -4.74525938994017
   },
   "retest_dip": {
    "n": 12,
