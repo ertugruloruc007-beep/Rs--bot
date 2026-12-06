@@ -601,16 +601,6 @@
  },
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04688,
-   "level": 0.04719,
-   "t0": 1796558472308,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ADAUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -693,9 +683,9 @@
  ],
  "stats": {
   "all": {
-   "n": 53,
+   "n": 54,
    "win": 29,
-   "sum": 53.779935181722344
+   "sum": 51.88147101789981
   },
   "kirdi_dip": {
    "n": 18,
@@ -723,9 +713,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 5,
+   "n": 6,
    "win": 2,
-   "sum": 4.409180269465319
+   "sum": 2.5107161056427856
   }
  },
  "perps": {
