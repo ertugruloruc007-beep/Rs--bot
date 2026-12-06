@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "SOLUSDT",
-   "d": 0,
-   "entry": 62.43,
-   "t0": 1796574034512
-  }
- ],
+ "signals": [],
  "sent": {
   "ETHUSDT|high": 1796560488932,
   "TRXUSDT|high": 1796567733874,
