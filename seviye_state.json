@@ -521,23 +521,12 @@
    "t": 1796526650213
   }
  },
- "signals": [
-  {
-   "sym": "UNIUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 3.854,
-   "level": 3.874,
-   "t0": 1796527864351,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 49,
-   "win": 26,
-   "sum": 44.2486532683114
+   "n": 50,
+   "win": 27,
+   "sum": 45.28653598756413
   },
   "kirdi_dip": {
    "n": 18,
@@ -565,9 +554,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 3,
-   "win": 1,
-   "sum": 4.7042026409464865
+   "n": 4,
+   "win": 2,
+   "sum": 5.742085360199212
   }
  },
  "perps": {
