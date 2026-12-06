@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
-   "d": 0,
-   "entry": 135.88,
-   "t0": 1796566232552
-  },
-  {
    "sym": "DOGEUSDT",
    "d": 0,
    "entry": 0.04871,
