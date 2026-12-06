@@ -611,16 +611,6 @@
  },
  "signals": [
   {
-   "sym": "HYPEUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 62.36,
-   "level": 62.42,
-   "t0": 1796568649702,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ALGOUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -643,9 +633,9 @@
  ],
  "stats": {
   "all": {
-   "n": 63,
+   "n": 64,
    "win": 34,
-   "sum": 57.89509398585788
+   "sum": 57.51023189477386
   },
   "kirdi_dip": {
    "n": 18,
@@ -658,9 +648,9 @@
    "sum": 26.027749214077414
   },
   "retest_zirve": {
-   "n": 11,
+   "n": 12,
    "win": 7,
-   "sum": 2.989828399448603
+   "sum": 2.6049663083645767
   },
   "retest_dip": {
    "n": 12,
