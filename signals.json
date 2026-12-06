@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ADAUSDT",
-   "d": 0,
-   "entry": 0.1293,
-   "t0": 1796570726832
-  },
-  {
    "sym": "SUIUSDT",
    "d": 0,
    "entry": 0.6011,
@@ -29,7 +23,6 @@
  "sent": {
   "ETHUSDT|high": 1796560488932,
   "TRXUSDT|high": 1796567733874,
-  "PEPEUSDT|high": 1796556334858,
   "DOGEUSDT|high": 1796571635553,
   "UNIUSDT|high": 1796560837277,
   "BTCUSDT|high": 1796558727453,
