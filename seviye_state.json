@@ -603,16 +603,6 @@
  },
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.04774,
-   "level": 0.04719,
-   "t0": 1796564748655,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -635,9 +625,9 @@
  ],
  "stats": {
   "all": {
-   "n": 61,
-   "win": 32,
-   "sum": 52.61684082984581
+   "n": 62,
+   "win": 33,
+   "sum": 56.680519087072454
   },
   "kirdi_dip": {
    "n": 18,
@@ -645,9 +635,9 @@
    "sum": 3.068252790632708
   },
   "kirdi_zirve": {
-   "n": 9,
-   "win": 6,
-   "sum": 21.96407095685077
+   "n": 10,
+   "win": 7,
+   "sum": 26.027749214077414
   },
   "retest_zirve": {
    "n": 10,
