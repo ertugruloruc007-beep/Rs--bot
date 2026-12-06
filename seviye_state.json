@@ -603,16 +603,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 45984.55,
-   "level": 45937.5,
-   "t0": 1796564451772,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "DOGEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -645,9 +635,9 @@
  ],
  "stats": {
   "all": {
-   "n": 60,
-   "win": 31,
-   "sum": 50.896175954360466
+   "n": 61,
+   "win": 32,
+   "sum": 52.61684082984581
   },
   "kirdi_dip": {
    "n": 18,
@@ -660,9 +650,9 @@
    "sum": 21.96407095685077
   },
   "retest_zirve": {
-   "n": 9,
-   "win": 5,
-   "sum": 0.05458862517783247
+   "n": 10,
+   "win": 6,
+   "sum": 1.7752535006631773
   },
   "retest_dip": {
    "n": 12,
