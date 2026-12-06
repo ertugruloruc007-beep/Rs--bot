@@ -12,14 +12,27 @@
    "d": -1,
    "entry": 3.878,
    "t0": 1796544330897
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": -1,
+   "entry": 44668.2,
+   "t0": 1796551251690
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1410.93,
+   "t0": 1796551251690
   }
  ],
  "sent": {
-  "ETHUSDT|high": 1796544330897,
+  "ETHUSDT|high": 1796551251690,
   "TRXUSDT|high": 1796538654114,
   "PEPEUSDT|high": 1796539845580,
   "DOGEUSDT|high": 1796541341720,
-  "UNIUSDT|high": 1796544330897
+  "UNIUSDT|high": 1796544330897,
+  "BTCUSDT|high": 1796551251690
  },
  "stats": {
   "n": 700,
