@@ -6,6 +6,12 @@
    "d": -1,
    "entry": 0.2583,
    "t0": 1796538654114
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": -1,
+   "entry": 3.15e-06,
+   "t0": 1796539845580
   }
  ],
  "sent": {
@@ -14,7 +20,8 @@
   "BNBUSDT|high": 1796526632657,
   "TRXUSDT|high": 1796538654114,
   "AVAXUSDT|high": 1796527527322,
-  "BTCUSDT|high": 1796527845949
+  "BTCUSDT|high": 1796527845949,
+  "PEPEUSDT|high": 1796539845580
  },
  "stats": {
   "n": 697,
