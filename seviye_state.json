@@ -508,32 +508,12 @@
   },
   "2026-12-06|SOLUSDT|D|1": {
    "level": 58.14,
-   "away": 1.44478844169246,
+   "away": 1.8919848641210892,
    "retested": false,
    "t": 1796520049827
   }
  },
  "signals": [
-  {
-   "sym": "PEPEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 3.03e-06,
-   "level": 3.04e-06,
-   "t0": 1796516458296,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "STRKUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.06387,
-   "level": 0.064,
-   "t0": 1796516458296,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "SOLUSDT",
    "kind": "yaklasiyor_zirve",
@@ -567,9 +547,9 @@
  ],
  "stats": {
   "all": {
-   "n": 43,
-   "win": 24,
-   "sum": 47.42885336699785
+   "n": 45,
+   "win": 25,
+   "sum": 54.455037432092944
   },
   "kirdi_dip": {
    "n": 18,
@@ -595,6 +575,11 @@
    "n": 5,
    "win": 3,
    "sum": 4.316067512790333
+  },
+  "yaklasiyor_zirve": {
+   "n": 2,
+   "win": 1,
+   "sum": 7.026184065095098
   }
  },
  "perps": {
