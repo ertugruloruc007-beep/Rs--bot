@@ -18,16 +18,29 @@
    "d": -1,
    "entry": 0.04602,
    "t0": 1796541341720
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1407.56,
+   "t0": 1796544330897
+  },
+  {
+   "sym": "UNIUSDT",
+   "d": -1,
+   "entry": 3.878,
+   "t0": 1796544330897
   }
  ],
  "sent": {
-  "ETHUSDT|high": 1796530836092,
+  "ETHUSDT|high": 1796544330897,
   "BNBUSDT|high": 1796526632657,
   "TRXUSDT|high": 1796538654114,
   "AVAXUSDT|high": 1796527527322,
   "BTCUSDT|high": 1796527845949,
   "PEPEUSDT|high": 1796539845580,
-  "DOGEUSDT|high": 1796541341720
+  "DOGEUSDT|high": 1796541341720,
+  "UNIUSDT|high": 1796544330897
  },
  "stats": {
   "n": 697,
