@@ -12,6 +12,12 @@
    "d": -1,
    "entry": 3.15e-06,
    "t0": 1796539845580
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": -1,
+   "entry": 0.04602,
+   "t0": 1796541341720
   }
  ],
  "sent": {
@@ -21,7 +27,8 @@
   "TRXUSDT|high": 1796538654114,
   "AVAXUSDT|high": 1796527527322,
   "BTCUSDT|high": 1796527845949,
-  "PEPEUSDT|high": 1796539845580
+  "PEPEUSDT|high": 1796539845580,
+  "DOGEUSDT|high": 1796541341720
  },
  "stats": {
   "n": 697,
