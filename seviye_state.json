@@ -523,16 +523,6 @@
  },
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 3.04e-06,
-   "level": 3.04e-06,
-   "t0": 1796522745004,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "STRKUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -555,7 +545,7 @@
  ],
  "stats": {
   "all": {
-   "n": 47,
+   "n": 48,
    "win": 26,
    "sum": 54.22675774125478
   },
@@ -570,7 +560,7 @@
    "sum": 16.55068553858162
   },
   "retest_zirve": {
-   "n": 3,
+   "n": 4,
    "win": 2,
    "sum": 5.2328450830032125
   },

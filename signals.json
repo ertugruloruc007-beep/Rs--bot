@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": -1,
-   "entry": 58.79,
-   "t0": 1796522456111
-  },
-  {
    "sym": "ETHUSDT",
    "d": -1,
    "entry": 1374.66,
@@ -40,7 +34,6 @@
  ],
  "sent": {
   "ALGOUSDT|high": 1796509527303,
-  "STRKUSDT|high": 1796508329900,
   "XLMUSDT|high": 1796509527303,
   "SOLUSDT|high": 1796522456111,
   "ETHUSDT|high": 1796526327268,
@@ -50,8 +43,8 @@
   "BTCUSDT|high": 1796527845949
  },
  "stats": {
-  "n": 690,
+  "n": 691,
   "win": 335,
-  "sum": 65.64899940752353
+  "sum": 64.96861158646554
  }
 }
