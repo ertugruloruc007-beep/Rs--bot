@@ -30,13 +30,19 @@
    "d": -1,
    "entry": 44514.16,
    "t0": 1796527845949
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1394.06,
+   "t0": 1796530836092
   }
  ],
  "sent": {
   "ALGOUSDT|high": 1796509527303,
   "XLMUSDT|high": 1796509527303,
   "SOLUSDT|high": 1796522456111,
-  "ETHUSDT|high": 1796526327268,
+  "ETHUSDT|high": 1796530836092,
   "BNBUSDT|high": 1796526632657,
   "TRXUSDT|high": 1796526632657,
   "AVAXUSDT|high": 1796527527322,
