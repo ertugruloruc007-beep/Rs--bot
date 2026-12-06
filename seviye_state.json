@@ -197,7 +197,8 @@
   "2026-12-06|BNBUSDT|D|yaklasiyor_zirve": 1796559957,
   "2026-12-06|ETHUSDT|D|kirdi_zirve": 1796561744,
   "2026-12-06|NEARUSDT|D|kirdi_zirve": 1796561744,
-  "2026-12-06|ETHUSDT|D|retest_zirve": 1796563251
+  "2026-12-06|ETHUSDT|D|retest_zirve": 1796563251,
+  "2026-12-06|BTCUSDT|D|retest_zirve": 1796564451
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -575,7 +576,7 @@
   "2026-12-06|BTCUSDT|D|1": {
    "level": 45937.5,
    "away": 2.669518367346934,
-   "retested": false,
+   "retested": true,
    "t": 1796560501252
   },
   "2026-12-06|ETHUSDT|D|1": {
@@ -666,6 +667,16 @@
    "entry": 1433.01,
    "level": 1429.44,
    "t0": 1796563251484,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 45984.55,
+   "level": 45937.5,
+   "t0": 1796564451772,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
