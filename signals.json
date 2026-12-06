@@ -102,6 +102,12 @@
    "d": -1,
    "entry": 60.21,
    "t0": 1796556647057
+  },
+  {
+   "sym": "UNIUSDT",
+   "d": -1,
+   "entry": 3.925,
+   "t0": 1796556935293
   }
  ],
  "sent": {
@@ -109,7 +115,7 @@
   "TRXUSDT|high": 1796553052688,
   "PEPEUSDT|high": 1796556334858,
   "DOGEUSDT|high": 1796552435660,
-  "UNIUSDT|high": 1796552435660,
+  "UNIUSDT|high": 1796556935293,
   "BTCUSDT|high": 1796551251690,
   "WBTCUSDT|high": 1796551529517,
   "TAOUSDT|high": 1796552136350,
