@@ -1,13 +1,20 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "NVDABUSDT",
+   "d": 0,
+   "entry": 142.48,
+   "t0": 1796587258526
+  }
+ ],
  "sent": {
   "TRXUSDT|high": 1796567733874,
   "DOGEUSDT|high": 1796571635553,
   "SOLUSDT|high": 1796574034512,
   "SUIUSDT|high": 1796571046805,
   "ADAUSDT|high": 1796570726832,
-  "NVDABUSDT|high": 1796566232552,
+  "NVDABUSDT|high": 1796587258526,
   "ALGOUSDT|high": 1796570137991
  },
  "stats": {
