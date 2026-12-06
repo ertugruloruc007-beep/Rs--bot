@@ -611,16 +611,6 @@
  },
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.964,
-   "level": 2.97,
-   "t0": 1796568050698,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -653,9 +643,9 @@
  ],
  "stats": {
   "all": {
-   "n": 62,
-   "win": 33,
-   "sum": 56.680519087072454
+   "n": 63,
+   "win": 34,
+   "sum": 57.89509398585788
   },
   "kirdi_dip": {
    "n": 18,
@@ -668,9 +658,9 @@
    "sum": 26.027749214077414
   },
   "retest_zirve": {
-   "n": 10,
-   "win": 6,
-   "sum": 1.7752535006631773
+   "n": 11,
+   "win": 7,
+   "sum": 2.989828399448603
   },
   "retest_dip": {
    "n": 12,
