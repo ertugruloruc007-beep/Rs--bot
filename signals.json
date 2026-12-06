@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "LTCUSDT",
-   "d": 0,
-   "entry": 34.64,
-   "t0": 1796589637984
-  }
- ],
+ "signals": [],
  "sent": {
   "NVDABUSDT|high": 1796587258526,
   "LTCUSDT|high": 1796589637984
