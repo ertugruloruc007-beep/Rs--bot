@@ -192,7 +192,8 @@
   "2026-12-06|SUIUSDT|D|retest_zirve": 1796553659,
   "2026-12-06|HYPEUSDT|D|yaklasiyor_zirve": 1796554248,
   "2026-12-06|DOGEUSDT|D|yaklasiyor_zirve": 1796558472,
-  "2026-12-06|ADAUSDT|D|retest_zirve": 1796558743
+  "2026-12-06|ADAUSDT|D|retest_zirve": 1796558743,
+  "2026-12-06|ENAUSDT|D|retest_zirve": 1796559049
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -527,7 +528,7 @@
   },
   "2026-12-06|SUIUSDT|D|1": {
    "level": 0.5719,
-   "away": 1.8359853121175145,
+   "away": 2.04581220493094,
    "retested": true,
    "t": 1796526650213
   },
@@ -552,7 +553,7 @@
   "2026-12-06|ENAUSDT|D|1": {
    "level": 0.0917,
    "away": 0.43620501635768544,
-   "retested": false,
+   "retested": true,
    "t": 1796556665142
   }
  },
@@ -605,6 +606,16 @@
    "entry": 0.1248,
    "level": 0.1245,
    "t0": 1796558743873,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.0916,
+   "level": 0.0917,
+   "t0": 1796559049086,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
