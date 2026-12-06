@@ -522,7 +522,7 @@
   },
   "2026-12-06|STRKUSDT|D|1": {
    "level": 0.064,
-   "away": 10.156249999999988,
+   "away": 11.078124999999998,
    "retested": true,
    "t": 1796518890036
   },
@@ -601,16 +601,6 @@
  },
  "signals": [
   {
-   "sym": "ADAUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.1248,
-   "level": 0.1245,
-   "t0": 1796558743873,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ENAUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -683,9 +673,9 @@
  ],
  "stats": {
   "all": {
-   "n": 54,
-   "win": 29,
-   "sum": 51.88147101789981
+   "n": 55,
+   "win": 30,
+   "sum": 53.08339409482289
   },
   "kirdi_dip": {
    "n": 18,
@@ -698,9 +688,9 @@
    "sum": 23.845565242468137
   },
   "retest_zirve": {
-   "n": 6,
-   "win": 3,
-   "sum": -2.2138348089345774
+   "n": 7,
+   "win": 4,
+   "sum": -1.0119117320114936
   },
   "retest_dip": {
    "n": 12,
