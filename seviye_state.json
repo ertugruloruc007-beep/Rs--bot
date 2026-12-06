@@ -612,16 +612,6 @@
  "signals": [
   {
    "sym": "ALGOUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.1352,
-   "level": 0.1361,
-   "t0": 1796573141342,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ALGOUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -633,9 +623,9 @@
  ],
  "stats": {
   "all": {
-   "n": 64,
-   "win": 34,
-   "sum": 57.51023189477386
+   "n": 65,
+   "win": 35,
+   "sum": 59.21141532672652
   },
   "kirdi_dip": {
    "n": 18,
@@ -663,9 +653,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 7,
-   "win": 2,
-   "sum": 1.138491893608407
+   "n": 8,
+   "win": 3,
+   "sum": 2.8396753255610645
   }
  },
  "perps": {
