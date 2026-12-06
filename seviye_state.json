@@ -194,7 +194,9 @@
   "2026-12-06|DOGEUSDT|D|yaklasiyor_zirve": 1796558472,
   "2026-12-06|ADAUSDT|D|retest_zirve": 1796558743,
   "2026-12-06|ENAUSDT|D|retest_zirve": 1796559049,
-  "2026-12-06|BNBUSDT|D|yaklasiyor_zirve": 1796559957
+  "2026-12-06|BNBUSDT|D|yaklasiyor_zirve": 1796559957,
+  "2026-12-06|ETHUSDT|D|kirdi_zirve": 1796561744,
+  "2026-12-06|NEARUSDT|D|kirdi_zirve": 1796561744
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -583,7 +585,7 @@
   },
   "2026-12-06|XRPUSDT|D|1": {
    "level": 0.7641,
-   "away": 1.9892684203638256,
+   "away": 2.1594032194738855,
    "retested": false,
    "t": 1796560501252
   },
@@ -595,16 +597,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 62.27,
-   "level": 62.42,
-   "t0": 1796554248620,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "DOGEUSDT",
    "kind": "yaklasiyor_zirve",
@@ -644,13 +636,33 @@
    "level": 447.72,
    "t0": 1796559957190,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1440.58,
+   "level": 1429.44,
+   "t0": 1796561744848,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 3.002,
+   "level": 2.97,
+   "t0": 1796561744848,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 52,
+   "n": 53,
    "win": 29,
-   "sum": 55.11284027245624
+   "sum": 53.779935181722344
   },
   "kirdi_dip": {
    "n": 18,
@@ -678,9 +690,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 4,
+   "n": 5,
    "win": 2,
-   "sum": 5.742085360199212
+   "sum": 4.409180269465319
   }
  },
  "perps": {
