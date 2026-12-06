@@ -1,13 +1,21 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 58.79,
+   "t0": 1796522456111
+  }
+ ],
  "sent": {
   "GRAMUSDT|high": 1796506834839,
   "HBARUSDT|high": 1796506529965,
   "CKBUSDT|high": 1796505336219,
   "ALGOUSDT|high": 1796509527303,
   "STRKUSDT|high": 1796508329900,
-  "XLMUSDT|high": 1796509527303
+  "XLMUSDT|high": 1796509527303,
+  "SOLUSDT|high": 1796522456111
  },
  "stats": {
   "n": 690,
