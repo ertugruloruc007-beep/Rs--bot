@@ -511,7 +511,7 @@
   },
   "2026-12-06|PEPEUSDT|D|1": {
    "level": 3.04e-06,
-   "away": 13.815789473684204,
+   "away": 14.802631578947365,
    "retested": true,
    "t": 1796515856010
   },
@@ -535,7 +535,7 @@
   },
   "2026-12-06|UNIUSDT|D|1": {
    "level": 3.874,
-   "away": 4.8786783686112445,
+   "away": 4.956117707795553,
    "retested": false,
    "t": 1796544343424
   },
@@ -589,32 +589,12 @@
   },
   "2026-12-06|NEARUSDT|D|1": {
    "level": 2.97,
-   "away": 0.5723905723905691,
+   "away": 0.8417508417508388,
    "retested": false,
    "t": 1796560851592
   }
  },
  "signals": [
-  {
-   "sym": "STRKUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.06484,
-   "level": 0.064,
-   "t0": 1796553659756,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SUIUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.5728,
-   "level": 0.5719,
-   "t0": 1796553659756,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "HYPEUSDT",
    "kind": "yaklasiyor_zirve",
@@ -668,9 +648,9 @@
  ],
  "stats": {
   "all": {
-   "n": 50,
-   "win": 27,
-   "sum": 45.28653598756413
+   "n": 52,
+   "win": 29,
+   "sum": 55.11284027245624
   },
   "kirdi_dip": {
    "n": 18,
@@ -678,14 +658,14 @@
    "sum": 3.068252790632708
   },
   "kirdi_zirve": {
-   "n": 6,
-   "win": 5,
-   "sum": 16.55068553858162
+   "n": 7,
+   "win": 6,
+   "sum": 23.845565242468137
   },
   "retest_zirve": {
-   "n": 5,
-   "win": 2,
-   "sum": -4.74525938994017
+   "n": 6,
+   "win": 3,
+   "sum": -2.2138348089345774
   },
   "retest_dip": {
    "n": 12,
