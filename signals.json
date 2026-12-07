@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": 0,
-   "entry": 3.64e-06,
-   "t0": 1796621446221
-  },
-  {
    "sym": "ETHUSDT",
    "d": 1,
    "entry": 1485.63,
