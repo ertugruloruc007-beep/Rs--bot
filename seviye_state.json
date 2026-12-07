@@ -590,16 +590,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1456.11,
-   "level": 1464.74,
-   "t0": 1796610659741,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "STRKUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -652,9 +642,9 @@
  ],
  "stats": {
   "all": {
-   "n": 69,
+   "n": 70,
    "win": 38,
-   "sum": 59.018302304794545
+   "sum": 57.88377263327247
   },
   "kirdi_dip": {
    "n": 19,
@@ -682,9 +672,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 9,
+   "n": 10,
    "win": 4,
-   "sum": 2.9910757797624314
+   "sum": 1.8565461082403538
   }
  },
  "perps": {
