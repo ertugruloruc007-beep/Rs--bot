@@ -642,23 +642,12 @@
    "t": 1796651741223
   }
  },
- "signals": [
-  {
-   "sym": "HYPEUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 58.73,
-   "level": 58.7,
-   "t0": 1796660740979,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 86,
-   "win": 48,
-   "sum": 63.0835324376745
+   "n": 87,
+   "win": 49,
+   "sum": 63.16866780290521
   },
   "kirdi_dip": {
    "n": 21,
@@ -676,9 +665,9 @@
    "sum": 0.684390794694901
   },
   "retest_dip": {
-   "n": 15,
-   "win": 11,
-   "sum": 25.446849457286906
+   "n": 16,
+   "win": 12,
+   "sum": 25.53198482251762
   },
   "yaklasiyor_dip": {
    "n": 7,
