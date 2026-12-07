@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.857,
-   "t0": 1796604332843
-  },
-  {
-   "sym": "ALGOUSDT",
-   "d": 0,
-   "entry": 0.1191,
-   "t0": 1796604332843
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 135.77,
@@ -21,7 +9,6 @@
   }
  ],
  "sent": {
-  "LTCUSDT|high": 1796589637984,
   "NEARUSDT|low": 1796604332843,
   "TRXUSDT|high": 1796601034696,
   "STRKUSDT|low": 1796603130108,
