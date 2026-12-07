@@ -166,7 +166,8 @@
   "2026-12-07|NEARUSDT|D|kirdi_dip": 1796648478,
   "2026-12-07|ZECUSDT|D|retest_dip": 1796648744,
   "2026-12-07|XRPUSDT|D|retest_zirve": 1796649348,
-  "2026-12-07|HYPEUSDT|D|yaklasiyor_dip": 1796649943
+  "2026-12-07|HYPEUSDT|D|yaklasiyor_dip": 1796649943,
+  "2026-12-07|ZECUSDT|D|kirdi_dip": 1796651460
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -634,16 +635,6 @@
  },
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 3.65e-06,
-   "level": 3.65e-06,
-   "t0": 1796643950062,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -692,13 +683,23 @@
    "level": 58.7,
    "t0": 1796649943471,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 781.2,
+   "level": 791.01,
+   "t0": 1796651460391,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 77,
+   "n": 78,
    "win": 42,
-   "sum": 59.3834977006733
+   "sum": 58.56157989245412
   },
   "kirdi_dip": {
    "n": 19,
@@ -711,9 +712,9 @@
    "sum": 24.034448392117362
   },
   "retest_zirve": {
-   "n": 15,
+   "n": 16,
    "win": 9,
-   "sum": 2.930293878054114
+   "sum": 2.1083760698349283
   },
   "retest_dip": {
    "n": 13,
