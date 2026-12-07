@@ -596,16 +596,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1469.28,
-   "level": 1464.74,
-   "t0": 1796613648961,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -618,9 +608,9 @@
  ],
  "stats": {
   "all": {
-   "n": 73,
-   "win": 40,
-   "sum": 59.36731078041738
+   "n": 74,
+   "win": 41,
+   "sum": 60.785692572859936
   },
   "kirdi_dip": {
    "n": 19,
@@ -628,9 +618,9 @@
    "sum": 3.6560558765989066
   },
   "kirdi_zirve": {
-   "n": 11,
-   "win": 7,
-   "sum": 23.920191074542522
+   "n": 12,
+   "win": 8,
+   "sum": 25.338572866985082
   },
   "retest_zirve": {
    "n": 14,
