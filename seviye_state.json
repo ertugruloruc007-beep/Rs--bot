@@ -623,22 +623,12 @@
   },
   "2026-12-07|NEARUSDT|D|-1": {
    "level": 2.785,
-   "away": 0.2154398563734372,
+   "away": 0.32315978456015587,
    "retested": false,
    "t": 1796647549425
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 47595.15,
-   "level": 47314.31,
-   "t0": 1796640347913,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "DOGEUSDT",
    "kind": "retest_zirve",
@@ -672,9 +662,9 @@
  ],
  "stats": {
   "all": {
-   "n": 75,
+   "n": 76,
    "win": 42,
-   "sum": 62.606470866326546
+   "sum": 61.302346391458826
   },
   "kirdi_dip": {
    "n": 19,
@@ -682,9 +672,9 @@
    "sum": 3.6560558765989066
   },
   "kirdi_zirve": {
-   "n": 12,
+   "n": 13,
    "win": 8,
-   "sum": 25.338572866985082
+   "sum": 24.034448392117362
   },
   "retest_zirve": {
    "n": 14,
