@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 0,
-   "entry": 47838.08,
-   "t0": 1796620837835
-  },
-  {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.2656,
-   "t0": 1796620837835
-  },
-  {
    "sym": "PEPEUSDT",
    "d": 0,
    "entry": 3.64e-06,
