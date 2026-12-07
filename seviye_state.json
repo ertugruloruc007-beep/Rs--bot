@@ -161,7 +161,8 @@
   "2026-12-07|NEARUSDT|D|yaklasiyor_dip": 1796614541,
   "2026-12-07|BTCUSDT|D|kirdi_zirve": 1796640347,
   "2026-12-07|DOGEUSDT|D|retest_zirve": 1796642151,
-  "2026-12-07|PEPEUSDT|D|retest_zirve": 1796643950
+  "2026-12-07|PEPEUSDT|D|retest_zirve": 1796643950,
+  "2026-12-07|BTCUSDT|D|retest_zirve": 1796645143
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -581,7 +582,7 @@
   "2026-12-07|BTCUSDT|D|1": {
    "level": 47314.31,
    "away": 2.9330238568416305,
-   "retested": false,
+   "retested": true,
    "t": 1796612472055
   },
   "2026-12-07|DOGEUSDT|D|1": {
@@ -650,6 +651,16 @@
    "entry": 3.65e-06,
    "level": 3.65e-06,
    "t0": 1796643950062,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 47421.14,
+   "level": 47314.31,
+   "t0": 1796645143557,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
