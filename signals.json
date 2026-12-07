@@ -42,6 +42,12 @@
    "d": 1,
    "entry": 0.07034,
    "t0": 1796627435229
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": 1,
+   "entry": 3.68e-06,
+   "t0": 1796628650834
   }
  ],
  "sent": {
@@ -49,7 +55,7 @@
   "STRKUSDT|low": 1796611851030,
   "ETHUSDT|high": 1796627128166,
   "BTCUSDT|high": 1796624726794,
-  "PEPEUSDT|high": 1796621446221,
+  "PEPEUSDT|high": 1796628650834,
   "XRPUSDT|high": 1796625046982,
   "STRKUSDT|high": 1796627435229
  },
