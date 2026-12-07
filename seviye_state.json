@@ -644,16 +644,6 @@
  },
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7893,
-   "level": 0.786,
-   "t0": 1796656548248,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -676,9 +666,9 @@
  ],
  "stats": {
   "all": {
-   "n": 84,
-   "win": 46,
-   "sum": 62.39623612320549
+   "n": 85,
+   "win": 47,
+   "sum": 62.5102612087243
   },
   "kirdi_dip": {
    "n": 21,
@@ -686,9 +676,9 @@
    "sum": 4.262008937118089
   },
   "kirdi_zirve": {
-   "n": 13,
-   "win": 8,
-   "sum": 24.034448392117362
+   "n": 14,
+   "win": 9,
+   "sum": 24.148473477636173
   },
   "retest_zirve": {
    "n": 18,
