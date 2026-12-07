@@ -610,7 +610,7 @@
   },
   "2026-12-07|ZECUSDT|D|-1": {
    "level": 791.01,
-   "away": 1.7155282486946988,
+   "away": 1.7218492812985935,
    "retested": true,
    "t": 1796622654801
   },
@@ -640,16 +640,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 47421.14,
-   "level": 47314.31,
-   "t0": 1796645143557,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "NEARUSDT",
    "kind": "kirdi_dip",
@@ -703,9 +693,9 @@
  ],
  "stats": {
   "all": {
-   "n": 78,
+   "n": 79,
    "win": 42,
-   "sum": 58.56157989245412
+   "sum": 56.870351043885734
   },
   "kirdi_dip": {
    "n": 19,
@@ -718,9 +708,9 @@
    "sum": 24.034448392117362
   },
   "retest_zirve": {
-   "n": 16,
+   "n": 17,
    "win": 9,
-   "sum": 2.1083760698349283
+   "sum": 0.4171472212665459
   },
   "retest_dip": {
    "n": 13,
