@@ -1,22 +1,14 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "ZECUSDT",
-   "d": 1,
-   "entry": 736.1,
-   "t0": 1796669436125
-  }
- ],
+ "signals": [],
  "sent": {
-  "BNBUSDT|low": 1796655037442,
   "HYPEUSDT|low": 1796662861644,
   "SOXLBUSDT|low": 1796655334522,
   "ZECUSDT|low": 1796669436125
  },
  "stats": {
-  "n": 766,
+  "n": 767,
   "win": 364,
-  "sum": 13.33503285340952
+  "sum": 12.859553978256686
  }
 }
