@@ -1,8 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "XAUTUSDT",
+   "d": 1,
+   "entry": 3767.39,
+   "t0": 1796685341430
+  }
+ ],
  "sent": {
-  "ZECUSDT|low": 1796669436125
+  "ZECUSDT|low": 1796669436125,
+  "XAUTUSDT|high": 1796685341430
  },
  "stats": {
   "n": 767,
