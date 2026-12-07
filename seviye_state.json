@@ -641,16 +641,6 @@
  },
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.769,
-   "level": 2.785,
-   "t0": 1796648478968,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -693,14 +683,14 @@
  ],
  "stats": {
   "all": {
-   "n": 79,
-   "win": 42,
-   "sum": 56.870351043885734
+   "n": 80,
+   "win": 43,
+   "sum": 57.95377466252063
   },
   "kirdi_dip": {
-   "n": 19,
-   "win": 8,
-   "sum": 3.6560558765989066
+   "n": 20,
+   "win": 9,
+   "sum": 4.7394794952338
   },
   "kirdi_zirve": {
    "n": 13,
