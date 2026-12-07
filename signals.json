@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 1,
-   "entry": 48066.89,
-   "t0": 1796624726794
-  },
-  {
-   "sym": "TRXUSDT",
-   "d": 1,
-   "entry": 0.2654,
-   "t0": 1796624726794
-  },
-  {
    "sym": "XRPUSDT",
    "d": 1,
    "entry": 0.7943,
@@ -36,20 +24,26 @@
    "d": 1,
    "entry": 3.68e-06,
    "t0": 1796628650834
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1508.3,
+   "t0": 1796632249147
   }
  ],
  "sent": {
   "TRXUSDT|high": 1796624726794,
   "STRKUSDT|low": 1796611851030,
-  "ETHUSDT|high": 1796627128166,
+  "ETHUSDT|high": 1796632249147,
   "BTCUSDT|high": 1796624726794,
   "PEPEUSDT|high": 1796628650834,
   "XRPUSDT|high": 1796625046982,
   "STRKUSDT|high": 1796627435229
  },
  "stats": {
-  "n": 737,
-  "win": 352,
-  "sum": 40.98033128749756
+  "n": 739,
+  "win": 354,
+  "sum": 41.32473560847414
  }
 }
