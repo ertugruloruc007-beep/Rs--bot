@@ -642,16 +642,6 @@
  },
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7858,
-   "level": 0.786,
-   "t0": 1796649348413,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -684,9 +674,9 @@
  ],
  "stats": {
   "all": {
-   "n": 81,
-   "win": 44,
-   "sum": 61.334198476849586
+   "n": 82,
+   "win": 45,
+   "sum": 61.60144205027794
   },
   "kirdi_dip": {
    "n": 20,
@@ -699,9 +689,9 @@
    "sum": 24.034448392117362
   },
   "retest_zirve": {
-   "n": 17,
-   "win": 9,
-   "sum": 0.4171472212665459
+   "n": 18,
+   "win": 10,
+   "sum": 0.684390794694901
   },
   "retest_dip": {
    "n": 14,
