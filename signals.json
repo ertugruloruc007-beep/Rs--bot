@@ -30,6 +30,12 @@
    "d": 1,
    "entry": 48682.39,
    "t0": 1796634234311
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 1,
+   "entry": 134.1,
+   "t0": 1796637666964
   }
  ],
  "sent": {
@@ -38,7 +44,8 @@
   "BTCUSDT|high": 1796634234311,
   "PEPEUSDT|high": 1796633435818,
   "XRPUSDT|high": 1796632537433,
-  "STRKUSDT|high": 1796627435229
+  "STRKUSDT|high": 1796627435229,
+  "NVDABUSDT|low": 1796637666964
  },
  "stats": {
   "n": 743,
