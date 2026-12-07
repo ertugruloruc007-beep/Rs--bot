@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.2648,
-   "t0": 1796617235688
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1474.12,
@@ -36,16 +30,28 @@
    "d": 1,
    "entry": 1485.63,
    "t0": 1796623255028
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 48066.89,
+   "t0": 1796624726794
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2654,
+   "t0": 1796624726794
   }
  ],
  "sent": {
   "NEARUSDT|low": 1796604332843,
-  "TRXUSDT|high": 1796620837835,
+  "TRXUSDT|high": 1796624726794,
   "STRKUSDT|low": 1796611851030,
   "ALGOUSDT|low": 1796604332843,
   "NVDABUSDT|low": 1796605533469,
   "ETHUSDT|high": 1796623255028,
-  "BTCUSDT|high": 1796620837835,
+  "BTCUSDT|high": 1796624726794,
   "PEPEUSDT|high": 1796621446221
  },
  "stats": {
