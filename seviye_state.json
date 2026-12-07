@@ -565,7 +565,7 @@
   },
   "2026-12-07|ETHUSDT|D|1": {
    "level": 1464.74,
-   "away": 1.100536614006574,
+   "away": 1.225473462867133,
    "retested": true,
    "t": 1796612136815
   },
@@ -589,16 +589,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 47175.73,
-   "level": 47314.31,
-   "t0": 1796612737820,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ETHUSDT",
    "kind": "retest_zirve",
@@ -632,9 +622,9 @@
  ],
  "stats": {
   "all": {
-   "n": 71,
+   "n": 72,
    "win": 39,
-   "sum": 59.022222871979785
+   "sum": 58.29837609737768
   },
   "kirdi_dip": {
    "n": 19,
@@ -662,9 +652,9 @@
    "sum": 4.316067512790333
   },
   "yaklasiyor_zirve": {
-   "n": 10,
+   "n": 11,
    "win": 4,
-   "sum": 1.8565461082403538
+   "sum": 1.1326993336382434
   }
  },
  "perps": {
