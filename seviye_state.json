@@ -637,22 +637,12 @@
   },
   "2026-12-07|HYPEUSDT|D|-1": {
    "level": 58.7,
-   "away": 1.0902896081771731,
+   "away": 1.1754684838160219,
    "retested": true,
    "t": 1796651741223
   }
  },
  "signals": [
-  {
-   "sym": "NEARUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.791,
-   "level": 2.785,
-   "t0": 1796658654370,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "HYPEUSDT",
    "kind": "retest_dip",
@@ -666,9 +656,9 @@
  ],
  "stats": {
   "all": {
-   "n": 85,
-   "win": 47,
-   "sum": 62.5102612087243
+   "n": 86,
+   "win": 48,
+   "sum": 63.0835324376745
   },
   "kirdi_dip": {
    "n": 21,
@@ -686,9 +676,9 @@
    "sum": 0.684390794694901
   },
   "retest_dip": {
-   "n": 14,
-   "win": 10,
-   "sum": 24.873578228336704
+   "n": 15,
+   "win": 11,
+   "sum": 25.446849457286906
   },
   "yaklasiyor_dip": {
    "n": 7,
