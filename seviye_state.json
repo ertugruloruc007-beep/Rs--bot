@@ -553,22 +553,12 @@
   },
   "2026-12-07|STRKUSDT|D|-1": {
    "level": 0.05453,
-   "away": 0.16504676324958703,
+   "away": 1.8521914542453766,
    "retested": false,
    "t": 1796604047549
   }
  },
  "signals": [
-  {
-   "sym": "XRPUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7658,
-   "level": 0.7641,
-   "t0": 1796596852603,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "TRXUSDT",
    "kind": "yaklasiyor_zirve",
@@ -592,9 +582,9 @@
  ],
  "stats": {
   "all": {
-   "n": 66,
-   "win": 35,
-   "sum": 57.10385718719162
+   "n": 67,
+   "win": 36,
+   "sum": 58.27909876462698
   },
   "kirdi_dip": {
    "n": 18,
@@ -607,9 +597,9 @@
    "sum": 23.920191074542522
   },
   "retest_zirve": {
-   "n": 12,
-   "win": 7,
-   "sum": 2.6049663083645767
+   "n": 13,
+   "win": 8,
+   "sum": 3.7802078857999364
   },
   "retest_dip": {
    "n": 12,

@@ -18,14 +18,27 @@
    "d": 0,
    "entry": 0.05565,
    "t0": 1796603130108
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 2.857,
+   "t0": 1796604332843
+  },
+  {
+   "sym": "ALGOUSDT",
+   "d": 0,
+   "entry": 0.1191,
+   "t0": 1796604332843
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1796587258526,
   "LTCUSDT|high": 1796589637984,
-  "NEARUSDT|low": 1796597436886,
+  "NEARUSDT|low": 1796604332843,
   "TRXUSDT|high": 1796601034696,
-  "STRKUSDT|low": 1796603130108
+  "STRKUSDT|low": 1796603130108,
+  "ALGOUSDT|low": 1796604332843
  },
  "stats": {
   "n": 735,
