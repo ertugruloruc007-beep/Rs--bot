@@ -642,16 +642,6 @@
  },
  "signals": [
   {
-   "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 58.95,
-   "level": 58.7,
-   "t0": 1796649943471,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -674,9 +664,9 @@
  ],
  "stats": {
   "all": {
-   "n": 82,
-   "win": 45,
-   "sum": 61.60144205027794
+   "n": 83,
+   "win": 46,
+   "sum": 62.8737066813212
   },
   "kirdi_dip": {
    "n": 20,
@@ -699,9 +689,9 @@
    "sum": 24.873578228336704
   },
   "yaklasiyor_dip": {
-   "n": 6,
-   "win": 4,
-   "sum": 6.13684580625694
+   "n": 7,
+   "win": 5,
+   "sum": 7.409110437300203
   },
   "yaklasiyor_zirve": {
    "n": 11,
