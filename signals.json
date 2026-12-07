@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "d": 0,
-   "entry": 0.05242,
-   "t0": 1796611851030
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1475.13,
