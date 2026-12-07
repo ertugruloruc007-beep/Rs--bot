@@ -48,16 +48,22 @@
    "d": 1,
    "entry": 1496.06,
    "t0": 1796627128166
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": 1,
+   "entry": 0.07034,
+   "t0": 1796627435229
   }
  ],
  "sent": {
   "TRXUSDT|high": 1796624726794,
   "STRKUSDT|low": 1796611851030,
-  "NVDABUSDT|low": 1796605533469,
   "ETHUSDT|high": 1796627128166,
   "BTCUSDT|high": 1796624726794,
   "PEPEUSDT|high": 1796621446221,
-  "XRPUSDT|high": 1796625046982
+  "XRPUSDT|high": 1796625046982,
+  "STRKUSDT|high": 1796627435229
  },
  "stats": {
   "n": 736,
