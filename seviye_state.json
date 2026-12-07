@@ -169,7 +169,8 @@
   "2026-12-07|HYPEUSDT|D|yaklasiyor_dip": 1796649943,
   "2026-12-07|ZECUSDT|D|kirdi_dip": 1796651460,
   "2026-12-07|XRPUSDT|D|kirdi_zirve": 1796656548,
-  "2026-12-07|NEARUSDT|D|retest_dip": 1796658654
+  "2026-12-07|NEARUSDT|D|retest_dip": 1796658654,
+  "2026-12-07|HYPEUSDT|D|retest_dip": 1796660740
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -612,7 +613,7 @@
   },
   "2026-12-07|ZECUSDT|D|-1": {
    "level": 791.01,
-   "away": 3.259124410563706,
+   "away": 3.3172779105194636,
    "retested": true,
    "t": 1796622654801
   },
@@ -637,7 +638,7 @@
   "2026-12-07|HYPEUSDT|D|-1": {
    "level": 58.7,
    "away": 0.9199318568994995,
-   "retested": false,
+   "retested": true,
    "t": 1796651741223
   }
  },
@@ -660,6 +661,16 @@
    "entry": 2.791,
    "level": 2.785,
    "t0": 1796658654370,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 58.73,
+   "level": 58.7,
+   "t0": 1796660740979,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
