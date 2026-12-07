@@ -590,16 +590,6 @@
  },
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.05446,
-   "level": 0.05453,
-   "t0": 1796611249055,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -642,9 +632,9 @@
  ],
  "stats": {
   "all": {
-   "n": 70,
-   "win": 38,
-   "sum": 57.88377263327247
+   "n": 71,
+   "win": 39,
+   "sum": 59.022222871979785
   },
   "kirdi_dip": {
    "n": 19,
@@ -662,9 +652,9 @@
    "sum": 3.7802078857999364
   },
   "retest_dip": {
-   "n": 12,
-   "win": 8,
-   "sum": 20.354704175300434
+   "n": 13,
+   "win": 9,
+   "sum": 21.493154414007744
   },
   "yaklasiyor_dip": {
    "n": 5,
