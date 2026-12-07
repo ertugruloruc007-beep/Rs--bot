@@ -36,10 +36,16 @@
    "d": 1,
    "entry": 134.1,
    "t0": 1796637666964
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2671,
+   "t0": 1796638833443
   }
  ],
  "sent": {
-  "TRXUSDT|high": 1796633144855,
+  "TRXUSDT|high": 1796638833443,
   "ETHUSDT|high": 1796632249147,
   "BTCUSDT|high": 1796634234311,
   "PEPEUSDT|high": 1796633435818,
