@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "d": 0,
-   "entry": 438.61,
-   "t0": 1796747735596
-  },
-  {
    "sym": "EDENUSDT",
    "d": 0,
    "entry": 0.08721,
@@ -48,6 +42,12 @@
    "d": 0,
    "entry": 0.04959,
    "t0": 1796754939169
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": 0,
+   "entry": 3.77e-06,
+   "t0": 1796755235583
   }
  ],
  "sent": {
@@ -65,7 +65,8 @@
   "XRPUSDT|low": 1796745657403,
   "EDENUSDT|high": 1796748035794,
   "STRKUSDT|low": 1796754939169,
-  "SOLUSDT|high": 1796753437028
+  "SOLUSDT|high": 1796753437028,
+  "PEPEUSDT|high": 1796755235583
  },
  "stats": {
   "n": 785,
