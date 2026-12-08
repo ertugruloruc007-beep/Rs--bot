@@ -1,8 +1,15 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ENAUSDT",
+   "d": 1,
+   "entry": 0.1103,
+   "t0": 1796769332565
+  }
+ ],
  "sent": {
-  "ENAUSDT|high": 1796752235354,
+  "ENAUSDT|high": 1796769332565,
   "SOXLBUSDT|low": 1796751059223,
   "BNBUSDT|low": 1796747735596,
   "BTCUSDT|low": 1796748927983,
