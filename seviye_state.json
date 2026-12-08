@@ -476,7 +476,8 @@
   "2026-12-08|BNBUSDT|D|kirdi_dip": 1796742068,
   "2026-12-08|ETHUSDT|D|kirdi_dip": 1796743538,
   "2026-12-08|SOLUSDT|D|kirdi_dip": 1796744141,
-  "2026-12-08|ETHUSDT|D|retest_dip": 1796746245
+  "2026-12-08|ETHUSDT|D|retest_dip": 1796746245,
+  "2026-12-08|BNBUSDT|D|retest_dip": 1796751618
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -979,14 +980,14 @@
   },
   "2026-12-08|ENAUSDT|D|1": {
    "level": 0.09371,
-   "away": 1.6967239355458266,
+   "away": 2.0168605271582574,
    "retested": true,
    "t": 1796736057654
   },
   "2026-12-08|BNBUSDT|D|-1": {
    "level": 444.29,
    "away": 1.5890521956379848,
-   "retested": false,
+   "retested": true,
    "t": 1796741148598
   },
   "2026-12-08|ETHUSDT|D|-1": {
@@ -998,16 +999,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 58.89,
-   "level": 58.94,
-   "t0": 1796744141540,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1016,18 +1007,28 @@
    "level": 1416.83,
    "t0": 1796746245460,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 443.53,
+   "level": 444.29,
+   "t0": 1796751618137,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 100,
+   "n": 101,
    "win": 56,
-   "sum": 58.824118263811044
+   "sum": 57.70338469274636
   },
   "kirdi_dip": {
-   "n": 24,
+   "n": 25,
    "win": 12,
-   "sum": 5.156359615495752
+   "sum": 4.035626044431072
   },
   "kirdi_zirve": {
    "n": 16,
