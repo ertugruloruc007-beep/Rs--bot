@@ -6,6 +6,18 @@
    "d": 1,
    "entry": 134.34,
    "t0": 1796713528333
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": 1,
+   "entry": 3.69e-06,
+   "t0": 1796719535844
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2674,
+   "t0": 1796719535844
   }
  ],
  "sent": {
@@ -13,7 +25,9 @@
   "STRKUSDT|high": 1796698237569,
   "LTCUSDT|high": 1796706055295,
   "HYPEUSDT|high": 1796709036725,
-  "SPCXBUSDT|high": 1796709327791
+  "SPCXBUSDT|high": 1796709327791,
+  "PEPEUSDT|high": 1796719535844,
+  "TRXUSDT|high": 1796719535844
  },
  "stats": {
   "n": 772,
