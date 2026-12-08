@@ -1,31 +1,22 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "STRKUSDT",
-   "d": 1,
-   "entry": 0.04838,
-   "t0": 1796760058234
-  }
- ],
+ "signals": [],
  "sent": {
   "ENAUSDT|high": 1796752235354,
-  "NVDABUSDT|low": 1796745657403,
   "SOXLBUSDT|low": 1796751059223,
   "BNBUSDT|low": 1796747735596,
   "ETHUSDT|low": 1796746833632,
   "BTCUSDT|low": 1796748927983,
   "DOGEUSDT|low": 1796745928807,
   "LTCUSDT|low": 1796745928807,
-  "XRPUSDT|low": 1796745657403,
   "EDENUSDT|high": 1796748035794,
   "STRKUSDT|low": 1796760058234,
   "SOLUSDT|high": 1796753437028,
   "PEPEUSDT|high": 1796755235583
  },
  "stats": {
-  "n": 785,
-  "win": 365,
-  "sum": -8.195081793436888
+  "n": 786,
+  "win": 366,
+  "sum": -7.430302959207858
  }
 }
