@@ -464,7 +464,8 @@
   "2026-12-08|CLUSDT|D|yaklasiyor_dip": 1796690755,
   "2026-12-08|DOGEUSDT|D|kirdi_dip": 1796690755,
   "2026-12-08|ALGOUSDT|D|kirdi_dip": 1796690755,
-  "2026-12-08|BNBUSDT|D|yaklasiyor_dip": 1796694348
+  "2026-12-08|BNBUSDT|D|yaklasiyor_dip": 1796694348,
+  "2026-12-08|DOGEUSDT|D|retest_dip": 1796695848
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -950,7 +951,7 @@
   "2026-12-08|DOGEUSDT|D|-1": {
    "level": 0.0484,
    "away": 0.47520661157025007,
-   "retested": false,
+   "retested": true,
    "t": 1796690755095
   },
   "2026-12-08|ALGOUSDT|D|-1": {
@@ -967,16 +968,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "NEARUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.938,
-   "level": 2.949,
-   "t0": 1796688343935,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "CLUSDT",
    "kind": "yaklasiyor_dip",
@@ -1016,13 +1007,23 @@
    "level": 444.29,
    "t0": 1796694348645,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.04843,
+   "level": 0.0484,
+   "t0": 1796695848342,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 88,
-   "win": 50,
-   "sum": 63.78679967103708
+   "n": 89,
+   "win": 51,
+   "sum": 65.14827005905614
   },
   "kirdi_dip": {
    "n": 22,
@@ -1050,9 +1051,9 @@
    "sum": 7.409110437300203
   },
   "yaklasiyor_zirve": {
-   "n": 11,
-   "win": 4,
-   "sum": 1.1326993336382434
+   "n": 12,
+   "win": 5,
+   "sum": 2.4941697216573027
   }
  },
  "perps": {
