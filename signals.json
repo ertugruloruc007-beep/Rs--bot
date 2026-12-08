@@ -18,16 +18,22 @@
    "d": 1,
    "entry": 0.2674,
    "t0": 1796719535844
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.04926,
+   "t0": 1796720129487
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1796713528333,
-  "STRKUSDT|high": 1796698237569,
   "LTCUSDT|high": 1796706055295,
   "HYPEUSDT|high": 1796709036725,
   "SPCXBUSDT|high": 1796709327791,
   "PEPEUSDT|high": 1796719535844,
-  "TRXUSDT|high": 1796719535844
+  "TRXUSDT|high": 1796719535844,
+  "DOGEUSDT|high": 1796720129487
  },
  "stats": {
   "n": 772,
