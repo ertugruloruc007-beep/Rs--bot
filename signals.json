@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04795,
-   "t0": 1796745928807
-  },
-  {
-   "sym": "LTCUSDT",
-   "d": 0,
-   "entry": 35.04,
-   "t0": 1796745928807
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1414.13,
@@ -54,6 +42,12 @@
    "d": 0,
    "entry": 0.0965,
    "t0": 1796752235354
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 0,
+   "entry": 60.87,
+   "t0": 1796753437028
   }
  ],
  "sent": {
@@ -70,7 +64,8 @@
   "HYPEUSDT|low": 1796743529247,
   "XRPUSDT|low": 1796745657403,
   "EDENUSDT|high": 1796748035794,
-  "STRKUSDT|low": 1796751328686
+  "STRKUSDT|low": 1796751328686,
+  "SOLUSDT|high": 1796753437028
  },
  "stats": {
   "n": 785,
