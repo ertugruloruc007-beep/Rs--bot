@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": 0,
-   "entry": 3.77e-06,
-   "t0": 1796755235583
-  },
-  {
    "sym": "STRKUSDT",
    "d": 1,
    "entry": 0.04838,
