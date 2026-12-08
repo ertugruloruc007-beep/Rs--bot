@@ -6,12 +6,19 @@
    "d": 0,
    "entry": 133.5,
    "t0": 1796697052312
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": 0,
+   "entry": 0.05869,
+   "t0": 1796698237569
   }
  ],
  "sent": {
   "XAUTUSDT|high": 1796685341430,
   "NEARUSDT|high": 1796688633862,
-  "NVDABUSDT|high": 1796697052312
+  "NVDABUSDT|high": 1796697052312,
+  "STRKUSDT|high": 1796698237569
  },
  "stats": {
   "n": 769,
