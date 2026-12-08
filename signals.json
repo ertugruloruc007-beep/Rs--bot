@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": 0,
-   "entry": 1414.13,
-   "t0": 1796746833632
-  },
-  {
    "sym": "BNBUSDT",
    "d": 0,
    "entry": 438.61,
