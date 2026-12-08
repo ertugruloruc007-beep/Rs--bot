@@ -969,38 +969,7 @@
    "t": 1796691348438
   }
  },
- "signals": [
-  {
-   "sym": "CLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 80.98,
-   "level": 80.92,
-   "t0": 1796690755095,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.0483,
-   "level": 0.0484,
-   "t0": 1796690755095,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ALGOUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.10905,
-   "level": 0.11015,
-   "t0": 1796690755095,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 93,
