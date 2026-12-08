@@ -6,13 +6,20 @@
    "d": 1,
    "entry": 0.1103,
    "t0": 1796769332565
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 1,
+   "entry": 31.74,
+   "t0": 1796774128551
   }
  ],
  "sent": {
   "ENAUSDT|high": 1796769332565,
   "STRKUSDT|low": 1796760058234,
   "SOLUSDT|high": 1796753437028,
-  "PEPEUSDT|high": 1796755235583
+  "PEPEUSDT|high": 1796755235583,
+  "SOXLBUSDT|low": 1796774128551
  },
  "stats": {
   "n": 786,
