@@ -999,16 +999,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 445.05,
-   "level": 444.29,
-   "t0": 1796694348645,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "DOGEUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1021,9 +1011,9 @@
  ],
  "stats": {
   "all": {
-   "n": 89,
-   "win": 51,
-   "sum": 65.14827005905614
+   "n": 90,
+   "win": 52,
+   "sum": 66.11220669538913
   },
   "kirdi_dip": {
    "n": 22,
@@ -1046,9 +1036,9 @@
    "sum": 25.53198482251762
   },
   "yaklasiyor_dip": {
-   "n": 7,
-   "win": 5,
-   "sum": 7.409110437300203
+   "n": 8,
+   "win": 6,
+   "sum": 8.373047073633188
   },
   "yaklasiyor_zirve": {
    "n": 12,
