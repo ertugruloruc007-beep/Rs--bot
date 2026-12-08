@@ -24,13 +24,19 @@
    "d": 1,
    "entry": 0.04926,
    "t0": 1796720129487
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": 1,
+   "entry": 131.08,
+   "t0": 1796720730565
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1796713528333,
   "LTCUSDT|high": 1796706055295,
   "HYPEUSDT|high": 1796709036725,
-  "SPCXBUSDT|high": 1796709327791,
+  "SPCXBUSDT|high": 1796720730565,
   "PEPEUSDT|high": 1796719535844,
   "TRXUSDT|high": 1796719535844,
   "DOGEUSDT|high": 1796720129487
