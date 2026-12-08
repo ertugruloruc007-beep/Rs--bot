@@ -463,7 +463,8 @@
   "2026-12-08|NEARUSDT|D|yaklasiyor_zirve": 1796688343,
   "2026-12-08|CLUSDT|D|yaklasiyor_dip": 1796690755,
   "2026-12-08|DOGEUSDT|D|kirdi_dip": 1796690755,
-  "2026-12-08|ALGOUSDT|D|kirdi_dip": 1796690755
+  "2026-12-08|ALGOUSDT|D|kirdi_dip": 1796690755,
+  "2026-12-08|BNBUSDT|D|yaklasiyor_dip": 1796694348
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1005,6 +1006,16 @@
    "level": 0.11015,
    "t0": 1796690755095,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 445.05,
+   "level": 444.29,
+   "t0": 1796694348645,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
