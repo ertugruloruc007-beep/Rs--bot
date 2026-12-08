@@ -1002,16 +1002,6 @@
   },
   {
    "sym": "NEARUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.965,
-   "level": 2.949,
-   "t0": 1796709665613,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "NEARUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1023,9 +1013,9 @@
  ],
  "stats": {
   "all": {
-   "n": 91,
+   "n": 92,
    "win": 53,
-   "sum": 66.33933863839967
+   "sum": 65.46244150517877
   },
   "kirdi_dip": {
    "n": 22,
@@ -1033,9 +1023,9 @@
    "sum": 4.880140805249955
   },
   "kirdi_zirve": {
-   "n": 14,
+   "n": 15,
    "win": 9,
-   "sum": 24.148473477636173
+   "sum": 23.271576344415273
   },
   "retest_zirve": {
    "n": 18,
