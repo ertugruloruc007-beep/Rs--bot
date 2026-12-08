@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "d": 0,
-   "entry": 0.04993,
-   "t0": 1796751328686
-  },
-  {
    "sym": "ENAUSDT",
    "d": 0,
    "entry": 0.0965,
