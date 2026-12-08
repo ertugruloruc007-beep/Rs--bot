@@ -24,18 +24,23 @@
    "d": 1,
    "entry": 33.76,
    "t0": 1796740836320
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": 1,
+   "entry": 442.98,
+   "t0": 1796741140303
   }
  ],
  "sent": {
   "SPCXBUSDT|high": 1796720730565,
-  "PEPEUSDT|high": 1796719535844,
-  "TRXUSDT|high": 1796719535844,
   "DOGEUSDT|high": 1796720129487,
   "NEARUSDT|high": 1796722532580,
   "ENAUSDT|high": 1796734860290,
   "ZECUSDT|low": 1796736048659,
   "NVDABUSDT|low": 1796740099448,
-  "SOXLBUSDT|low": 1796740836320
+  "SOXLBUSDT|low": 1796740836320,
+  "BNBUSDT|low": 1796741140303
  },
  "stats": {
   "n": 778,
