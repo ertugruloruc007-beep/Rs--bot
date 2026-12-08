@@ -1011,23 +1011,12 @@
    "t": 1796757657603
   }
  },
- "signals": [
-  {
-   "sym": "STRKUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04858,
-   "level": 0.0487,
-   "t0": 1796758848781,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 104,
+   "n": 105,
    "win": 57,
-   "sum": 57.50470582094085
+   "sum": 56.413721876930964
   },
   "kirdi_dip": {
    "n": 25,
@@ -1045,9 +1034,9 @@
    "sum": -4.098290814779658
   },
   "retest_dip": {
-   "n": 19,
+   "n": 20,
    "win": 13,
-   "sum": 24.209916101211896
+   "sum": 23.118932157202014
   },
   "yaklasiyor_dip": {
    "n": 11,
