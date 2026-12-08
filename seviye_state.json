@@ -469,7 +469,8 @@
   "2026-12-08|NEARUSDT|D|kirdi_zirve": 1796709665,
   "2026-12-08|NEARUSDT|D|retest_zirve": 1796712056,
   "2026-12-08|ENAUSDT|D|kirdi_zirve": 1796736057,
-  "2026-12-08|ENAUSDT|D|retest_zirve": 1796737847
+  "2026-12-08|ENAUSDT|D|retest_zirve": 1796737847,
+  "2026-12-08|ENAUSDT|D|yaklasiyor_zirve": 1796739646
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -996,6 +997,16 @@
    "entry": 0.0936,
    "level": 0.09371,
    "t0": 1796737847694,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.0935,
+   "level": 0.09371,
+   "t0": 1796739646304,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
