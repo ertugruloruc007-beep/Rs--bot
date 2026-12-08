@@ -998,16 +998,6 @@
  "signals": [
   {
    "sym": "ENAUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.0936,
-   "level": 0.09371,
-   "t0": 1796737847694,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ENAUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
@@ -1069,9 +1059,9 @@
  ],
  "stats": {
   "all": {
-   "n": 94,
+   "n": 95,
    "win": 53,
-   "sum": 60.20264948708695
+   "sum": 56.57017085460832
   },
   "kirdi_dip": {
    "n": 22,
@@ -1084,9 +1074,9 @@
    "sum": 19.16198730331938
   },
   "retest_zirve": {
-   "n": 19,
+   "n": 20,
    "win": 10,
-   "sum": -0.4658121823010277
+   "sum": -4.098290814779658
   },
   "retest_dip": {
    "n": 17,
