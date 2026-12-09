@@ -6,11 +6,17 @@
    "d": 1,
    "entry": 31.74,
    "t0": 1796774128551
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": 1,
+   "entry": 0.04629,
+   "t0": 1796779236404
   }
  ],
  "sent": {
   "ENAUSDT|high": 1796769332565,
-  "STRKUSDT|low": 1796760058234,
+  "STRKUSDT|low": 1796779236404,
   "SOXLBUSDT|low": 1796774128551
  },
  "stats": {
