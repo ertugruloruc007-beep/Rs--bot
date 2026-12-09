@@ -501,7 +501,8 @@
   "2026-12-09|SOLUSDT|D|retest_zirve": 1796843446,
   "2026-12-09|ETHUSDT|D|kirdi_zirve": 1796843749,
   "2026-12-09|SOLUSDT|D|kirdi_zirve": 1796843749,
-  "2026-12-09|PEPEUSDT|D|yaklasiyor_dip": 1796843749
+  "2026-12-09|PEPEUSDT|D|yaklasiyor_dip": 1796843749,
+  "2026-12-09|ETHUSDT|D|retest_zirve": 1796844945
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1034,7 +1035,7 @@
   },
   "2026-12-09|NEARUSDT|D|-1": {
    "level": 2.877,
-   "away": 4.900938477580799,
+   "away": 5.457073340285005,
    "retested": true,
    "t": 1796784345954
   },
@@ -1125,7 +1126,7 @@
   "2026-12-09|ETHUSDT|D|1": {
    "level": 1467.2,
    "away": 4.758724100327149,
-   "retested": false,
+   "retested": true,
    "t": 1796820647798
   },
   "2026-12-09|XRPUSDT|D|1": {
@@ -1180,6 +1181,16 @@
    "entry": 3.57e-06,
    "level": 3.56e-06,
    "t0": 1796843749122,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1470.84,
+   "level": 1467.2,
+   "t0": 1796844945883,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
