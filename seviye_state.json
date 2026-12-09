@@ -719,7 +719,7 @@
   },
   "2026-12-09|STRKUSDT|D|-1": {
    "level": 0.04819,
-   "away": 8.92301307325171,
+   "away": 9.172027391575002,
    "retested": false,
    "t": 1796778338250
   },
@@ -757,16 +757,6 @@
  "signals": [
   {
    "sym": "BTCUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 48091.25,
-   "level": 48168.0,
-   "t0": 1796800548183,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BTCUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -778,9 +768,9 @@
  ],
  "stats": {
   "all": {
-   "n": 116,
+   "n": 117,
    "win": 65,
-   "sum": 72.4690740032581
+   "sum": 71.7446594787864
   },
   "kirdi_dip": {
    "n": 29,
@@ -808,9 +798,9 @@
    "sum": 7.919388556586148
   },
   "yaklasiyor_zirve": {
-   "n": 14,
+   "n": 15,
    "win": 7,
-   "sum": 10.123403233243746
+   "sum": 9.398988708772052
   }
  },
  "perps": {
