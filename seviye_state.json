@@ -739,23 +739,12 @@
    "t": 1796786974288
   }
  },
- "signals": [
-  {
-   "sym": "EDENUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.09399,
-   "level": 0.09408,
-   "t0": 1796791553173,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 114,
-   "win": 63,
-   "sum": 65.06776191025641
+   "n": 115,
+   "win": 64,
+   "sum": 70.24916418709438
   },
   "kirdi_dip": {
    "n": 29,
@@ -768,9 +757,9 @@
    "sum": 20.710237568430717
   },
   "retest_zirve": {
-   "n": 20,
-   "win": 10,
-   "sum": -4.098290814779658
+   "n": 21,
+   "win": 11,
+   "sum": 1.0831114620583069
   },
   "retest_dip": {
    "n": 20,
