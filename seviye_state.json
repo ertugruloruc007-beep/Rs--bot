@@ -1133,16 +1133,6 @@
  },
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 781.2,
-   "level": 779.98,
-   "t0": 1796831165488,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1155,9 +1145,9 @@
  ],
  "stats": {
   "all": {
-   "n": 121,
+   "n": 122,
    "win": 68,
-   "sum": 73.47781014717643
+   "sum": 70.46833754092962
   },
   "kirdi_dip": {
    "n": 29,
@@ -1165,9 +1155,9 @@
    "sum": 7.29409120957346
   },
   "kirdi_zirve": {
-   "n": 19,
+   "n": 20,
    "win": 12,
-   "sum": 22.433105989121408
+   "sum": 19.42363338287461
   },
   "retest_zirve": {
    "n": 23,
