@@ -36,6 +36,12 @@
    "d": 1,
    "entry": 0.04822,
    "t0": 1796843435711
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": 1,
+   "entry": 0.0979,
+   "t0": 1796847644774
   }
  ],
  "sent": {
@@ -49,7 +55,7 @@
   "XAUTUSDT|high": 1796829036231,
   "SPCXBUSDT|high": 1796829927998,
   "ZECUSDT|low": 1796843129793,
-  "ENAUSDT|low": 1796843129793,
+  "ENAUSDT|low": 1796847644774,
   "NEARUSDT|low": 1796843129793,
   "XAUTUSDT|low": 1796843129793,
   "PEPEUSDT|low": 1796843435711,
