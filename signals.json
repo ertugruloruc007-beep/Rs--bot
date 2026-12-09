@@ -2,10 +2,16 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
+   "sym": "ZECUSDT",
    "d": 1,
-   "entry": 123.76,
-   "t0": 1796852435778
+   "entry": 787.77,
+   "t0": 1796859937513
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 64.78,
+   "t0": 1796859937513
   }
  ],
  "sent": {
@@ -15,11 +21,13 @@
   "XAUTUSDT|low": 1796843129793,
   "PEPEUSDT|low": 1796843435711,
   "DOGEUSDT|low": 1796843435711,
-  "NVDABUSDT|low": 1796852435778
+  "NVDABUSDT|low": 1796852435778,
+  "ZECUSDT|high": 1796859937513,
+  "HYPEUSDT|high": 1796859937513
  },
  "stats": {
-  "n": 835,
-  "win": 398,
-  "sum": 28.68347036113172
+  "n": 836,
+  "win": 399,
+  "sum": 38.37965652790611
  }
 }
