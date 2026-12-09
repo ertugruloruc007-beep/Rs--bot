@@ -722,7 +722,7 @@
   },
   "2026-12-09|EDENUSDT|D|1": {
    "level": 0.09408,
-   "away": 5.548469387755104,
+   "away": 5.99489795918368,
    "retested": true,
    "t": 1796786145674
   },
@@ -741,26 +741,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1404.26,
-   "level": 1407.0,
-   "t0": 1796786974288,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7804,
-   "level": 0.7821,
-   "t0": 1796786974288,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "EDENUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -773,14 +753,14 @@
  ],
  "stats": {
   "all": {
-   "n": 112,
+   "n": 114,
    "win": 63,
-   "sum": 67.06427449165888
+   "sum": 65.06776191025641
   },
   "kirdi_dip": {
-   "n": 27,
+   "n": 29,
    "win": 14,
-   "sum": 9.290603790975936
+   "sum": 7.29409120957346
   },
   "kirdi_zirve": {
    "n": 17,
