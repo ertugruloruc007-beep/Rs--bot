@@ -178,7 +178,8 @@
   "2026-12-09|STRKUSDT|D|kirdi_dip": 1796778338,
   "2026-12-09|NEARUSDT|D|yaklasiyor_dip": 1796783464,
   "2026-12-09|XRPUSDT|D|yaklasiyor_dip": 1796784345,
-  "2026-12-09|NEARUSDT|D|kirdi_dip": 1796784345
+  "2026-12-09|NEARUSDT|D|kirdi_dip": 1796784345,
+  "2026-12-09|ETHUSDT|D|yaklasiyor_dip": 1796785272
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -755,6 +756,16 @@
    "entry": 2.846,
    "level": 2.877,
    "t0": 1796784345954,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1414.24,
+   "level": 1407.0,
+   "t0": 1796785272642,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
