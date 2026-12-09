@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ENAUSDT",
-   "d": 1,
-   "entry": 0.1103,
-   "t0": 1796769332565
-  },
-  {
    "sym": "SOXLBUSDT",
    "d": 1,
    "entry": 31.74,
@@ -17,12 +11,11 @@
  "sent": {
   "ENAUSDT|high": 1796769332565,
   "STRKUSDT|low": 1796760058234,
-  "PEPEUSDT|high": 1796755235583,
   "SOXLBUSDT|low": 1796774128551
  },
  "stats": {
-  "n": 786,
-  "win": 366,
-  "sum": -7.430302959207858
+  "n": 787,
+  "win": 367,
+  "sum": -6.161037320041941
  }
 }
