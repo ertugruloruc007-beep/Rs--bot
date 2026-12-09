@@ -1143,21 +1143,10 @@
    "t": 1796843446081
   }
  },
- "signals": [
-  {
-   "sym": "BNBUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 455.75,
-   "level": 454.88,
-   "t0": 1796846149175,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 128,
+   "n": 129,
    "win": 73,
    "sum": 77.0363081949281
   },
@@ -1172,7 +1161,7 @@
    "sum": 20.15903992262621
   },
   "retest_zirve": {
-   "n": 25,
+   "n": 26,
    "win": 14,
    "sum": 4.9651735102790315
   },
