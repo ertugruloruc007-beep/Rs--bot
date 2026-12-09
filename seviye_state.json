@@ -183,7 +183,8 @@
   "2026-12-09|EDENUSDT|D|kirdi_zirve": 1796786145,
   "2026-12-09|ETHUSDT|D|kirdi_dip": 1796786974,
   "2026-12-09|XRPUSDT|D|kirdi_dip": 1796786974,
-  "2026-12-09|EDENUSDT|D|retest_zirve": 1796791553
+  "2026-12-09|EDENUSDT|D|retest_zirve": 1796791553,
+  "2026-12-09|NEARUSDT|D|retest_dip": 1796800245
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -717,7 +718,7 @@
   "2026-12-09|NEARUSDT|D|-1": {
    "level": 2.877,
    "away": 1.8769551616266886,
-   "retested": false,
+   "retested": true,
    "t": 1796784345954
   },
   "2026-12-09|EDENUSDT|D|1": {
@@ -737,9 +738,26 @@
    "away": 0.21736350850275346,
    "retested": false,
    "t": 1796786974288
+  },
+  "2026-12-09|BTCUSDT|D|1": {
+   "level": 48168.0,
+   "away": 0.25492027902341985,
+   "retested": false,
+   "t": 1796800245454
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "NEARUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.883,
+   "level": 2.877,
+   "t0": 1796800245454,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 115,
