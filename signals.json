@@ -18,13 +18,20 @@
    "d": 1,
    "entry": 60.86,
    "t0": 1796806859123
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": 1,
+   "entry": 0.04331,
+   "t0": 1796809540866
   }
  ],
  "sent": {
   "NEARUSDT|low": 1796790927891,
   "BTCUSDT|high": 1796806530220,
   "HYPEUSDT|high": 1796806859123,
-  "ENAUSDT|low": 1796803527130
+  "ENAUSDT|low": 1796803527130,
+  "STRKUSDT|low": 1796809540866
  },
  "stats": {
   "n": 795,
