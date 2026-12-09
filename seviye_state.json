@@ -741,16 +741,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1414.24,
-   "level": 1407.0,
-   "t0": 1796785272642,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "EDENUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -793,9 +783,9 @@
  ],
  "stats": {
   "all": {
-   "n": 110,
-   "win": 61,
-   "sum": 64.90792376269417
+   "n": 111,
+   "win": 62,
+   "sum": 65.51602422654754
   },
   "kirdi_dip": {
    "n": 27,
@@ -818,9 +808,9 @@
    "sum": 23.118932157202014
   },
   "yaklasiyor_dip": {
-   "n": 13,
-   "win": 8,
-   "sum": 7.31128809273277
+   "n": 14,
+   "win": 9,
+   "sum": 7.919388556586148
   },
   "yaklasiyor_zirve": {
    "n": 14,

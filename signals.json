@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
-   "d": 0,
-   "entry": 127.76,
-   "t0": 1796785258242
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1403.81,
