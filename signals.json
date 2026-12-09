@@ -78,6 +78,12 @@
    "d": 1,
    "entry": 132.39,
    "t0": 1796824528230
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 1,
+   "entry": 62.2,
+   "t0": 1796825129164
   }
  ],
  "sent": {
@@ -87,7 +93,7 @@
   "STRKUSDT|low": 1796822137103,
   "TRXUSDT|high": 1796812712183,
   "EDENUSDT|high": 1796817658497,
-  "SOLUSDT|high": 1796819728013,
+  "SOLUSDT|high": 1796825129164,
   "ETHUSDT|high": 1796820036226,
   "BNBUSDT|high": 1796820036226,
   "XRPUSDT|high": 1796820636814,
