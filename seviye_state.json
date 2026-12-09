@@ -497,7 +497,8 @@
   "2026-12-09|XRPUSDT|D|retest_zirve": 1796824537,
   "2026-12-09|ZECUSDT|D|retest_zirve": 1796830554,
   "2026-12-09|ZECUSDT|D|kirdi_zirve": 1796831165,
-  "2026-12-09|BNBUSDT|D|kirdi_zirve": 1796836850
+  "2026-12-09|BNBUSDT|D|kirdi_zirve": 1796836850,
+  "2026-12-09|SOLUSDT|D|retest_zirve": 1796843446
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1024,7 +1025,7 @@
   },
   "2026-12-09|STRKUSDT|D|-1": {
    "level": 0.04819,
-   "away": 13.550529155426425,
+   "away": 13.612782735007256,
    "retested": false,
    "t": 1796778338250
   },
@@ -1109,7 +1110,7 @@
   "2026-12-09|SOLUSDT|D|1": {
    "level": 61.16,
    "away": 3.1393067364290412,
-   "retested": false,
+   "retested": true,
    "t": 1796819141349
   },
   "2026-12-09|BNBUSDT|D|1": {
@@ -1129,6 +1130,12 @@
    "away": 3.075778246310298,
    "retested": true,
    "t": 1796820647798
+  },
+  "2026-12-09|PEPEUSDT|D|-1": {
+   "level": 3.56e-06,
+   "away": 0.28089887640449174,
+   "retested": false,
+   "t": 1796843446081
   }
  },
  "signals": [
@@ -1140,6 +1147,16 @@
    "entry": 460.77,
    "level": 454.88,
    "t0": 1796836850510,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 61.15,
+   "level": 61.16,
+   "t0": 1796843446081,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
