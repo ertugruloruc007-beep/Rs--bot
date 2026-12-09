@@ -494,7 +494,8 @@
   "2026-12-09|BTCUSDT|D|yaklasiyor_zirve": 1796800548,
   "2026-12-09|BTCUSDT|D|kirdi_zirve": 1796800849,
   "2026-12-09|XRPUSDT|D|kirdi_zirve": 1796822738,
-  "2026-12-09|XRPUSDT|D|retest_zirve": 1796824537
+  "2026-12-09|XRPUSDT|D|retest_zirve": 1796824537,
+  "2026-12-09|ZECUSDT|D|retest_zirve": 1796830554
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1051,7 +1052,7 @@
   },
   "2026-12-09|BTCUSDT|D|1": {
    "level": 48168.0,
-   "away": 5.339208603222058,
+   "away": 5.452312738747709,
    "retested": false,
    "t": 1796800245454
   },
@@ -1064,7 +1065,7 @@
   "2026-12-09|ZECUSDT|D|1": {
    "level": 779.98,
    "away": 2.1769788968947945,
-   "retested": false,
+   "retested": true,
    "t": 1796818851715
   },
   "2026-12-09|MUUSDT|D|-1": {
@@ -1111,13 +1112,13 @@
   },
   "2026-12-09|BNBUSDT|D|1": {
    "level": 454.88,
-   "away": 2.3654590221596887,
+   "away": 2.38084769609567,
    "retested": false,
    "t": 1796820357340
   },
   "2026-12-09|ETHUSDT|D|1": {
    "level": 1467.2,
-   "away": 4.226417666303162,
+   "away": 4.668075245365323,
    "retested": false,
    "t": 1796820647798
   },
@@ -1137,6 +1138,16 @@
    "entry": 0.8074,
    "level": 0.8063,
    "t0": 1796824537284,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 778.04,
+   "level": 779.98,
+   "t0": 1796830554182,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],

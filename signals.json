@@ -60,6 +60,12 @@
    "d": 1,
    "entry": 138.38,
    "t0": 1796829927998
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2714,
+   "t0": 1796830540215
   }
  ],
  "sent": {
@@ -67,7 +73,7 @@
   "HYPEUSDT|high": 1796827237987,
   "ENAUSDT|low": 1796817658497,
   "STRKUSDT|low": 1796822137103,
-  "TRXUSDT|high": 1796812712183,
+  "TRXUSDT|high": 1796830540215,
   "EDENUSDT|high": 1796817658497,
   "SOLUSDT|high": 1796825129164,
   "ETHUSDT|high": 1796820036226,
