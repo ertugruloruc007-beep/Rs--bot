@@ -498,7 +498,10 @@
   "2026-12-09|ZECUSDT|D|retest_zirve": 1796830554,
   "2026-12-09|ZECUSDT|D|kirdi_zirve": 1796831165,
   "2026-12-09|BNBUSDT|D|kirdi_zirve": 1796836850,
-  "2026-12-09|SOLUSDT|D|retest_zirve": 1796843446
+  "2026-12-09|SOLUSDT|D|retest_zirve": 1796843446,
+  "2026-12-09|ETHUSDT|D|kirdi_zirve": 1796843749,
+  "2026-12-09|SOLUSDT|D|kirdi_zirve": 1796843749,
+  "2026-12-09|PEPEUSDT|D|yaklasiyor_dip": 1796843749
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1157,6 +1160,36 @@
    "entry": 61.15,
    "level": 61.16,
    "t0": 1796843446081,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1483.04,
+   "level": 1467.2,
+   "t0": 1796843749122,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 61.25,
+   "level": 61.16,
+   "t0": 1796843749122,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "PEPEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 3.57e-06,
+   "level": 3.56e-06,
+   "t0": 1796843749122,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
