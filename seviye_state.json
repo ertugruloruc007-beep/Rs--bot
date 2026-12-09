@@ -706,7 +706,7 @@
   },
   "2026-12-09|STRKUSDT|D|-1": {
    "level": 0.04819,
-   "away": 6.100850798920934,
+   "away": 6.432869890018673,
    "retested": false,
    "t": 1796778338250
   },
@@ -718,16 +718,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "STRKUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.048,
-   "level": 0.04819,
-   "t0": 1796778338250,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "NEARUSDT",
    "kind": "yaklasiyor_dip",
@@ -771,14 +761,14 @@
  ],
  "stats": {
   "all": {
-   "n": 106,
-   "win": 58,
-   "sum": 61.048302982100296
+   "n": 107,
+   "win": 59,
+   "sum": 65.88163631543362
   },
   "kirdi_dip": {
-   "n": 25,
-   "win": 12,
-   "sum": 4.035626044431072
+   "n": 26,
+   "win": 13,
+   "sum": 8.868959377764405
   },
   "kirdi_zirve": {
    "n": 16,
