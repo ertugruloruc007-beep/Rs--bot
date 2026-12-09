@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 1,
-   "entry": 48542.47,
-   "t0": 1796806530220
-  },
-  {
    "sym": "HYPEUSDT",
    "d": 1,
    "entry": 60.86,
@@ -30,19 +24,25 @@
    "d": 1,
    "entry": 0.12357,
    "t0": 1796813438493
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 61.4,
+   "t0": 1796814056800
   }
  ],
  "sent": {
   "BTCUSDT|high": 1796806530220,
-  "HYPEUSDT|high": 1796806859123,
+  "HYPEUSDT|high": 1796814056800,
   "ENAUSDT|low": 1796803527130,
   "STRKUSDT|low": 1796809540866,
   "TRXUSDT|high": 1796812712183,
   "EDENUSDT|high": 1796813438493
  },
  "stats": {
-  "n": 796,
-  "win": 372,
-  "sum": -7.588178599358575
+  "n": 797,
+  "win": 373,
+  "sum": -7.495270265687049
  }
 }
