@@ -78,6 +78,12 @@
    "d": 1,
    "entry": 796.71,
    "t0": 1796822727874
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 2.924,
+   "t0": 1796823936776
   }
  ],
  "sent": {
@@ -93,7 +99,8 @@
   "XRPUSDT|high": 1796820636814,
   "NVDABUSDT|high": 1796820636814,
   "DOGEUSDT|high": 1796820636814,
-  "ZECUSDT|high": 1796822727874
+  "ZECUSDT|high": 1796822727874,
+  "NEARUSDT|high": 1796823936776
  },
  "stats": {
   "n": 802,
