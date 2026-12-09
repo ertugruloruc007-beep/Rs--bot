@@ -18,13 +18,20 @@
    "d": 1,
    "entry": 0.04331,
    "t0": 1796809540866
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2703,
+   "t0": 1796812712183
   }
  ],
  "sent": {
   "BTCUSDT|high": 1796806530220,
   "HYPEUSDT|high": 1796806859123,
   "ENAUSDT|low": 1796803527130,
-  "STRKUSDT|low": 1796809540866
+  "STRKUSDT|low": 1796809540866,
+  "TRXUSDT|high": 1796812712183
  },
  "stats": {
   "n": 796,
