@@ -908,33 +908,12 @@
    "t": 1796903741967
   }
  },
- "signals": [
-  {
-   "sym": "EDENUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.14733,
-   "level": 0.14727,
-   "t0": 1796904657270,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "STRKUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04126,
-   "level": 0.04122,
-   "t0": 1796904657270,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 138,
+   "n": 140,
    "win": 79,
-   "sum": 80.20871399964125
+   "sum": 68.5045534760094
   },
   "kirdi_dip": {
    "n": 31,
@@ -947,14 +926,14 @@
    "sum": 18.440109313729526
   },
   "retest_zirve": {
-   "n": 27,
+   "n": 28,
    "win": 14,
-   "sum": 3.8155035081500097
+   "sum": -5.877023472098407
   },
   "retest_dip": {
-   "n": 21,
+   "n": 22,
    "win": 14,
-   "sum": 25.33884197336574
+   "sum": 23.32720842998231
   },
   "yaklasiyor_dip": {
    "n": 19,
