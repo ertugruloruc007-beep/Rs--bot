@@ -878,16 +878,6 @@
  },
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 795.19,
-   "level": 800.08,
-   "t0": 1796860871232,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "PEPEUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -910,9 +900,9 @@
  ],
  "stats": {
   "all": {
-   "n": 129,
-   "win": 73,
-   "sum": 77.0363081949281
+   "n": 130,
+   "win": 74,
+   "sum": 79.71491330817148
   },
   "kirdi_dip": {
    "n": 29,
@@ -940,9 +930,9 @@
    "sum": 9.880172870311632
   },
   "yaklasiyor_zirve": {
-   "n": 15,
-   "win": 7,
-   "sum": 9.398988708772052
+   "n": 16,
+   "win": 8,
+   "sum": 12.077593822015434
   }
  },
  "perps": {
