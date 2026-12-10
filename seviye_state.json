@@ -927,26 +927,6 @@
  },
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.704,
-   "level": 2.706,
-   "t0": 1796916346047,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04769,
-   "level": 0.04774,
-   "t0": 1796916346047,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SOLUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -979,14 +959,14 @@
  ],
  "stats": {
   "all": {
-   "n": 140,
-   "win": 79,
-   "sum": 68.5045534760094
+   "n": 142,
+   "win": 80,
+   "sum": 68.2601790583887
   },
   "kirdi_dip": {
-   "n": 31,
-   "win": 15,
-   "sum": 7.3228953046928105
+   "n": 33,
+   "win": 16,
+   "sum": 7.078520887072115
   },
   "kirdi_zirve": {
    "n": 24,
