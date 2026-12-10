@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "EDENUSDT",
-   "d": 0,
-   "entry": 0.14278,
-   "t0": 1796891127355
-  },
-  {
    "sym": "SOLUSDT",
    "d": 0,
    "entry": 60.1,
