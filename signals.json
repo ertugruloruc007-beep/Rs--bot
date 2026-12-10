@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 0,
-   "entry": 48407.84,
-   "t0": 1796890235420
-  },
-  {
    "sym": "EDENUSDT",
    "d": 0,
    "entry": 0.14278,
@@ -54,6 +48,12 @@
    "d": 0,
    "entry": 59.66,
    "t0": 1796896528035
+  },
+  {
+   "sym": "ALLOUSDT",
+   "d": 0,
+   "entry": 0.1309,
+   "t0": 1796897442350
   }
  ],
  "sent": {
@@ -64,7 +64,8 @@
   "XRPUSDT|low": 1796892634216,
   "BNBUSDT|low": 1796892634216,
   "DOGEUSDT|low": 1796893835176,
-  "STRKUSDT|low": 1796895050200
+  "STRKUSDT|low": 1796895050200,
+  "ALLOUSDT|low": 1796897442350
  },
  "stats": {
   "n": 847,
