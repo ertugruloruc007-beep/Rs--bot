@@ -896,16 +896,6 @@
  },
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.048,
-   "level": 0.04774,
-   "t0": 1796893851519,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -918,9 +908,9 @@
  ],
  "stats": {
   "all": {
-   "n": 136,
-   "win": 77,
-   "sum": 78.9558209063275
+   "n": 137,
+   "win": 78,
+   "sum": 79.14332090632752
   },
   "kirdi_dip": {
    "n": 31,
@@ -943,9 +933,9 @@
    "sum": 25.33884197336574
   },
   "yaklasiyor_dip": {
-   "n": 17,
-   "win": 12,
-   "sum": 11.960876984374035
+   "n": 18,
+   "win": 13,
+   "sum": 12.148376984374043
   },
   "yaklasiyor_zirve": {
    "n": 16,
