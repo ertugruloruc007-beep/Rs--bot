@@ -895,16 +895,6 @@
  },
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04119,
-   "level": 0.04122,
-   "t0": 1796888749346,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -927,14 +917,14 @@
  ],
  "stats": {
   "all": {
-   "n": 134,
-   "win": 75,
-   "sum": 76.84153828797889
+   "n": 135,
+   "win": 76,
+   "sum": 78.56525763733552
   },
   "kirdi_dip": {
-   "n": 30,
-   "win": 14,
-   "sum": 5.599175955336176
+   "n": 31,
+   "win": 15,
+   "sum": 7.3228953046928105
   },
   "kirdi_zirve": {
    "n": 24,
