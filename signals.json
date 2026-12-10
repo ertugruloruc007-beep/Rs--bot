@@ -6,6 +6,12 @@
    "d": 0,
    "entry": 3.69e-06,
    "t0": 1796911265974
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": 0,
+   "entry": 141.54,
+   "t0": 1796913331511
   }
  ],
  "sent": {
@@ -16,7 +22,8 @@
   "DOGEUSDT|low": 1796893835176,
   "STRKUSDT|low": 1796895050200,
   "ALLOUSDT|low": 1796897442350,
-  "PEPEUSDT|high": 1796911265974
+  "PEPEUSDT|high": 1796911265974,
+  "SPCXBUSDT|high": 1796913331511
  },
  "stats": {
   "n": 847,
