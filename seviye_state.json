@@ -227,7 +227,8 @@
   "2026-12-10|PEPEUSDT|D|yaklasiyor_dip": 1796868072,
   "2026-12-10|ZECUSDT|D|kirdi_zirve": 1796873461,
   "2026-12-10|ZECUSDT|D|retest_zirve": 1796874654,
-  "2026-12-10|STRKUSDT|D|kirdi_dip": 1796888749
+  "2026-12-10|STRKUSDT|D|kirdi_dip": 1796888749,
+  "2026-12-10|BNBUSDT|D|yaklasiyor_dip": 1796892941
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -900,6 +901,16 @@
    "entry": 0.04119,
    "level": 0.04122,
    "t0": 1796888749346,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 442.95,
+   "level": 440.17,
+   "t0": 1796892941625,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
