@@ -925,23 +925,12 @@
    "t": 1796916346047
   }
  },
- "signals": [
-  {
-   "sym": "XAUTUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 3725.07,
-   "level": 3702.87,
-   "t0": 1796918472509,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 144,
+   "n": 145,
    "win": 82,
-   "sum": 68.63437171816275
+   "sum": 68.20323888039059
   },
   "kirdi_dip": {
    "n": 33,
@@ -964,9 +953,9 @@
    "sum": 23.549348378149666
   },
   "yaklasiyor_dip": {
-   "n": 20,
+   "n": 21,
    "win": 15,
-   "sum": 13.365822789294468
+   "sum": 12.934689951522293
   },
   "yaklasiyor_zirve": {
    "n": 16,
