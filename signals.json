@@ -24,13 +24,19 @@
    "d": 1,
    "entry": 446.5,
    "t0": 1796867435635
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 48933.5,
+   "t0": 1796870738255
   }
  ],
  "sent": {
   "NVDABUSDT|low": 1796852435778,
   "ZECUSDT|high": 1796859937513,
   "HYPEUSDT|high": 1796859937513,
-  "BTCUSDT|low": 1796867137217,
+  "BTCUSDT|low": 1796870738255,
   "ETHUSDT|low": 1796867435635,
   "SOLUSDT|low": 1796867435635,
   "BNBUSDT|low": 1796867435635
