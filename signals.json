@@ -1,9 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": 0,
+   "entry": 48407.84,
+   "t0": 1796890235420
+  }
+ ],
  "sent": {
   "ZECUSDT|high": 1796873135204,
-  "BTCUSDT|low": 1796880938112,
+  "BTCUSDT|low": 1796890235420,
   "EDENUSDT|high": 1796879439000
  },
  "stats": {
