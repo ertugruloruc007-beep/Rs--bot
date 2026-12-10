@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
-   "d": -1,
-   "entry": 126.25,
-   "t0": 1796930142520
-  },
-  {
    "sym": "HYPEUSDT",
    "d": -1,
    "entry": 60.95,
@@ -30,21 +24,47 @@
    "d": -1,
    "entry": 2.646,
    "t0": 1796936464939
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": -1,
+   "entry": 125.28,
+   "t0": 1796937640593
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": -1,
+   "entry": 0.7871,
+   "t0": 1796937640593
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 60.76,
+   "t0": 1796937640593
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": -1,
+   "entry": 0.096,
+   "t0": 1796937640593
   }
  ],
  "sent": {
   "SOLUSDT|low": 1796916333934,
-  "NVDABUSDT|low": 1796930142520,
+  "NVDABUSDT|low": 1796937640593,
   "ETHUSDT|low": 1796916934533,
   "STRKUSDT|high": 1796923849572,
   "XAUTUSDT|low": 1796934327520,
-  "HYPEUSDT|low": 1796930727968,
+  "HYPEUSDT|low": 1796937640593,
   "SOXLBUSDT|low": 1796936464939,
-  "NEARUSDT|low": 1796936464939
+  "NEARUSDT|low": 1796936464939,
+  "XRPUSDT|low": 1796937640593,
+  "ENAUSDT|low": 1796937640593
  },
  "stats": {
-  "n": 848,
-  "win": 406,
-  "sum": 51.696905984979615
+  "n": 849,
+  "win": 407,
+  "sum": 52.19591588596971
  }
 }
