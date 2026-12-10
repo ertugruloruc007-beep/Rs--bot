@@ -18,13 +18,20 @@
    "d": 0,
    "entry": 60.1,
    "t0": 1796891731176
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 0,
+   "entry": 1466.82,
+   "t0": 1796892336501
   }
  ],
  "sent": {
   "ZECUSDT|high": 1796873135204,
   "BTCUSDT|low": 1796890235420,
   "EDENUSDT|high": 1796891127355,
-  "SOLUSDT|low": 1796891731176
+  "SOLUSDT|low": 1796891731176,
+  "ETHUSDT|low": 1796892336501
  },
  "stats": {
   "n": 847,
