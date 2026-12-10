@@ -879,22 +879,12 @@
   },
   "2026-12-10|ZECUSDT|D|1": {
    "level": 800.08,
-   "away": 0.7286771322867621,
+   "away": 0.9524047595240481,
    "retested": true,
    "t": 1796873461182
   }
  },
  "signals": [
-  {
-   "sym": "PEPEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 3.55e-06,
-   "level": 3.55e-06,
-   "t0": 1796868072498,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ZECUSDT",
    "kind": "kirdi_zirve",
@@ -918,9 +908,9 @@
  ],
  "stats": {
   "all": {
-   "n": 131,
-   "win": 74,
-   "sum": 78.01999805393419
+   "n": 132,
+   "win": 75,
+   "sum": 79.7101388990046
   },
   "kirdi_dip": {
    "n": 30,
@@ -943,9 +933,9 @@
    "sum": 25.33884197336574
   },
   "yaklasiyor_dip": {
-   "n": 15,
-   "win": 10,
-   "sum": 9.880172870311632
+   "n": 16,
+   "win": 11,
+   "sum": 11.570313715382053
   },
   "yaklasiyor_zirve": {
    "n": 16,
