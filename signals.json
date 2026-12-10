@@ -24,6 +24,18 @@
    "d": -1,
    "entry": 3685.33,
    "t0": 1796934327520
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 30.67,
+   "t0": 1796936464939
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 2.646,
+   "t0": 1796936464939
   }
  ],
  "sent": {
@@ -32,7 +44,9 @@
   "ETHUSDT|low": 1796916934533,
   "STRKUSDT|high": 1796923849572,
   "XAUTUSDT|low": 1796934327520,
-  "HYPEUSDT|low": 1796930727968
+  "HYPEUSDT|low": 1796930727968,
+  "SOXLBUSDT|low": 1796936464939,
+  "NEARUSDT|low": 1796936464939
  },
  "stats": {
   "n": 847,
