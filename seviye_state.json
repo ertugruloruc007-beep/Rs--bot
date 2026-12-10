@@ -240,7 +240,8 @@
   "2026-12-10|EDENUSDT|D|retest_zirve": 1796904657,
   "2026-12-10|STRKUSDT|D|retest_dip": 1796904657,
   "2026-12-10|NEARUSDT|D|kirdi_dip": 1796916346,
-  "2026-12-10|DOGEUSDT|D|kirdi_dip": 1796916346
+  "2026-12-10|DOGEUSDT|D|kirdi_dip": 1796916346,
+  "2026-12-10|SOLUSDT|D|yaklasiyor_dip": 1796916664
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -911,13 +912,13 @@
   },
   "2026-12-10|NEARUSDT|D|-1": {
    "level": 2.706,
-   "away": 0.14781966001478208,
+   "away": 0.4065040650406549,
    "retested": false,
    "t": 1796915142068
   },
   "2026-12-10|DOGEUSDT|D|-1": {
    "level": 0.04774,
-   "away": 0.1047339757017061,
+   "away": 0.146627565982406,
    "retested": false,
    "t": 1796916346047
   }
@@ -941,6 +942,16 @@
    "entry": 0.04769,
    "level": 0.04774,
    "t0": 1796916346047,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 59.19,
+   "level": 58.88,
+   "t0": 1796916664059,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
