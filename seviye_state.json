@@ -904,16 +904,6 @@
  },
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.722,
-   "level": 2.706,
-   "t0": 1796899547925,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "EDENUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -936,9 +926,9 @@
  ],
  "stats": {
   "all": {
-   "n": 137,
-   "win": 78,
-   "sum": 79.14332090632752
+   "n": 138,
+   "win": 79,
+   "sum": 80.20871399964125
   },
   "kirdi_dip": {
    "n": 31,
@@ -961,9 +951,9 @@
    "sum": 25.33884197336574
   },
   "yaklasiyor_dip": {
-   "n": 18,
-   "win": 13,
-   "sum": 12.148376984374043
+   "n": 19,
+   "win": 14,
+   "sum": 13.21377007768777
   },
   "yaklasiyor_zirve": {
    "n": 16,
