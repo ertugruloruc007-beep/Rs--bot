@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "ALLOUSDT",
-   "d": 0,
-   "entry": 0.1309,
-   "t0": 1796897442350
-  }
- ],
+ "signals": [],
  "sent": {
   "BTCUSDT|low": 1796890235420,
   "EDENUSDT|high": 1796891127355,
