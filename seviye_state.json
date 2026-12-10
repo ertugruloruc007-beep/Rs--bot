@@ -243,7 +243,8 @@
   "2026-12-10|DOGEUSDT|D|kirdi_dip": 1796916346,
   "2026-12-10|SOLUSDT|D|yaklasiyor_dip": 1796916664,
   "2026-12-10|NEARUSDT|D|retest_dip": 1796916947,
-  "2026-12-10|XAUTUSDT|D|yaklasiyor_dip": 1796918472
+  "2026-12-10|XAUTUSDT|D|yaklasiyor_dip": 1796918472,
+  "2026-12-10|XRPUSDT|D|yaklasiyor_dip": 1796942449
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -914,7 +915,7 @@
   },
   "2026-12-10|NEARUSDT|D|-1": {
    "level": 2.706,
-   "away": 2.8455284552845512,
+   "away": 3.104212860310424,
    "retested": true,
    "t": 1796915142068
   },
@@ -932,12 +933,23 @@
   },
   "2026-12-10|SOLUSDT|D|-1": {
    "level": 58.88,
-   "away": 0.32269021739131254,
+   "away": 0.4245923913043478,
    "retested": false,
    "t": 1796936473909
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "XRPUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.7852,
+   "level": 0.7801,
+   "t0": 1796942449413,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 145,
