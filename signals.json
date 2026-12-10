@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SPCXBUSDT",
-   "d": 0,
-   "entry": 141.54,
-   "t0": 1796913331511
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 128.37,
