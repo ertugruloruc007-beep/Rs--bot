@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": 0,
-   "entry": 1466.82,
-   "t0": 1796892336501
-  },
-  {
    "sym": "XRPUSDT",
    "d": 0,
    "entry": 0.7975,
