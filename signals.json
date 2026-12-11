@@ -72,12 +72,18 @@
    "d": -1,
    "entry": 37.84,
    "t0": 1797004242454
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 33.01,
+   "t0": 1797004528916
   }
  ],
  "sent": {
   "XAUTUSDT|high": 1796988930766,
   "SHELLUSDT|low": 1796986860562,
-  "SOXLBUSDT|high": 1796984434755,
+  "SOXLBUSDT|high": 1797004528916,
   "NVDABUSDT|high": 1796989544558,
   "SPCXBUSDT|high": 1797003935957,
   "ATUSDT|high": 1796995530174,
