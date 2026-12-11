@@ -6,13 +6,20 @@
    "d": -1,
    "entry": 144.35,
    "t0": 1797022857122
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": -1,
+   "entry": 0.2681,
+   "t0": 1797029434732
   }
  ],
  "sent": {
   "SPCXBUSDT|high": 1797022857122,
   "NEARUSDT|low": 1797007836536,
   "LTCUSDT|high": 1797008127012,
-  "PEPEUSDT|high": 1797011738139
+  "PEPEUSDT|high": 1797011738139,
+  "TRXUSDT|low": 1797029434732
  },
  "stats": {
   "n": 917,
