@@ -1479,16 +1479,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 56.8,
-   "level": 57.66,
-   "t0": 1796979341991,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SKHYUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1511,14 +1501,14 @@
  ],
  "stats": {
   "all": {
-   "n": 160,
+   "n": 161,
    "win": 91,
-   "sum": 69.36294293495351
+   "sum": 68.76435138565773
   },
   "kirdi_dip": {
-   "n": 38,
+   "n": 39,
    "win": 17,
-   "sum": 5.703685942443426
+   "sum": 5.105094393147646
   },
   "kirdi_zirve": {
    "n": 24,
