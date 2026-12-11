@@ -48,6 +48,12 @@
    "d": -1,
    "entry": 127.32,
    "t0": 1796989544558
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": -1,
+   "entry": 139.36,
+   "t0": 1796990132757
   }
  ],
  "sent": {
@@ -62,7 +68,7 @@
   "SHELLUSDT|low": 1796986860562,
   "SOXLBUSDT|high": 1796984434755,
   "NVDABUSDT|high": 1796989544558,
-  "SPCXBUSDT|high": 1796986236314
+  "SPCXBUSDT|high": 1796990132757
  },
  "stats": {
   "n": 890,
