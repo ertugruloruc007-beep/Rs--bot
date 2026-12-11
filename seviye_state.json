@@ -533,7 +533,8 @@
   "2026-12-11|HYPEUSDT|D|retest_dip": 1796954470,
   "2026-12-11|HYPEUSDT|D|kirdi_dip": 1796954742,
   "2026-12-11|BTCUSDT|D|retest_dip": 1796960142,
-  "2026-12-11|ZECUSDT|D|retest_dip": 1796961341
+  "2026-12-11|ZECUSDT|D|retest_dip": 1796961341,
+  "2026-12-11|BTCUSDT|D|kirdi_dip": 1796975445
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1240,7 +1241,7 @@
   },
   "2026-12-11|HYPEUSDT|D|-1": {
    "level": 60.06,
-   "away": 2.2810522810522884,
+   "away": 2.5141525141525225,
    "retested": true,
    "t": 1796947542399
   },
@@ -1252,31 +1253,31 @@
   },
   "2026-12-11|ZECUSDT|D|-1": {
    "level": 742.45,
-   "away": 2.218331200754263,
+   "away": 4.281769816149246,
    "retested": true,
    "t": 1796953855808
   },
   "2026-12-11|BTCUSDT|D|-1": {
    "level": 46693.0,
-   "away": 0.5248538324802426,
+   "away": 0.8656329642558892,
    "retested": true,
    "t": 1796958073763
   },
   "2026-12-11|SOLUSDT|D|-1": {
    "level": 57.66,
-   "away": 1.127297953520636,
+   "away": 1.6822754075615658,
    "retested": false,
    "t": 1796958073763
   },
   "2026-12-11|XRPUSDT|D|-1": {
    "level": 0.7767,
-   "away": 0.3604995493755522,
+   "away": 0.3862495171880896,
    "retested": false,
    "t": 1796958073763
   },
   "2026-12-11|NEARUSDT|D|-1": {
    "level": 2.603,
-   "away": 1.45985401459855,
+   "away": 1.9592777564348887,
    "retested": false,
    "t": 1796958073763
   },
@@ -1417,9 +1418,32 @@
    "away": 1.0620458356623759,
    "retested": false,
    "t": 1796966153039
+  },
+  "2026-12-11|ETHUSDT|D|-1": {
+   "level": 1437.11,
+   "away": 0.4502091002080426,
+   "retested": false,
+   "t": 1796975445504
+  },
+  "2026-12-11|BNBUSDT|D|-1": {
+   "level": 437.41,
+   "away": 0.14860199812533642,
+   "retested": false,
+   "t": 1796975445504
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 46288.81,
+   "level": 46693.0,
+   "t0": 1796975445504,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 159,
