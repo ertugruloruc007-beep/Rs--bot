@@ -1,96 +1,66 @@
 {
  "version": 3,
  "levels": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "data": {
    "BTCUSDT": {
     "D": [
-     51100.24,
-     46830.64
+     50434.99,
+     46693.0
     ]
    },
    "ETHUSDT": {
     "D": [
-     1541.74,
-     1402.65
+     1510.62,
+     1437.11
     ]
    },
    "SOLUSDT": {
     "D": [
-     63.27,
-     58.88
-    ]
-   },
-   "XRPUSDT": {
-    "D": [
-     0.8344,
-     0.7801
+     62.41,
+     57.66
     ]
    },
    "ZECUSDT": {
     "D": [
-     800.08,
-     730.18
+     817.76,
+     742.45
+    ]
+   },
+   "XRPUSDT": {
+    "D": [
+     0.8185,
+     0.7767
     ]
    },
    "NEARUSDT": {
     "D": [
-     2.999,
-     2.706
+     2.838,
+     2.603
     ]
    },
    "BNBUSDT": {
     "D": [
-     467.0,
-     440.17
-    ]
-   },
-   "ENAUSDT": {
-    "D": [
-     0.1127,
-     0.0968
+     457.97,
+     437.41
     ]
    },
    "EDENUSDT": {
     "D": [
-     0.14727,
-     0.08008
+     0.15755,
+     0.09828
     ]
    },
    "HYPEUSDT": {
     "D": [
-     65.0,
-     58.38
-    ]
-   },
-   "STRKUSDT": {
-    "D": [
-     0.05024,
-     0.04122
-    ]
-   },
-   "DOGEUSDT": {
-    "D": [
-     0.05108,
-     0.04774
-    ]
-   },
-   "PEPEUSDT": {
-    "D": [
-     3.75e-06,
-     3.55e-06
-    ]
-   },
-   "ALLOUSDT": {
-    "D": [
-     0.1937,
-     0.1077
+     64.75,
+     60.06
     ]
    },
    "XAUTUSDT": {
     "D": [
-     3830.89,
-     3702.87
+     3821.25,
+     3653.99
     ]
    }
   }
@@ -248,7 +218,12 @@
   "2026-12-10|BTCUSDT|D|yaklasiyor_dip": 1796942749,
   "2026-12-10|SOLUSDT|D|kirdi_dip": 1796942749,
   "2026-12-10|BNBUSDT|D|kirdi_dip": 1796942749,
-  "2026-12-10|XRPUSDT|D|kirdi_dip": 1796943675
+  "2026-12-10|XRPUSDT|D|kirdi_dip": 1796943675,
+  "2026-12-11|BTCUSDT|D|yaklasiyor_dip": 1796947271,
+  "2026-12-11|SOLUSDT|D|yaklasiyor_dip": 1796947271,
+  "2026-12-11|XRPUSDT|D|yaklasiyor_dip": 1796947271,
+  "2026-12-11|NEARUSDT|D|yaklasiyor_dip": 1796947271,
+  "2026-12-11|HYPEUSDT|D|yaklasiyor_dip": 1796947271
  },
  "breaks": {
   "2026-11-30|ETHUSDT|W|-1": {
@@ -1004,6 +979,56 @@
    "level": 0.7801,
    "t0": 1796943675390,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 46963.95,
+   "level": 46693.0,
+   "t0": 1796947271794,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 58.03,
+   "level": 57.66,
+   "t0": 1796947271794,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.7812,
+   "level": 0.7767,
+   "t0": 1796947271794,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 2.62,
+   "level": 2.603,
+   "t0": 1796947271794,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 60.18,
+   "level": 60.06,
+   "t0": 1796947271794,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
@@ -1044,7 +1069,7 @@
   }
  },
  "perps": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "list": [
    "0GUSDT",
    "1000000BOBUSDT",
