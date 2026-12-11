@@ -1501,28 +1501,17 @@
    "t": 1797001545912
   }
  },
- "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1432.36,
-   "level": 1437.11,
-   "t0": 1797003951821,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 167,
+   "n": 168,
    "win": 93,
-   "sum": 65.52727542191307
+   "sum": 64.66296756634604
   },
   "kirdi_dip": {
-   "n": 40,
+   "n": 41,
    "win": 18,
-   "sum": 5.920628373730163
+   "sum": 5.056320518163126
   },
   "kirdi_zirve": {
    "n": 24,
