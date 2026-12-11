@@ -1283,13 +1283,13 @@
   },
   "2026-12-11|ZECUSDT|D|-1": {
    "level": 742.45,
-   "away": 5.411812243248712,
+   "away": 5.678496868476002,
    "retested": true,
    "t": 1796953855808
   },
   "2026-12-11|BTCUSDT|D|-1": {
    "level": 46693.0,
-   "away": 1.5956567365557957,
+   "away": 1.7183732036922035,
    "retested": true,
    "t": 1796958073763
   },
@@ -1307,7 +1307,7 @@
   },
   "2026-12-11|NEARUSDT|D|-1": {
    "level": 2.603,
-   "away": 1.9592777564348887,
+   "away": 2.535535920092212,
    "retested": true,
    "t": 1796958073763
   },
@@ -1492,16 +1492,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "EDENUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.09845,
-   "level": 0.09828,
-   "t0": 1796993724846,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1514,9 +1504,9 @@
  ],
  "stats": {
   "all": {
-   "n": 162,
-   "win": 91,
-   "sum": 67.84375299670494
+   "n": 163,
+   "win": 92,
+   "sum": 68.43288453555714
   },
   "kirdi_dip": {
    "n": 39,
@@ -1534,9 +1524,9 @@
    "sum": -5.877023472098407
   },
   "retest_dip": {
-   "n": 27,
-   "win": 18,
-   "sum": 24.25135720336243
+   "n": 28,
+   "win": 19,
+   "sum": 24.84048874221464
   },
   "yaklasiyor_dip": {
    "n": 28,
