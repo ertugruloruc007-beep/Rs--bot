@@ -2,24 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "d": -1,
-   "entry": 0.774,
-   "t0": 1796958057767
-  },
-  {
-   "sym": "HYPEUSDT",
-   "d": -1,
-   "entry": 59.31,
-   "t0": 1796958057767
-  },
-  {
-   "sym": "XAUTUSDT",
-   "d": -1,
-   "entry": 3633.56,
-   "t0": 1796958057767
-  },
-  {
    "sym": "EDENUSDT",
    "d": -1,
    "entry": 0.0924,
@@ -39,17 +21,14 @@
   "SOXLBUSDT|low": 1796953840590,
   "XRPUSDT|low": 1796958057767,
   "DOGEUSDT|low": 1796946636152,
-  "BTCUSDT|low": 1796943661673,
-  "ETHUSDT|low": 1796943661673,
-  "BNBUSDT|low": 1796943661673,
   "TRXUSDT|low": 1796957727017,
   "EDENUSDT|low": 1796961654596,
   "PEPEUSDT|high": 1796950864699,
   "SPCXBUSDT|low": 1796953840590
  },
  "stats": {
-  "n": 877,
+  "n": 880,
   "win": 421,
-  "sum": 72.33818652134752
+  "sum": 70.90114495765076
  }
 }
