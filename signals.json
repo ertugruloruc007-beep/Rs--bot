@@ -66,12 +66,18 @@
    "d": -1,
    "entry": 0.04694,
    "t0": 1796946636152
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 59.9,
+   "t0": 1796947529160
   }
  ],
  "sent": {
   "NVDABUSDT|low": 1796937640593,
   "XAUTUSDT|low": 1796944544778,
-  "HYPEUSDT|low": 1796937640593,
+  "HYPEUSDT|low": 1796947529160,
   "SOXLBUSDT|low": 1796936464939,
   "NEARUSDT|low": 1796942129624,
   "XRPUSDT|low": 1796946338342,
