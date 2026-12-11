@@ -24,10 +24,15 @@
    "d": -1,
    "entry": 58.55,
    "t0": 1796975434637
+  },
+  {
+   "sym": "XAUTUSDT",
+   "d": -1,
+   "entry": 3685.11,
+   "t0": 1796976006341
   }
  ],
  "sent": {
-  "NVDABUSDT|low": 1796954130928,
   "XAUTUSDT|low": 1796961928117,
   "HYPEUSDT|low": 1796975434637,
   "XRPUSDT|low": 1796958057767,
@@ -35,7 +40,8 @@
   "EDENUSDT|low": 1796961654596,
   "SOLUSDT|low": 1796975434637,
   "ZECUSDT|low": 1796975434637,
-  "NEARUSDT|low": 1796975434637
+  "NEARUSDT|low": 1796975434637,
+  "XAUTUSDT|high": 1796976006341
  },
  "stats": {
   "n": 882,
