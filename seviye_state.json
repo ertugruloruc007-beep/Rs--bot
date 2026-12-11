@@ -1421,16 +1421,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 46777.75,
-   "level": 46693.0,
-   "t0": 1796960142742,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1443,9 +1433,9 @@
  ],
  "stats": {
   "all": {
-   "n": 157,
-   "win": 89,
-   "sum": 69.4411487426483
+   "n": 158,
+   "win": 90,
+   "sum": 69.62373554941006
   },
   "kirdi_dip": {
    "n": 37,
@@ -1463,9 +1453,9 @@
    "sum": -5.877023472098407
   },
   "retest_dip": {
-   "n": 24,
-   "win": 16,
-   "sum": 24.550683491634313
+   "n": 25,
+   "win": 17,
+   "sum": 24.73327029839608
   },
   "yaklasiyor_dip": {
    "n": 28,
