@@ -30,6 +30,12 @@
    "d": -1,
    "entry": 3685.11,
    "t0": 1796976006341
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 28.35,
+   "t0": 1796977531095
   }
  ],
  "sent": {
@@ -41,7 +47,8 @@
   "SOLUSDT|low": 1796975434637,
   "ZECUSDT|low": 1796975434637,
   "NEARUSDT|low": 1796975434637,
-  "XAUTUSDT|high": 1796976006341
+  "XAUTUSDT|high": 1796976006341,
+  "SOXLBUSDT|low": 1796977531095
  },
  "stats": {
   "n": 882,
