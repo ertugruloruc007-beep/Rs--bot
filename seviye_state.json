@@ -1497,16 +1497,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 47661.52,
-   "level": 47441.16,
-   "t0": 1797051945906,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1519,9 +1509,9 @@
  ],
  "stats": {
   "all": {
-   "n": 174,
+   "n": 175,
    "win": 97,
-   "sum": 64.62819112582821
+   "sum": 64.4627536827924
   },
   "kirdi_dip": {
    "n": 42,
@@ -1529,9 +1519,9 @@
    "sum": 5.095322078225528
   },
   "kirdi_zirve": {
-   "n": 24,
+   "n": 25,
    "win": 14,
-   "sum": 18.440109313729526
+   "sum": 18.274671870693716
   },
   "retest_zirve": {
    "n": 29,

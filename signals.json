@@ -18,11 +18,16 @@
    "d": 0,
    "entry": 0.2696,
    "t0": 1797057327383
+  },
+  {
+   "sym": "PREDICTUSDT",
+   "d": 0,
+   "entry": 0.7831,
+   "t0": 1797059436447
   }
  ],
  "sent": {
   "SOLUSDT|high": 1797049532770,
-  "BNBUSDT|high": 1797037528631,
   "BTCUSDT|high": 1797050732847,
   "ETHUSDT|high": 1797050732847,
   "EDENUSDT|low": 1797045634863,
@@ -31,7 +36,8 @@
   "XRPUSDT|high": 1797050732847,
   "DOGEUSDT|high": 1797050732847,
   "PEPEUSDT|high": 1797053455775,
-  "TRXUSDT|high": 1797057327383
+  "TRXUSDT|high": 1797057327383,
+  "PREDICTUSDT|low": 1797059436447
  },
  "stats": {
   "n": 927,
