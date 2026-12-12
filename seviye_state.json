@@ -396,7 +396,6 @@
   }
  },
  "sent": {
-  "2026-11-30|MSTRBUSDT|W|retest_dip": 1796394567,
   "2026-11-30|ZECUSDT|W|kirdi_zirve": 1796395558,
   "2026-12-04|SOXLBUSDT|D|kirdi_dip": 1796395558,
   "2026-12-04|UNIUSDT|D|kirdi_dip": 1796395558,
@@ -563,7 +562,8 @@
   "2026-12-12|EDENUSDT|D|kirdi_zirve": 1797071743,
   "2026-12-12|MUUUSDT|D|kirdi_zirve": 1797081049,
   "2026-12-12|AVGOUSDT|D|kirdi_zirve": 1797081049,
-  "2026-12-12|ETHUSDT|D|kirdi_zirve": 1797083142
+  "2026-12-12|ETHUSDT|D|kirdi_zirve": 1797083142,
+  "2026-12-12|HYPEUSDT|D|kirdi_zirve": 1797085857
  },
  "breaks": {
   "2026-12-04|SOXLBUSDT|D|-1": {
@@ -1390,7 +1390,7 @@
   },
   "2026-12-12|BTCUSDT|D|1": {
    "level": 47441.16,
-   "away": 1.4621269800316732,
+   "away": 1.5427742491962595,
    "retested": true,
    "t": 1797039063924
   },
@@ -1444,7 +1444,7 @@
   },
   "2026-12-12|ETHUSDT|D|1": {
    "level": 1467.44,
-   "away": 0.4272747096985214,
+   "away": 0.47974704246851413,
    "retested": false,
    "t": 1797081947081
   }
@@ -1478,6 +1478,16 @@
    "entry": 1468.8,
    "level": 1467.44,
    "t0": 1797083142444,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 60.54,
+   "level": 60.52,
+   "t0": 1797085857761,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
