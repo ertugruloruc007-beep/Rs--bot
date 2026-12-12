@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.2696,
-   "t0": 1797057327383
-  },
-  {
    "sym": "PREDICTUSDT",
    "d": 0,
    "entry": 0.7831,
