@@ -36,6 +36,12 @@
    "d": 1,
    "entry": 453.18,
    "t0": 1797085847273
+  },
+  {
+   "sym": "LTCUSDT",
+   "d": 1,
+   "entry": 39.67,
+   "t0": 1797086433834
   }
  ],
  "sent": {
@@ -45,7 +51,8 @@
   "TRXUSDT|high": 1797084632249,
   "BTCUSDT|high": 1797084936702,
   "SOXLBUSDT|high": 1797085526941,
-  "BNBUSDT|high": 1797085847273
+  "BNBUSDT|high": 1797085847273,
+  "LTCUSDT|high": 1797086433834
  },
  "stats": {
   "n": 927,
