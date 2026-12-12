@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "BTCUSDT",
-   "d": 1,
-   "entry": 48197.96,
-   "t0": 1797089448689
-  }
- ],
+ "signals": [],
  "sent": {
   "SPCXBUSDT|high": 1797084064249,
   "ETHUSDT|high": 1797084632249,
@@ -19,8 +12,8 @@
   "PREDICTUSDT|high": 1797086732735
  },
  "stats": {
-  "n": 935,
+  "n": 936,
   "win": 447,
-  "sum": 70.9452298205194
+  "sum": 70.29157144991618
  }
 }
