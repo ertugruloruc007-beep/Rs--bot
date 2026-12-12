@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PREDICTUSDT",
-   "d": 0,
-   "entry": 0.7831,
-   "t0": 1797059436447
-  },
-  {
    "sym": "HYPEUSDT",
    "d": 0,
    "entry": 60.52,
