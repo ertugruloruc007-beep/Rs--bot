@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "EDENUSDT",
-   "d": 0,
-   "entry": 0.13162,
-   "t0": 1797070340310
-  }
- ],
+ "signals": [],
  "sent": {
   "ETHUSDT|high": 1797060042397,
   "ZECUSDT|high": 1797061535108,
