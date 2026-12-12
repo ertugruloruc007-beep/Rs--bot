@@ -1406,28 +1406,7 @@
    "t": 1797087051235
   }
  },
- "signals": [
-  {
-   "sym": "MUUUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 14.0,
-   "level": 13.96,
-   "t0": 1797081049971,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "AVGOUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 353.75,
-   "level": 353.62,
-   "t0": 1797081049971,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 180,
