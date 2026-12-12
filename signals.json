@@ -6,12 +6,18 @@
    "d": 0,
    "entry": 145.21,
    "t0": 1797078647536
+  },
+  {
+   "sym": "SPCXBUSDT",
+   "d": 1,
+   "entry": 145.44,
+   "t0": 1797084064249
   }
  ],
  "sent": {
   "EDENUSDT|high": 1797070340310,
   "PREDICTUSDT|low": 1797063038321,
-  "SPCXBUSDT|high": 1797078647536
+  "SPCXBUSDT|high": 1797084064249
  },
  "stats": {
   "n": 927,
