@@ -372,9 +372,6 @@
   }
  },
  "sent": {
-  "2026-11-30|NEARUSDT|W|retest_zirve": 1796380859,
-  "2026-11-30|PEPEUSDT|W|kirdi_dip": 1796380859,
-  "2026-12-04|TRXUSDT|D|kirdi_dip": 1796380859,
   "2026-11-30|MSTRBUSDT|W|kirdi_dip": 1796381745,
   "2026-11-30|STRKUSDT|W|kirdi_zirve": 1796386553,
   "2026-11-30|PEPEUSDT|W|retest_dip": 1796386856,
@@ -551,24 +548,6 @@
   "2026-12-12|EDENUSDT|D|kirdi_zirve": 1797071743
  },
  "breaks": {
-  "2026-11-30|PEPEUSDT|W|-1": {
-   "level": 3.25e-06,
-   "away": 19.384615384615383,
-   "retested": true,
-   "t": 1796380859481
-  },
-  "2026-12-04|TRXUSDT|D|-1": {
-   "level": 0.2806,
-   "away": 5.559515324305061,
-   "retested": false,
-   "t": 1796380859481
-  },
-  "2026-11-30|LTCUSDT|W|-1": {
-   "level": 39.5,
-   "away": 17.670886075949362,
-   "retested": false,
-   "t": 1796380859481
-  },
   "2026-12-04|BNBUSDT|D|-1": {
    "level": 500.01,
    "away": 16.519669606607863,
