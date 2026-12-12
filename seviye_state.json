@@ -1498,16 +1498,6 @@
   },
   {
    "sym": "BTCUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 47555.22,
-   "level": 47441.16,
-   "t0": 1797051672996,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BTCUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1529,9 +1519,9 @@
  ],
  "stats": {
   "all": {
-   "n": 173,
-   "win": 96,
-   "sum": 64.57046875591803
+   "n": 174,
+   "win": 97,
+   "sum": 64.62819112582821
   },
   "kirdi_dip": {
    "n": 42,
@@ -1544,9 +1534,9 @@
    "sum": 18.440109313729526
   },
   "retest_zirve": {
-   "n": 28,
-   "win": 14,
-   "sum": -5.877023472098407
+   "n": 29,
+   "win": 15,
+   "sum": -5.819301102188233
   },
   "retest_dip": {
    "n": 32,
