@@ -372,10 +372,6 @@
   }
  },
  "sent": {
-  "2026-11-30|ETHUSDT|W|kirdi_dip": 1796380345,
-  "2026-11-30|NEARUSDT|W|kirdi_zirve": 1796380345,
-  "2026-11-30|UNIUSDT|W|kirdi_dip": 1796380345,
-  "2026-12-04|XRPUSDT|D|kirdi_dip": 1796380345,
   "2026-11-30|NEARUSDT|W|retest_zirve": 1796380859,
   "2026-11-30|PEPEUSDT|W|kirdi_dip": 1796380859,
   "2026-12-04|TRXUSDT|D|kirdi_dip": 1796380859,
@@ -551,33 +547,10 @@
   "2026-12-12|XRPUSDT|D|yaklasiyor_zirve": 1797050746,
   "2026-12-12|BTCUSDT|D|retest_zirve": 1797051672,
   "2026-12-12|BTCUSDT|D|kirdi_zirve": 1797051945,
-  "2026-12-12|HYPEUSDT|D|yaklasiyor_zirve": 1797057057
+  "2026-12-12|HYPEUSDT|D|yaklasiyor_zirve": 1797057057,
+  "2026-12-12|EDENUSDT|D|kirdi_zirve": 1797071743
  },
  "breaks": {
-  "2026-11-30|ETHUSDT|W|-1": {
-   "level": 1603.23,
-   "away": 14.860625113053025,
-   "retested": false,
-   "t": 1796380345135
-  },
-  "2026-12-04|XRPUSDT|D|-1": {
-   "level": 0.8359,
-   "away": 18.79411412848427,
-   "retested": false,
-   "t": 1796380345135
-  },
-  "2026-11-30|NEARUSDT|W|1": {
-   "level": 3.28,
-   "away": 2.5000000000000093,
-   "retested": true,
-   "t": 1796380345135
-  },
-  "2026-11-30|UNIUSDT|W|-1": {
-   "level": 4.365,
-   "away": 19.86254295532646,
-   "retested": false,
-   "t": 1796380345135
-  },
   "2026-12-04|NVDABUSDT|D|-1": {
    "level": 145.33,
    "away": 7.933668203399161,
@@ -1489,6 +1462,12 @@
    "away": 0.08261731658955247,
    "retested": false,
    "t": 1797059752319
+  },
+  "2026-12-12|EDENUSDT|D|1": {
+   "level": 0.12291,
+   "away": 0.7078350012204017,
+   "retested": false,
+   "t": 1797071743494
   }
  },
  "signals": [
@@ -1501,6 +1480,16 @@
    "level": 3.404,
    "t0": 1797044476077,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "EDENUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.12378,
+   "level": 0.12291,
+   "t0": 1797071743494,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
