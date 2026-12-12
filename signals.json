@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 733.95,
-   "t0": 1797050433653
-  },
-  {
-   "sym": "EDENUSDT",
-   "d": 0,
-   "entry": 0.09355,
-   "t0": 1797050433653
-  },
-  {
    "sym": "BTCUSDT",
    "d": 0,
    "entry": 47707.5,
