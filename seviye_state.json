@@ -396,7 +396,6 @@
   }
  },
  "sent": {
-  "2026-11-30|SUIUSDT|W|yaklasiyor_dip": 1796398855,
   "2026-12-05|HYPEUSDT|D|retest_dip": 1796467132,
   "2026-12-05|HYPEUSDT|D|kirdi_dip": 1796467255,
   "2026-12-05|TRXUSDT|D|kirdi_dip": 1796467560,
@@ -1453,16 +1452,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1468.8,
-   "level": 1467.44,
-   "t0": 1797083142444,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1485,9 +1474,9 @@
  ],
  "stats": {
   "all": {
-   "n": 177,
-   "win": 98,
-   "sum": 54.595632213983365
+   "n": 178,
+   "win": 99,
+   "sum": 54.84413439263261
   },
   "kirdi_dip": {
    "n": 42,
@@ -1495,9 +1484,9 @@
    "sum": 5.095322078225528
   },
   "kirdi_zirve": {
-   "n": 26,
-   "win": 14,
-   "sum": 8.22458300334842
+   "n": 27,
+   "win": 15,
+   "sum": 8.473085181997664
   },
   "retest_zirve": {
    "n": 29,
