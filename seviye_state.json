@@ -372,7 +372,6 @@
   }
  },
  "sent": {
-  "2026-11-30|MSTRBUSDT|W|kirdi_dip": 1796381745,
   "2026-11-30|STRKUSDT|W|kirdi_zirve": 1796386553,
   "2026-11-30|PEPEUSDT|W|retest_dip": 1796386856,
   "2026-11-30|STRKUSDT|W|retest_zirve": 1796387157,
@@ -548,18 +547,6 @@
   "2026-12-12|EDENUSDT|D|kirdi_zirve": 1797071743
  },
  "breaks": {
-  "2026-12-04|BNBUSDT|D|-1": {
-   "level": 500.01,
-   "away": 16.519669606607863,
-   "retested": true,
-   "t": 1796381745522
-  },
-  "2026-11-30|MSTRBUSDT|W|-1": {
-   "level": 70.5,
-   "away": 17.163120567375888,
-   "retested": true,
-   "t": 1796381745522
-  },
   "2026-11-30|ZECUSDT|W|1": {
    "level": 903.48,
    "away": 8.291273741532738,
