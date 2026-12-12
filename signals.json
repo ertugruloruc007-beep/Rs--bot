@@ -48,6 +48,12 @@
    "d": 0,
    "entry": 0.04797,
    "t0": 1797050732847
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": 0,
+   "entry": 3.69e-06,
+   "t0": 1797053455775
   }
  ],
  "sent": {
@@ -60,7 +66,8 @@
   "ZECUSDT|high": 1797050433653,
   "EDENUSDT|high": 1797050433653,
   "XRPUSDT|high": 1797050732847,
-  "DOGEUSDT|high": 1797050732847
+  "DOGEUSDT|high": 1797050732847,
+  "PEPEUSDT|high": 1797053455775
  },
  "stats": {
   "n": 927,
