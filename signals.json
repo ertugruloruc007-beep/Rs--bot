@@ -24,13 +24,20 @@
    "d": -1,
    "entry": 0.2679,
    "t0": 1797033657964
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 57.59,
+   "t0": 1797035132291
   }
  ],
  "sent": {
   "SPCXBUSDT|high": 1797022857122,
   "TRXUSDT|low": 1797033657964,
   "ATUSDT|high": 1797030061464,
-  "HYPEUSDT|high": 1797030061464
+  "HYPEUSDT|high": 1797030061464,
+  "SOLUSDT|high": 1797035132291
  },
  "stats": {
   "n": 918,
