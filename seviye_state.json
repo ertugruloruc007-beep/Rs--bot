@@ -566,12 +566,6 @@
   "2026-12-12|HYPEUSDT|D|kirdi_zirve": 1797085857
  },
  "breaks": {
-  "2026-12-04|SOXLBUSDT|D|-1": {
-   "level": 39.55,
-   "away": 8.26801517067003,
-   "retested": false,
-   "t": 1796395250799
-  },
   "2026-12-04|MSTRBUSDT|D|-1": {
    "level": 68.12,
    "away": 10.364063417498533,
