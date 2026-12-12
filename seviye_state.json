@@ -1483,16 +1483,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1460.03,
-   "level": 1467.44,
-   "t0": 1797039063924,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NATGASUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1505,9 +1495,9 @@
  ],
  "stats": {
   "all": {
-   "n": 171,
-   "win": 94,
-   "sum": 63.86701340993155
+   "n": 172,
+   "win": 95,
+   "sum": 64.1361859611805
   },
   "kirdi_dip": {
    "n": 42,
@@ -1535,9 +1525,9 @@
    "sum": 13.84662173654835
   },
   "yaklasiyor_zirve": {
-   "n": 17,
-   "win": 8,
-   "sum": 11.539220955312882
+   "n": 18,
+   "win": 9,
+   "sum": 11.808393506561835
   }
  },
  "perps": {
