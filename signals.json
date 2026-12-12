@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "EDENUSDT",
-   "d": 0,
-   "entry": 0.12277,
-   "t0": 1797055528634
-  },
-  {
    "sym": "TRXUSDT",
    "d": 0,
    "entry": 0.2696,
@@ -36,6 +30,12 @@
    "d": 0,
    "entry": 746.52,
    "t0": 1797061535108
+  },
+  {
+   "sym": "PREDICTUSDT",
+   "d": 0,
+   "entry": 0.7841,
+   "t0": 1797063038321
   }
  ],
  "sent": {
@@ -49,7 +49,7 @@
   "DOGEUSDT|high": 1797050732847,
   "PEPEUSDT|high": 1797053455775,
   "TRXUSDT|high": 1797057327383,
-  "PREDICTUSDT|low": 1797059436447,
+  "PREDICTUSDT|low": 1797063038321,
   "HYPEUSDT|high": 1797059740575
  },
  "stats": {
