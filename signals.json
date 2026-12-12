@@ -1,9 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "SOLUSDT",
+   "d": 1,
+   "entry": 57.05,
+   "t0": 1797117334042
+  }
+ ],
  "sent": {
   "ZECUSDT|low": 1797098453942,
-  "SOLUSDT|low": 1797099632454,
+  "SOLUSDT|low": 1797117334042,
   "ENAUSDT|low": 1797099632454,
   "HYPEUSDT|low": 1797100526983,
   "EDENUSDT|low": 1797108034610
