@@ -1452,16 +1452,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "HYPEUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 60.54,
-   "level": 60.52,
-   "t0": 1797085857761,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1474,9 +1464,9 @@
  ],
  "stats": {
   "all": {
-   "n": 178,
+   "n": 179,
    "win": 99,
-   "sum": 54.84413439263261
+   "sum": 54.117342189130795
   },
   "kirdi_dip": {
    "n": 42,
@@ -1484,9 +1474,9 @@
    "sum": 5.095322078225528
   },
   "kirdi_zirve": {
-   "n": 27,
+   "n": 28,
    "win": 15,
-   "sum": 8.473085181997664
+   "sum": 7.74629297849585
   },
   "retest_zirve": {
    "n": 29,
