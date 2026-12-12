@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": 0,
-   "entry": 3.69e-06,
-   "t0": 1797053455775
-  },
-  {
    "sym": "EDENUSDT",
    "d": 0,
    "entry": 0.12277,
