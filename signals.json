@@ -48,6 +48,12 @@
    "d": 0,
    "entry": 0.12277,
    "t0": 1797055528634
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 0,
+   "entry": 0.2696,
+   "t0": 1797057327383
   }
  ],
  "sent": {
@@ -60,7 +66,8 @@
   "EDENUSDT|high": 1797055528634,
   "XRPUSDT|high": 1797050732847,
   "DOGEUSDT|high": 1797050732847,
-  "PEPEUSDT|high": 1797053455775
+  "PEPEUSDT|high": 1797053455775,
+  "TRXUSDT|high": 1797057327383
  },
  "stats": {
   "n": 927,
