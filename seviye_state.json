@@ -1342,16 +1342,6 @@
  },
  "signals": [
   {
-   "sym": "EDENUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.1312,
-   "level": 0.13196,
-   "t0": 1797183056889,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "PIEVERSEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1364,9 +1354,9 @@
  ],
  "stats": {
   "all": {
-   "n": 185,
-   "win": 101,
-   "sum": 37.892431741888956
+   "n": 186,
+   "win": 102,
+   "sum": 39.386334180913366
   },
   "kirdi_dip": {
    "n": 45,
@@ -1394,9 +1384,9 @@
    "sum": 14.821228817481282
   },
   "yaklasiyor_zirve": {
-   "n": 20,
-   "win": 11,
-   "sum": 12.425643699835623
+   "n": 21,
+   "win": 12,
+   "sum": 13.919546138860031
   }
  },
  "perps": {
