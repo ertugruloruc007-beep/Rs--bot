@@ -1302,38 +1302,7 @@
    "t": 1797143975013
   }
  },
- "signals": [
-  {
-   "sym": "EVAAUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.6498,
-   "level": 0.6544,
-   "t0": 1797143975013,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "LTCUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 40.22,
-   "level": 40.13,
-   "t0": 1797143975013,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "MSTRUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 63.39,
-   "level": 63.15,
-   "t0": 1797143975013,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 185,
