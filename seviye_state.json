@@ -384,7 +384,6 @@
   }
  },
  "sent": {
-  "2026-12-05|ALGOUSDT|D|kirdi_zirve": 1796480464,
   "2026-12-05|ZECUSDT|D|retest_dip": 1796506559,
   "2026-12-06|PEPEUSDT|D|kirdi_zirve": 1796516157,
   "2026-12-06|PEPEUSDT|D|yaklasiyor_zirve": 1796516458,
@@ -540,12 +539,6 @@
   "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975
  },
  "breaks": {
-  "2026-12-05|ALGOUSDT|D|1": {
-   "level": 0.1095,
-   "away": 23.926940639269397,
-   "retested": false,
-   "t": 1796480464955
-  },
   "2026-12-05|LINKUSDT|D|-1": {
    "level": 6.926,
    "away": 0.10106843777072713,
