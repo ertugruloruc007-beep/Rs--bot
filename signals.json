@@ -1,9 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 60.63,
+   "t0": 1797132929205
+  }
+ ],
  "sent": {
   "ZECUSDT|low": 1797119737556,
-  "SOLUSDT|low": 1797117334042
+  "SOLUSDT|low": 1797117334042,
+  "HYPEUSDT|high": 1797132929205
  },
  "stats": {
   "n": 943,
