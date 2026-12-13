@@ -368,6 +368,18 @@
      0.10322,
      0.0913
     ]
+   },
+   "1000000MOGUSDT": {
+    "D": [
+     0.0536,
+     0.04304
+    ]
+   },
+   "PUMPUSDT": {
+    "D": [
+     0.002378,
+     0.002297
+    ]
    }
   }
  },
@@ -537,7 +549,10 @@
   "2026-12-13|ZECUSDT|D|kirdi_dip": 1797120338,
   "2026-12-13|LTCUSDT|D|kirdi_zirve": 1797128144,
   "2026-12-13|SKYAIUSDT|D|kirdi_dip": 1797128144,
-  "2026-12-13|EDENUSDT|D|kirdi_dip": 1797136151
+  "2026-12-13|EDENUSDT|D|kirdi_dip": 1797136151,
+  "2026-12-13|EVAAUSDT|D|kirdi_dip": 1797143975,
+  "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
+  "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975
  },
  "breaks": {
   "2026-12-05|BTCUSDT|D|-1": {
@@ -1269,18 +1284,18 @@
   "2026-12-13|LTCUSDT|D|1": {
    "level": 40.13,
    "away": 0.523299277348619,
-   "retested": false,
+   "retested": true,
    "t": 1797128144606
   },
   "2026-12-13|SKYAIUSDT|D|-1": {
    "level": 0.04556,
-   "away": 0.39508340649694146,
+   "away": 15.474100087796314,
    "retested": false,
    "t": 1797128144606
   },
   "2026-12-13|FIGHTUSDT|D|1": {
    "level": 0.032467,
-   "away": 0.01232020205130459,
+   "away": 5.978378045399939,
    "retested": false,
    "t": 1797133247519
   },
@@ -1304,7 +1319,7 @@
   },
   "2026-12-13|XMRUSDT|D|1": {
    "level": 339.55,
-   "away": 0.10896775143572508,
+   "away": 0.5683993520836421,
    "retested": false,
    "t": 1797133247519
   },
@@ -1313,45 +1328,67 @@
    "away": 4.83122906467404,
    "retested": false,
    "t": 1797136151170
+  },
+  "2026-12-13|EVAAUSDT|D|-1": {
+   "level": 0.6544,
+   "away": 0.7029339853300638,
+   "retested": false,
+   "t": 1797143975013
+  },
+  "2026-12-13|MSTRUSDT|D|1": {
+   "level": 63.15,
+   "away": 0.38004750593824543,
+   "retested": false,
+   "t": 1797143975013
   }
  },
  "signals": [
   {
-   "sym": "LTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 40.34,
-   "level": 40.13,
-   "t0": 1797128144606,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SKYAIUSDT",
+   "sym": "EVAAUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
-   "entry": 0.04538,
-   "level": 0.04556,
-   "t0": 1797128144606,
+   "entry": 0.6498,
+   "level": 0.6544,
+   "t0": 1797143975013,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "LTCUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 40.22,
+   "level": 40.13,
+   "t0": 1797143975013,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "MSTRUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 63.39,
+   "level": 63.15,
+   "t0": 1797143975013,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 183,
-   "win": 100,
-   "sum": 35.20669942646431
+   "n": 185,
+   "win": 101,
+   "sum": 37.892431741888956
   },
   "kirdi_dip": {
-   "n": 44,
-   "win": 19,
-   "sum": -14.489413082988001
+   "n": 45,
+   "win": 20,
+   "sum": -10.39069117906558
   },
   "kirdi_zirve": {
-   "n": 28,
+   "n": 29,
    "win": 15,
-   "sum": 7.74629297849585
+   "sum": 6.333303389998079
   },
   "retest_zirve": {
    "n": 30,
