@@ -536,7 +536,8 @@
   "2026-12-13|ZECUSDT|D|yaklasiyor_dip": 1797120069,
   "2026-12-13|ZECUSDT|D|kirdi_dip": 1797120338,
   "2026-12-13|LTCUSDT|D|kirdi_zirve": 1797128144,
-  "2026-12-13|SKYAIUSDT|D|kirdi_dip": 1797128144
+  "2026-12-13|SKYAIUSDT|D|kirdi_dip": 1797128144,
+  "2026-12-13|EDENUSDT|D|kirdi_dip": 1797136151
  },
  "breaks": {
   "2026-11-30|ENAUSDT|W|-1": {
@@ -1312,6 +1313,12 @@
    "away": 0.10896775143572508,
    "retested": false,
    "t": 1797133247519
+  },
+  "2026-12-13|EDENUSDT|D|-1": {
+   "level": 0.07762,
+   "away": 1.3398608606029365,
+   "retested": false,
+   "t": 1797136151170
   }
  },
  "signals": [
@@ -1334,6 +1341,16 @@
    "level": 0.04556,
    "t0": 1797128144606,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "EDENUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.07658,
+   "level": 0.07762,
+   "t0": 1797136151170,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
