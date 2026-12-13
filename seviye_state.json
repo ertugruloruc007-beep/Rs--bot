@@ -209,7 +209,8 @@
   "2026-12-12|ETHUSDT|D|kirdi_zirve": 1797083142,
   "2026-12-12|HYPEUSDT|D|kirdi_zirve": 1797085857,
   "2026-12-12|ETHUSDT|D|retest_zirve": 1797087671,
-  "2026-12-13|ZECUSDT|D|yaklasiyor_dip": 1797120069
+  "2026-12-13|ZECUSDT|D|yaklasiyor_dip": 1797120069,
+  "2026-12-13|ZECUSDT|D|kirdi_dip": 1797120338
  },
  "breaks": {
   "2026-12-05|NVDABUSDT|D|-1": {
@@ -997,6 +998,12 @@
    "away": 0.1017164653528319,
    "retested": false,
    "t": 1797087051235
+  },
+  "2026-12-13|ZECUSDT|D|-1": {
+   "level": 713.71,
+   "away": 0.057446301719197124,
+   "retested": false,
+   "t": 1797120338970
   }
  },
  "signals": [
@@ -1008,6 +1015,16 @@
    "entry": 715.16,
    "level": 713.71,
    "t0": 1797120069301,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 713.3,
+   "level": 713.71,
+   "t0": 1797120338970,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
