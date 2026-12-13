@@ -12,12 +12,19 @@
    "d": 1,
    "entry": 60.88,
    "t0": 1797136835681
+  },
+  {
+   "sym": "EDENUSDT",
+   "d": 1,
+   "entry": 0.07367,
+   "t0": 1797137136551
   }
  ],
  "sent": {
   "ZECUSDT|low": 1797119737556,
   "SOLUSDT|low": 1797117334042,
-  "HYPEUSDT|high": 1797136835681
+  "HYPEUSDT|high": 1797136835681,
+  "EDENUSDT|low": 1797137136551
  },
  "stats": {
   "n": 943,
