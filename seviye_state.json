@@ -380,6 +380,48 @@
      0.002378,
      0.002297
     ]
+   },
+   "ICNTUSDT": {
+    "D": [
+     0.2847,
+     0.2365
+    ]
+   },
+   "ETCUSDT": {
+    "D": [
+     4.66,
+     4.536
+    ]
+   },
+   "CFXUSDT": {
+    "D": [
+     0.02752,
+     0.02628
+    ]
+   },
+   "EULUSDT": {
+    "D": [
+     0.716,
+     0.6857
+    ]
+   },
+   "WLDUSDT": {
+    "D": [
+     0.2043,
+     0.1986
+    ]
+   },
+   "FILUSDT": {
+    "D": [
+     0.3996,
+     0.387
+    ]
+   },
+   "DATAIPUSDT": {
+    "D": [
+     0.05768,
+     0.05217
+    ]
    }
   }
  },
@@ -537,7 +579,8 @@
   "2026-12-13|EVAAUSDT|D|kirdi_dip": 1797143975,
   "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
   "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975,
-  "2026-12-13|EDENUSDT|D|yaklasiyor_zirve": 1797183056
+  "2026-12-13|EDENUSDT|D|yaklasiyor_zirve": 1797183056,
+  "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541
  },
  "breaks": {
   "2026-12-06|PEPEUSDT|D|1": {
@@ -1232,7 +1275,7 @@
   },
   "2026-12-13|FIGHTUSDT|D|1": {
    "level": 0.032467,
-   "away": 5.978378045399939,
+   "away": 13.69698463054794,
    "retested": false,
    "t": 1797133247519
   },
@@ -1268,7 +1311,7 @@
   },
   "2026-12-13|EVAAUSDT|D|-1": {
    "level": 0.6544,
-   "away": 0.7029339853300638,
+   "away": 4.309290953545233,
    "retested": false,
    "t": 1797143975013
   },
@@ -1277,6 +1320,24 @@
    "away": 0.38004750593824543,
    "retested": false,
    "t": 1797143975013
+  },
+  "2026-12-13|PIEVERSEUSDT|D|1": {
+   "level": 4.9,
+   "away": 0.012244897959173261,
+   "retested": false,
+   "t": 1797187541815
+  },
+  "2026-12-13|CFXUSDT|D|1": {
+   "level": 0.02752,
+   "away": 1.380813953488379,
+   "retested": false,
+   "t": 1797187541815
+  },
+  "2026-12-13|FILUSDT|D|1": {
+   "level": 0.3996,
+   "away": 0.8258258258258181,
+   "retested": false,
+   "t": 1797187541815
   }
  },
  "signals": [
@@ -1289,6 +1350,16 @@
    "level": 0.13196,
    "t0": 1797183056889,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "PIEVERSEUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 4.9006,
+   "level": 4.9,
+   "t0": 1797187541815,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
