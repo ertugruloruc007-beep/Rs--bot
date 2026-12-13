@@ -6,12 +6,18 @@
    "d": 1,
    "entry": 60.63,
    "t0": 1797132929205
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 60.88,
+   "t0": 1797136835681
   }
  ],
  "sent": {
   "ZECUSDT|low": 1797119737556,
   "SOLUSDT|low": 1797117334042,
-  "HYPEUSDT|high": 1797132929205
+  "HYPEUSDT|high": 1797136835681
  },
  "stats": {
   "n": 943,
