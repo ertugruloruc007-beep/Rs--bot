@@ -536,7 +536,8 @@
   "2026-12-13|EDENUSDT|D|kirdi_dip": 1797136151,
   "2026-12-13|EVAAUSDT|D|kirdi_dip": 1797143975,
   "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
-  "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975
+  "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975,
+  "2026-12-13|EDENUSDT|D|yaklasiyor_zirve": 1797183056
  },
  "breaks": {
   "2026-12-06|PEPEUSDT|D|1": {
@@ -1278,7 +1279,18 @@
    "t": 1797143975013
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "EDENUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.1312,
+   "level": 0.13196,
+   "t0": 1797183056889,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 185,
