@@ -384,8 +384,6 @@
   }
  },
  "sent": {
-  "2026-12-05|BTCUSDT|D|kirdi_dip": 1796475066,
-  "2026-12-05|DOGEUSDT|D|kirdi_dip": 1796475066,
   "2026-12-05|LINKUSDT|D|yaklasiyor_dip": 1796476261,
   "2026-12-05|ETHUSDT|D|kirdi_dip": 1796477152,
   "2026-12-05|BTCUSDT|D|retest_dip": 1796478066,
@@ -548,18 +546,6 @@
   "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975
  },
  "breaks": {
-  "2026-12-05|BTCUSDT|D|-1": {
-   "level": 42000.0,
-   "away": 2.009738095238087,
-   "retested": true,
-   "t": 1796475066689
-  },
-  "2026-12-05|DOGEUSDT|D|-1": {
-   "level": 0.04302,
-   "away": 2.9056252905625315,
-   "retested": true,
-   "t": 1796475066689
-  },
   "2026-12-05|ETHUSDT|D|-1": {
    "level": 1300.0,
    "away": 1.9592307692307713,
