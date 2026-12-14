@@ -1,9 +1,15 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ATUSDT",
+   "d": -1,
+   "entry": 0.0586,
+   "t0": 1797233127751
+  }
+ ],
  "sent": {
-  "ATUSDT|low": 1797211525731,
-  "INITUSDT|low": 1797211239712,
+  "ATUSDT|low": 1797233127751,
   "BTCUSDT|low": 1797213653162,
   "HYPEUSDT|low": 1797213653162,
   "EDENUSDT|high": 1797219330762
