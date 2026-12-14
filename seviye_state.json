@@ -450,7 +450,6 @@
   }
  },
  "sent": {
-  "2026-12-06|ALGOUSDT|D|kirdi_zirve": 1796574049,
   "2026-12-06|XRPUSDT|D|retest_zirve": 1796596852,
   "2026-12-07|TRXUSDT|D|yaklasiyor_zirve": 1796602845,
   "2026-12-07|STRKUSDT|D|kirdi_dip": 1796604047,
@@ -592,12 +591,6 @@
   "2026-12-14|HYPEUSDT|D|yaklasiyor_zirve": 1797252044
  },
  "breaks": {
-  "2026-12-06|ALGOUSDT|D|1": {
-   "level": 0.1361,
-   "away": 1.3960323291697374,
-   "retested": false,
-   "t": 1796574049252
-  },
   "2026-12-07|STRKUSDT|D|-1": {
    "level": 0.05453,
    "away": 9.279295800476806,
