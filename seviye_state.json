@@ -446,6 +446,54 @@
      3.409,
      3.336
     ]
+   },
+   "MIRAUSDT": {
+    "D": [
+     0.02606,
+     0.02449
+    ]
+   },
+   "TSLAUSDT": {
+    "D": [
+     353.9,
+     350.71
+    ]
+   },
+   "AMDUSDT": {
+    "D": [
+     427.73,
+     422.46
+    ]
+   },
+   "NBISUSDT": {
+    "D": [
+     87.37,
+     85.93
+    ]
+   },
+   "INTCUSDT": {
+    "D": [
+     55.49,
+     54.74
+    ]
+   },
+   "METAUSDT": {
+    "D": [
+     693.35,
+     689.42
+    ]
+   },
+   "TAOUSDT": {
+    "D": [
+     151.67,
+     146.86
+    ]
+   },
+   "MRVLUSDT": {
+    "D": [
+     151.54,
+     149.63
+    ]
    }
   }
  },
@@ -588,7 +636,9 @@
   "2026-12-14|ZECUSDT|D|retest_dip": 1797239135,
   "2026-12-14|HYPEUSDT|D|kirdi_zirve": 1797251455,
   "2026-12-14|HYPEUSDT|D|retest_zirve": 1797251748,
-  "2026-12-14|HYPEUSDT|D|yaklasiyor_zirve": 1797252044
+  "2026-12-14|HYPEUSDT|D|yaklasiyor_zirve": 1797252044,
+  "2026-12-14|TRUMPUSDT|D|retest_zirve": 1797268844,
+  "2026-12-14|ENAUSDT|D|retest_zirve": 1797268844
  },
  "breaks": {
   "2026-12-07|STRKUSDT|D|-1": {
@@ -1301,14 +1351,14 @@
   },
   "2026-12-14|KORUUSDT|D|-1": {
    "level": 6.663,
-   "away": 1.9660813447396102,
+   "away": 4.097253489419189,
    "retested": false,
    "t": 1797229537111
   },
   "2026-12-14|ENAUSDT|D|1": {
    "level": 0.10155,
    "away": 1.9891678975873894,
-   "retested": false,
+   "retested": true,
    "t": 1797229537111
   },
   "2026-12-14|SNXXUSDT|D|-1": {
@@ -1319,14 +1369,14 @@
   },
   "2026-12-14|MSTRUSDT|D|-1": {
    "level": 61.9,
-   "away": 2.2132471728594467,
+   "away": 2.487883683360257,
    "retested": false,
    "t": 1797229537111
   },
   "2026-12-14|TRUMPUSDT|D|1": {
    "level": 0.769,
    "away": 4.811443433029913,
-   "retested": false,
+   "retested": true,
    "t": 1797229537111
   },
   "2026-12-14|HYPEUSDT|D|1": {
@@ -1337,19 +1387,19 @@
   },
   "2026-12-14|SOXLUSDT|D|-1": {
    "level": 34.36,
-   "away": 0.7857974388824098,
+   "away": 5.937136204889404,
    "retested": false,
    "t": 1797252648685
   },
   "2026-12-14|SOXSUSDT|D|1": {
    "level": 48.34,
-   "away": 1.034340091021928,
+   "away": 6.164666942490684,
    "retested": false,
    "t": 1797252648685
   },
   "2026-12-14|DOGEUSDT|D|-1": {
    "level": 0.04752,
-   "away": 0.021043771043777488,
+   "away": 1.115319865319871,
    "retested": false,
    "t": 1797252648685
   },
@@ -1358,9 +1408,42 @@
    "away": 0.10144559979710663,
    "retested": false,
    "t": 1797252648685
+  },
+  "2026-12-14|SNXXUSDT|D|1": {
+   "level": 15.41,
+   "away": 1.1031797534068781,
+   "retested": false,
+   "t": 1797268844908
+  },
+  "2026-12-14|TAOUSDT|D|1": {
+   "level": 151.67,
+   "away": 0.5604272433573039,
+   "retested": false,
+   "t": 1797268844908
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "TRUMPUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.768,
+   "level": 0.769,
+   "t0": 1797268844908,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.10155,
+   "level": 0.10155,
+   "t0": 1797268844908,
+   "base": "https://fapi.binance.com/fapi/v1"
+  }
+ ],
  "stats": {
   "all": {
    "n": 196,
