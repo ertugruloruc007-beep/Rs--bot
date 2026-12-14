@@ -18,13 +18,20 @@
    "d": -1,
    "entry": 0.04741,
    "t0": 1797239128709
+  },
+  {
+   "sym": "INITUSDT",
+   "d": -1,
+   "entry": 0.14617,
+   "t0": 1797241540589
   }
  ],
  "sent": {
   "ATUSDT|low": 1797233127751,
   "EDENUSDT|low": 1797238234445,
   "XRPUSDT|low": 1797239128709,
-  "DOGEUSDT|low": 1797239128709
+  "DOGEUSDT|low": 1797239128709,
+  "INITUSDT|high": 1797241540589
  },
  "stats": {
   "n": 960,
