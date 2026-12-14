@@ -30,6 +30,12 @@
    "d": -1,
    "entry": 32.32,
    "t0": 1797268831944
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": -1,
+   "entry": 124.92,
+   "t0": 1797269449082
   }
  ],
  "sent": {
@@ -41,7 +47,8 @@
   "NEARUSDT|low": 1797265540420,
   "XRPUSDT|low": 1797266129491,
   "DOGEUSDT|low": 1797266736138,
-  "SOXLBUSDT|low": 1797268831944
+  "SOXLBUSDT|low": 1797268831944,
+  "NVDABUSDT|low": 1797269449082
  },
  "stats": {
   "n": 970,
