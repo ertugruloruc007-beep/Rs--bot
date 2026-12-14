@@ -514,7 +514,8 @@
   "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541,
   "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246,
   "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936,
-  "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055
+  "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055,
+  "2026-12-14|EDENUSDT|D|retest_zirve": 1797225351
  },
  "breaks": {
   "2026-12-06|UNIUSDT|D|1": {
@@ -1288,7 +1289,7 @@
   "2026-12-14|EDENUSDT|D|1": {
    "level": 0.13959,
    "away": 4.104878572963689,
-   "retested": false,
+   "retested": true,
    "t": 1797219055436
   }
  },
@@ -1301,6 +1302,16 @@
    "entry": 0.14013,
    "level": 0.13959,
    "t0": 1797219055436,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "EDENUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.13951,
+   "level": 0.13959,
+   "t0": 1797225351306,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
