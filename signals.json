@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 0,
-   "entry": 47197.85,
-   "t0": 1797213653162
-  },
-  {
-   "sym": "HYPEUSDT",
-   "d": 0,
-   "entry": 60.73,
-   "t0": 1797213653162
-  },
-  {
    "sym": "EDENUSDT",
    "d": 0,
    "entry": 0.14289,
