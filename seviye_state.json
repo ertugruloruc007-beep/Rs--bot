@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-06|UNIUSDT|D|yaklasiyor_zirve": 1796527864,
   "2026-12-06|STRKUSDT|D|kirdi_zirve": 1796553659,
   "2026-12-06|SUIUSDT|D|retest_zirve": 1796553659,
   "2026-12-06|HYPEUSDT|D|yaklasiyor_zirve": 1796554248,
@@ -1276,7 +1275,7 @@
   },
   "2026-12-14|INITUSDT|D|-1": {
    "level": 0.14808,
-   "away": 17.713398163155045,
+   "away": 18.280659103187453,
    "retested": false,
    "t": 1797212136176
   },
@@ -1288,7 +1287,7 @@
   },
   "2026-12-14|EDENUSDT|D|1": {
    "level": 0.13959,
-   "away": 0.3868471953578428,
+   "away": 2.356902356902368,
    "retested": false,
    "t": 1797219055436
   }
