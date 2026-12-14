@@ -1368,16 +1368,6 @@
  },
  "signals": [
   {
-   "sym": "EDENUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.13951,
-   "level": 0.13959,
-   "t0": 1797225351306,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "TRUMPUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1390,9 +1380,9 @@
  ],
  "stats": {
   "all": {
-   "n": 190,
+   "n": 191,
    "win": 104,
-   "sum": 30.22298683245924
+   "sum": 26.395304229061644
   },
   "kirdi_dip": {
    "n": 46,
@@ -1405,9 +1395,9 @@
    "sum": 9.017885761299638
   },
   "retest_zirve": {
-   "n": 30,
+   "n": 31,
    "win": 15,
-   "sum": -6.119815784574122
+   "sum": -9.94749838797172
   },
   "retest_dip": {
    "n": 32,
