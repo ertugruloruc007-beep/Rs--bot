@@ -558,7 +558,8 @@
   "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936,
   "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055,
   "2026-12-14|EDENUSDT|D|retest_zirve": 1797225351,
-  "2026-12-14|TRUMPUSDT|D|kirdi_zirve": 1797229537
+  "2026-12-14|TRUMPUSDT|D|kirdi_zirve": 1797229537,
+  "2026-12-14|ZECUSDT|D|retest_dip": 1797239135
  },
  "breaks": {
   "2026-12-06|ADAUSDT|D|1": {
@@ -1320,7 +1321,7 @@
   "2026-12-14|ZECUSDT|D|-1": {
    "level": 712.8,
    "away": 0.608866442199764,
-   "retested": false,
+   "retested": true,
    "t": 1797213936799
   },
   "2026-12-14|EDENUSDT|D|1": {
@@ -1370,6 +1371,16 @@
    "level": 0.769,
    "t0": 1797229537111,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 711.53,
+   "level": 712.8,
+   "t0": 1797239135631,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
