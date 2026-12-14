@@ -1305,7 +1305,7 @@
   },
   "2026-12-14|EDENUSDT|D|1": {
    "level": 0.13959,
-   "away": 11.648398882441434,
+   "away": 14.592735869331614,
    "retested": true,
    "t": 1797219055436
   },
@@ -1373,16 +1373,6 @@
  "signals": [
   {
    "sym": "HYPEUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 62.57,
-   "level": 62.27,
-   "t0": 1797251455353,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "HYPEUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1404,9 +1394,9 @@
  ],
  "stats": {
   "all": {
-   "n": 193,
+   "n": 194,
    "win": 104,
-   "sum": 25.1694397858249
+   "sum": 24.25846008309196
   },
   "kirdi_dip": {
    "n": 46,
@@ -1414,9 +1404,9 @@
    "sum": -10.610400205444758
   },
   "kirdi_zirve": {
-   "n": 32,
+   "n": 33,
    "win": 17,
-   "sum": 8.371055230898605
+   "sum": 7.460075528165666
   },
   "retest_zirve": {
    "n": 31,
