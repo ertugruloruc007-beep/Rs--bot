@@ -450,7 +450,6 @@
   }
  },
  "sent": {
-  "2026-12-06|NEARUSDT|D|retest_zirve": 1796568050,
   "2026-12-06|HYPEUSDT|D|retest_zirve": 1796568649,
   "2026-12-06|ALGOUSDT|D|yaklasiyor_zirve": 1796573141,
   "2026-12-06|ALGOUSDT|D|kirdi_zirve": 1796574049,
@@ -1299,13 +1298,13 @@
   },
   "2026-12-14|ZECUSDT|D|-1": {
    "level": 712.8,
-   "away": 2.072109988776653,
+   "away": 2.5014029180695747,
    "retested": true,
    "t": 1797213936799
   },
   "2026-12-14|EDENUSDT|D|1": {
    "level": 0.13959,
-   "away": 18.762088974854947,
+   "away": 19.66473243068988,
    "retested": true,
    "t": 1797219055436
   },
@@ -1370,21 +1369,10 @@
    "t": 1797252648685
   }
  },
- "signals": [
-  {
-   "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 62.0,
-   "level": 62.27,
-   "t0": 1797252044357,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 195,
+   "n": 196,
    "win": 104,
    "sum": 23.824864451166473
   },
@@ -1414,7 +1402,7 @@
    "sum": 3.1930081241047805
   },
   "yaklasiyor_zirve": {
-   "n": 21,
+   "n": 22,
    "win": 12,
    "sum": 13.919546138860031
   }

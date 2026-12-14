@@ -18,6 +18,12 @@
    "d": -1,
    "entry": 0.16062,
    "t0": 1797258929106
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 35.96,
+   "t0": 1797259532691
   }
  ],
  "sent": {
@@ -27,7 +33,8 @@
   "INITUSDT|high": 1797257738008,
   "ETHUSDT|low": 1797249929078,
   "ZECUSDT|low": 1797258929106,
-  "EDENUSDT|high": 1797258929106
+  "EDENUSDT|high": 1797258929106,
+  "SOXLBUSDT|high": 1797259532691
  },
  "stats": {
   "n": 966,
