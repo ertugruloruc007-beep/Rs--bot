@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "EDENUSDT",
-   "d": 0,
-   "entry": 0.14289,
-   "t0": 1797219330762
-  }
- ],
+ "signals": [],
  "sent": {
   "ATUSDT|low": 1797211525731,
   "INITUSDT|low": 1797211239712,
