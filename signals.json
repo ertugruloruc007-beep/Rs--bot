@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOXLBUSDT",
-   "d": -1,
-   "entry": 32.32,
-   "t0": 1797268831944
-  },
-  {
    "sym": "NVDABUSDT",
    "d": -1,
    "entry": 124.92,
@@ -18,6 +12,12 @@
    "d": -1,
    "entry": 0.763,
    "t0": 1797272435788
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 2.384,
+   "t0": 1797276329113
   }
  ],
  "sent": {
@@ -25,15 +25,15 @@
   "ZECUSDT|low": 1797258929106,
   "EDENUSDT|high": 1797264638008,
   "SOXLBUSDT|high": 1797259532691,
-  "NEARUSDT|low": 1797265540420,
+  "NEARUSDT|low": 1797276329113,
   "XRPUSDT|low": 1797272435788,
   "DOGEUSDT|low": 1797266736138,
   "SOXLBUSDT|low": 1797268831944,
   "NVDABUSDT|low": 1797269449082
  },
  "stats": {
-  "n": 974,
+  "n": 975,
   "win": 465,
-  "sum": 81.20322756671456
+  "sum": 78.85174241819972
  }
 }
