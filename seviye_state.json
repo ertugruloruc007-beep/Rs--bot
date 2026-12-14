@@ -515,7 +515,8 @@
   "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975,
   "2026-12-13|EDENUSDT|D|yaklasiyor_zirve": 1797183056,
   "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541,
-  "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246
+  "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246,
+  "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936
  },
  "breaks": {
   "2026-12-06|SUIUSDT|D|1": {
@@ -1282,9 +1283,15 @@
   },
   "2026-12-14|INITUSDT|D|-1": {
    "level": 0.14808,
-   "away": 1.9921663965423966,
+   "away": 3.200972447325766,
    "retested": false,
    "t": 1797212136176
+  },
+  "2026-12-14|ZECUSDT|D|-1": {
+   "level": 712.8,
+   "away": 0.3886083052749694,
+   "retested": false,
+   "t": 1797213936799
   }
  },
  "signals": [
@@ -1296,6 +1303,16 @@
    "entry": 0.14826,
    "level": 0.14808,
    "t0": 1797211246783,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 710.03,
+   "level": 712.8,
+   "t0": 1797213936799,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
