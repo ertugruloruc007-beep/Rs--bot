@@ -18,13 +18,19 @@
    "d": -1,
    "entry": 0.746,
    "t0": 1797279337677
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 2.346,
+   "t0": 1797279930034
   }
  ],
  "sent": {
   "ZECUSDT|low": 1797279337677,
   "EDENUSDT|high": 1797264638008,
   "SOXLBUSDT|high": 1797259532691,
-  "NEARUSDT|low": 1797276329113,
+  "NEARUSDT|low": 1797279930034,
   "XRPUSDT|low": 1797272435788,
   "DOGEUSDT|low": 1797266736138,
   "SOXLBUSDT|low": 1797268831944,
