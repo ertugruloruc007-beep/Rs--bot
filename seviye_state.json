@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-06|STRKUSDT|D|retest_zirve": 1796527246,
   "2026-12-06|UNIUSDT|D|yaklasiyor_zirve": 1796527864,
   "2026-12-06|STRKUSDT|D|kirdi_zirve": 1796553659,
   "2026-12-06|SUIUSDT|D|retest_zirve": 1796553659,
@@ -1276,7 +1275,7 @@
   },
   "2026-12-14|INITUSDT|D|-1": {
    "level": 0.14808,
-   "away": 14.174770394381403,
+   "away": 16.2479740680713,
    "retested": false,
    "t": 1797212136176
   },
@@ -1288,16 +1287,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "INITUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.14826,
-   "level": 0.14808,
-   "t0": 1797211246783,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ZECUSDT",
    "kind": "kirdi_dip",
@@ -1311,9 +1300,9 @@
  ],
  "stats": {
   "all": {
-   "n": 187,
+   "n": 188,
    "win": 103,
-   "sum": 39.808731438392044
+   "sum": 28.180510745015543
   },
   "kirdi_dip": {
    "n": 45,
@@ -1336,9 +1325,9 @@
    "sum": 20.822762798213724
   },
   "yaklasiyor_dip": {
-   "n": 29,
+   "n": 30,
    "win": 21,
-   "sum": 14.821228817481282
+   "sum": 3.1930081241047805
   },
   "yaklasiyor_zirve": {
    "n": 21,
