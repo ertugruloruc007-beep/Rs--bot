@@ -1356,23 +1356,13 @@
    "level": 0.769,
    "t0": 1797229537111,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ZECUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 711.53,
-   "level": 712.8,
-   "t0": 1797239135631,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 191,
+   "n": 192,
    "win": 104,
-   "sum": 26.395304229061644
+   "sum": 25.816270316225932
   },
   "kirdi_dip": {
    "n": 46,
@@ -1390,9 +1380,9 @@
    "sum": -9.94749838797172
   },
   "retest_dip": {
-   "n": 32,
+   "n": 33,
    "win": 19,
-   "sum": 20.822762798213724
+   "sum": 20.24372888537801
   },
   "yaklasiyor_dip": {
    "n": 30,
