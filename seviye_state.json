@@ -519,12 +519,6 @@
   "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541
  },
  "breaks": {
-  "2026-12-06|STRKUSDT|D|1": {
-   "level": 0.064,
-   "away": 11.078124999999998,
-   "retested": true,
-   "t": 1796518890036
-  },
   "2026-12-06|SOLUSDT|D|1": {
    "level": 58.14,
    "away": 8.273133814929484,
