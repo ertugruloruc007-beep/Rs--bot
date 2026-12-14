@@ -1294,16 +1294,6 @@
  },
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 710.03,
-   "level": 712.8,
-   "t0": 1797213936799,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "EDENUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1316,14 +1306,14 @@
  ],
  "stats": {
   "all": {
-   "n": 188,
+   "n": 189,
    "win": 103,
-   "sum": 28.180510745015543
+   "sum": 27.960801718636365
   },
   "kirdi_dip": {
-   "n": 45,
+   "n": 46,
    "win": 20,
-   "sum": -10.39069117906558
+   "sum": -10.610400205444758
   },
   "kirdi_zirve": {
    "n": 30,
