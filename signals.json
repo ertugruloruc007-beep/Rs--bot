@@ -1,8 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ATUSDT",
+   "d": 0,
+   "entry": 0.062,
+   "t0": 1797207336086
+  }
+ ],
  "sent": {
-  "XRPUSDT|high": 1797186928163
+  "XRPUSDT|high": 1797186928163,
+  "ATUSDT|low": 1797207336086
  },
  "stats": {
   "n": 959,
