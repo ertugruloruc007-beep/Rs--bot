@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "d": -1,
-   "entry": 0.763,
-   "t0": 1797272435788
-  },
-  {
    "sym": "NEARUSDT",
    "d": -1,
    "entry": 2.384,
@@ -27,7 +21,6 @@
   }
  ],
  "sent": {
-  "INITUSDT|high": 1797257738008,
   "ZECUSDT|low": 1797279337677,
   "EDENUSDT|high": 1797264638008,
   "SOXLBUSDT|high": 1797259532691,
@@ -39,8 +32,8 @@
   "TRUMPUSDT|low": 1797279337677
  },
  "stats": {
-  "n": 976,
+  "n": 977,
   "win": 465,
-  "sum": 77.80307126866401
+  "sum": 77.55405423065615
  }
 }
