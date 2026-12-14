@@ -516,7 +516,8 @@
   "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
   "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975,
   "2026-12-13|EDENUSDT|D|yaklasiyor_zirve": 1797183056,
-  "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541
+  "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541,
+  "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246
  },
  "breaks": {
   "2026-12-06|SOLUSDT|D|1": {
@@ -1288,7 +1289,18 @@
    "t": 1797210068049
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "INITUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.14826,
+   "level": 0.14808,
+   "t0": 1797211246783,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 187,
