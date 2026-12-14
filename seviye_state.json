@@ -520,12 +520,6 @@
   "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246
  },
  "breaks": {
-  "2026-12-06|SOLUSDT|D|1": {
-   "level": 58.14,
-   "away": 8.273133814929484,
-   "retested": false,
-   "t": 1796520049827
-  },
   "2026-12-06|SUIUSDT|D|1": {
    "level": 0.5719,
    "away": 5.385556915544685,
