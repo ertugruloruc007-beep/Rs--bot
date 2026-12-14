@@ -408,7 +408,6 @@
   }
  },
  "sent": {
-  "2026-12-06|ADAUSDT|D|retest_zirve": 1796558743,
   "2026-12-06|ENAUSDT|D|retest_zirve": 1796559049,
   "2026-12-06|BNBUSDT|D|yaklasiyor_zirve": 1796559957,
   "2026-12-06|ETHUSDT|D|kirdi_zirve": 1796561744,
@@ -1298,7 +1297,7 @@
   },
   "2026-12-14|ZECUSDT|D|-1": {
    "level": 712.8,
-   "away": 0.6748035914702505,
+   "away": 0.7393378226711534,
    "retested": true,
    "t": 1797213936799
   },
