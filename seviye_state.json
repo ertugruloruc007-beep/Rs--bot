@@ -450,7 +450,6 @@
   }
  },
  "sent": {
-  "2026-12-06|BTCUSDT|D|retest_zirve": 1796564451,
   "2026-12-06|DOGEUSDT|D|kirdi_zirve": 1796564748,
   "2026-12-06|NEARUSDT|D|retest_zirve": 1796568050,
   "2026-12-06|HYPEUSDT|D|retest_zirve": 1796568649,
@@ -1307,7 +1306,7 @@
   },
   "2026-12-14|EDENUSDT|D|1": {
    "level": 0.13959,
-   "away": 9.463428612364783,
+   "away": 9.592377677484071,
    "retested": true,
    "t": 1797219055436
   },
