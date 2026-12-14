@@ -1,11 +1,18 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "INITUSDT",
+   "d": -1,
+   "entry": 0.17784,
+   "t0": 1797257738008
+  }
+ ],
  "sent": {
   "EDENUSDT|low": 1797238234445,
   "XRPUSDT|low": 1797239128709,
   "DOGEUSDT|low": 1797239128709,
-  "INITUSDT|high": 1797241540589,
+  "INITUSDT|high": 1797257738008,
   "ETHUSDT|low": 1797249929078
  },
  "stats": {
