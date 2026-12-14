@@ -362,6 +362,48 @@
      0.04549,
      0.04138
     ]
+   },
+   "MINIMAXUSDT": {
+    "D": [
+     32.09,
+     31.16
+    ]
+   },
+   "SPCXUSDT": {
+    "D": [
+     145.45,
+     143.86
+    ]
+   },
+   "ZHIPUUSDT": {
+    "D": [
+     55.7,
+     54.3
+    ]
+   },
+   "SNXXUSDT": {
+    "D": [
+     15.41,
+     14.82
+    ]
+   },
+   "SPYUSDT": {
+    "D": [
+     711.77,
+     708.75
+    ]
+   },
+   "MSTRUSDT": {
+    "D": [
+     63.8,
+     61.9
+    ]
+   },
+   "TRUMPUSDT": {
+    "D": [
+     0.769,
+     0.726
+    ]
    }
   }
  },
@@ -515,7 +557,8 @@
   "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246,
   "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936,
   "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055,
-  "2026-12-14|EDENUSDT|D|retest_zirve": 1797225351
+  "2026-12-14|EDENUSDT|D|retest_zirve": 1797225351,
+  "2026-12-14|TRUMPUSDT|D|kirdi_zirve": 1797229537
  },
  "breaks": {
   "2026-12-06|UNIUSDT|D|1": {
@@ -1291,6 +1334,36 @@
    "away": 4.104878572963689,
    "retested": true,
    "t": 1797219055436
+  },
+  "2026-12-14|KORUUSDT|D|-1": {
+   "level": 6.663,
+   "away": 1.3957676722197203,
+   "retested": false,
+   "t": 1797229537111
+  },
+  "2026-12-14|ENAUSDT|D|1": {
+   "level": 0.10155,
+   "away": 1.0241260462826187,
+   "retested": false,
+   "t": 1797229537111
+  },
+  "2026-12-14|SNXXUSDT|D|-1": {
+   "level": 14.82,
+   "away": 1.1470985155195677,
+   "retested": false,
+   "t": 1797229537111
+  },
+  "2026-12-14|MSTRUSDT|D|-1": {
+   "level": 61.9,
+   "away": 0.03231017770597096,
+   "retested": false,
+   "t": 1797229537111
+  },
+  "2026-12-14|TRUMPUSDT|D|1": {
+   "level": 0.769,
+   "away": 0.5201560468140447,
+   "retested": false,
+   "t": 1797229537111
   }
  },
  "signals": [
@@ -1303,6 +1376,16 @@
    "level": 0.13959,
    "t0": 1797225351306,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "TRUMPUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.773,
+   "level": 0.769,
+   "t0": 1797229537111,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
