@@ -1003,16 +1003,6 @@
  },
  "signals": [
   {
-   "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 60.32,
-   "level": 60.21,
-   "t0": 1797294660043,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1025,9 +1015,9 @@
  ],
  "stats": {
   "all": {
-   "n": 197,
-   "win": 105,
-   "sum": 24.523601349849613
+   "n": 198,
+   "win": 106,
+   "sum": 26.19800453287349
   },
   "kirdi_dip": {
    "n": 46,
@@ -1050,9 +1040,9 @@
    "sum": 20.24372888537801
   },
   "yaklasiyor_dip": {
-   "n": 31,
-   "win": 22,
-   "sum": 3.8917450227879193
+   "n": 32,
+   "win": 23,
+   "sum": 5.566148205811795
   },
   "yaklasiyor_zirve": {
    "n": 22,
