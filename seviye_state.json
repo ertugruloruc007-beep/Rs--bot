@@ -1302,66 +1302,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1372.96,
-   "level": 1366.64,
-   "t0": 1797307846764,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 54.96,
-   "level": 54.62,
-   "t0": 1797307846764,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 44875.5,
-   "level": 45055.0,
-   "t0": 1797308144762,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7389,
-   "level": 0.7393,
-   "t0": 1797308144762,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 430.76,
-   "level": 429.56,
-   "t0": 1797308144762,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.0451,
-   "level": 0.0451,
-   "t0": 1797308144762,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1394,14 +1334,14 @@
  ],
  "stats": {
   "all": {
-   "n": 200,
-   "win": 107,
-   "sum": 25.070676425413676
+   "n": 206,
+   "win": 111,
+   "sum": 24.50345840820979
   },
   "kirdi_dip": {
-   "n": 46,
-   "win": 20,
-   "sum": -10.610400205444758
+   "n": 48,
+   "win": 22,
+   "sum": -9.34182543929415
   },
   "kirdi_zirve": {
    "n": 33,
@@ -1419,9 +1359,9 @@
    "sum": 20.24372888537801
   },
   "yaklasiyor_dip": {
-   "n": 34,
-   "win": 24,
-   "sum": 4.438820098351982
+   "n": 38,
+   "win": 26,
+   "sum": 2.603027314997487
   },
   "yaklasiyor_zirve": {
    "n": 22,
