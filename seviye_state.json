@@ -72,7 +72,6 @@
   }
  },
  "sent": {
-  "2026-12-07|BTCUSDT|D|yaklasiyor_zirve": 1796612737,
   "2026-12-07|ETHUSDT|D|retest_zirve": 1796613049,
   "2026-12-07|ETHUSDT|D|kirdi_zirve": 1796613648,
   "2026-12-07|NEARUSDT|D|yaklasiyor_dip": 1796614541,
@@ -214,18 +213,6 @@
   "2026-12-15|BTCUSDT|D|yaklasiyor_dip": 1797303341
  },
  "breaks": {
-  "2026-12-07|BTCUSDT|D|1": {
-   "level": 47314.31,
-   "away": 2.9330238568416305,
-   "retested": true,
-   "t": 1796612472055
-  },
-  "2026-12-07|DOGEUSDT|D|1": {
-   "level": 0.04992,
-   "away": 1.6826923076923086,
-   "retested": true,
-   "t": 1796612472055
-  },
   "2026-12-07|TRXUSDT|D|1": {
    "level": 0.2643,
    "away": 1.0594021944759837,
