@@ -24,11 +24,17 @@
    "d": -1,
    "entry": 2.241,
    "t0": 1797347740587
+  },
+  {
+   "sym": "EDENUSDT",
+   "d": -1,
+   "entry": 0.06347,
+   "t0": 1797354055910
   }
  ],
  "sent": {
   "STRKUSDT|high": 1797337526818,
-  "EDENUSDT|low": 1797340831653,
+  "EDENUSDT|low": 1797354055910,
   "INITUSDT|low": 1797337237884,
   "TAOUSDT|high": 1797338734735,
   "ANTBUSDT|low": 1797333928348,
