@@ -1371,16 +1371,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 45057.83,
-   "level": 45055.0,
-   "t0": 1797329141487,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "EDENUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1393,9 +1383,9 @@
  ],
  "stats": {
   "all": {
-   "n": 214,
+   "n": 215,
    "win": 114,
-   "sum": 21.968484123143952
+   "sum": 21.321204837834387
   },
   "kirdi_dip": {
    "n": 52,
@@ -1413,9 +1403,9 @@
    "sum": -10.381094019897208
   },
   "retest_dip": {
-   "n": 36,
+   "n": 37,
    "win": 20,
-   "sum": 20.0976162628411
+   "sum": 19.450336977531535
   },
   "yaklasiyor_dip": {
    "n": 38,
