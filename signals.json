@@ -36,6 +36,12 @@
    "d": -1,
    "entry": 0.752,
    "t0": 1797328235066
+  },
+  {
+   "sym": "TAOUSDT",
+   "d": -1,
+   "entry": 148.3,
+   "t0": 1797329127493
   }
  ],
  "sent": {
@@ -52,7 +58,8 @@
   "ANTBUSDT|high": 1797318939153,
   "EDENUSDT|low": 1797327046899,
   "INITUSDT|low": 1797327046899,
-  "TRUMPUSDT|high": 1797328235066
+  "TRUMPUSDT|high": 1797328235066,
+  "TAOUSDT|high": 1797329127493
  },
  "stats": {
   "n": 1030,
