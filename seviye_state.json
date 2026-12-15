@@ -1364,33 +1364,12 @@
    "t": 1797347139305
   }
  },
- "signals": [
-  {
-   "sym": "BNBUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 430.57,
-   "level": 429.56,
-   "t0": 1797345344027,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04512,
-   "level": 0.0451,
-   "t0": 1797345344027,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 217,
-   "win": 116,
-   "sum": 49.023655654324834
+   "n": 219,
+   "win": 117,
+   "sum": 50.11953464089665
   },
   "kirdi_dip": {
    "n": 53,
@@ -1408,9 +1387,9 @@
    "sum": -9.391906074187528
   },
   "retest_dip": {
-   "n": 37,
-   "win": 20,
-   "sum": 19.450336977531535
+   "n": 39,
+   "win": 21,
+   "sum": 20.546215964103354
   },
   "yaklasiyor_dip": {
    "n": 38,
