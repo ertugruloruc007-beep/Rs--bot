@@ -36,12 +36,18 @@
    "d": -1,
    "entry": 0.04497,
    "t0": 1797307835211
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": -1,
+   "entry": 0.04506,
+   "t0": 1797311735528
   }
  ],
  "sent": {
   "ZECUSDT|low": 1797303930312,
   "XRPUSDT|low": 1797305449125,
-  "DOGEUSDT|low": 1797307835211,
+  "DOGEUSDT|low": 1797311735528,
   "TRUMPUSDT|low": 1797296460842,
   "BNBUSDT|low": 1797307835211,
   "ETHUSDT|low": 1797307528671,
