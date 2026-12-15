@@ -1008,16 +1008,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 45306.43,
-   "level": 45055.0,
-   "t0": 1797303341117,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1110,9 +1100,9 @@
  ],
  "stats": {
   "all": {
-   "n": 199,
+   "n": 200,
    "win": 107,
-   "sum": 26.418365925557488
+   "sum": 25.070676425413676
   },
   "kirdi_dip": {
    "n": 46,
@@ -1135,9 +1125,9 @@
    "sum": 20.24372888537801
   },
   "yaklasiyor_dip": {
-   "n": 33,
+   "n": 34,
    "win": 24,
-   "sum": 5.786509598495794
+   "sum": 4.438820098351982
   },
   "yaklasiyor_zirve": {
    "n": 22,
