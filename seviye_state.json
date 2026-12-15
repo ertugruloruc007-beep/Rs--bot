@@ -1320,16 +1320,6 @@
  },
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.04344,
-   "level": 0.04342,
-   "t0": 1797324653272,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1362,9 +1352,9 @@
  ],
  "stats": {
   "all": {
-   "n": 212,
+   "n": 213,
    "win": 114,
-   "sum": 24.870922384698236
+   "sum": 22.38473453939437
   },
   "kirdi_dip": {
    "n": 52,
@@ -1372,9 +1362,9 @@
    "sum": -9.244499256519212
   },
   "kirdi_zirve": {
-   "n": 33,
+   "n": 34,
    "win": 17,
-   "sum": 7.460075528165666
+   "sum": 4.973887682861799
   },
   "retest_zirve": {
    "n": 32,
