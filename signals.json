@@ -42,13 +42,18 @@
    "d": -1,
    "entry": 1360.19,
    "t0": 1797317136290
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": -1,
+   "entry": 0.2766,
+   "t0": 1797318070124
   }
  ],
  "sent": {
   "ZECUSDT|low": 1797303930312,
   "XRPUSDT|low": 1797314455973,
   "DOGEUSDT|low": 1797311735528,
-  "TRUMPUSDT|low": 1797296460842,
   "BNBUSDT|low": 1797312928074,
   "ETHUSDT|low": 1797317136290,
   "SOLUSDT|low": 1797307528671,
@@ -56,7 +61,7 @@
   "UNIUSDT|low": 1797303660255,
   "TRXUSDT|high": 1797303930312,
   "PEPEUSDT|low": 1797312335575,
-  "TRXUSDT|low": 1797314127644,
+  "TRXUSDT|low": 1797318070124,
   "MIRAUSDT|high": 1797316837280
  },
  "stats": {
