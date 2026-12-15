@@ -398,11 +398,16 @@
      0.5845,
      0.5449
     ]
+   },
+   "TRXUSDT": {
+    "D": [
+     0.2793,
+     0.276
+    ]
    }
   }
  },
  "sent": {
-  "2026-12-07|ZECUSDT|D|kirdi_dip": 1796651460,
   "2026-12-07|XRPUSDT|D|kirdi_zirve": 1796656548,
   "2026-12-07|NEARUSDT|D|retest_dip": 1796658654,
   "2026-12-07|HYPEUSDT|D|retest_dip": 1796660740,
@@ -548,12 +553,6 @@
   "2026-12-15|EDENUSDT|D|kirdi_dip": 1797329749
  },
  "breaks": {
-  "2026-12-07|HYPEUSDT|D|-1": {
-   "level": 58.7,
-   "away": 2.3168654173764893,
-   "retested": true,
-   "t": 1796651741223
-  },
   "2026-12-08|NEARUSDT|D|1": {
    "level": 2.949,
    "away": 3.051881993896246,
