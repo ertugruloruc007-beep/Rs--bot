@@ -511,7 +511,8 @@
   "2026-12-15|HYPEUSDT|D|kirdi_dip": 1797308744,
   "2026-12-15|BNBUSDT|D|kirdi_dip": 1797308744,
   "2026-12-15|DOGEUSDT|D|kirdi_dip": 1797308744,
-  "2026-12-15|XRPUSDT|D|retest_dip": 1797316542
+  "2026-12-15|XRPUSDT|D|retest_dip": 1797316542,
+  "2026-12-15|ETHUSDT|D|kirdi_dip": 1797317146
  },
  "breaks": {
   "2026-12-07|NEARUSDT|D|-1": {
@@ -1242,7 +1243,7 @@
   },
   "2026-12-15|HYPEUSDT|D|-1": {
    "level": 60.21,
-   "away": 0.2491280518186324,
+   "away": 0.3653878093339958,
    "retested": false,
    "t": 1797294057811
   },
@@ -1254,7 +1255,7 @@
   },
   "2026-12-15|BTCUSDT|D|-1": {
    "level": 45055.0,
-   "away": 2.3686161358339812,
+   "away": 2.7839085562090795,
    "retested": false,
    "t": 1797307539989
   },
@@ -1266,13 +1267,13 @@
   },
   "2026-12-15|DOGEUSDT|D|-1": {
    "level": 0.0451,
-   "away": 1.042128603104209,
+   "away": 1.4634146341463432,
    "retested": false,
    "t": 1797307846764
   },
   "2026-12-15|BNBUSDT|D|-1": {
    "level": 429.56,
-   "away": 1.6738057547257652,
+   "away": 2.1487103082223715,
    "retested": false,
    "t": 1797308744914
   },
@@ -1293,6 +1294,12 @@
    "away": 0.3054212267752544,
    "retested": false,
    "t": 1797314472095
+  },
+  "2026-12-15|ETHUSDT|D|-1": {
+   "level": 1366.64,
+   "away": 0.5341567640344335,
+   "retested": false,
+   "t": 1797317146810
   }
  },
  "signals": [
@@ -1304,6 +1311,16 @@
    "entry": 0.7384,
    "level": 0.7393,
    "t0": 1797316542147,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1359.34,
+   "level": 1366.64,
+   "t0": 1797317146810,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
