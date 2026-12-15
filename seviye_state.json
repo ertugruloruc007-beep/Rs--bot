@@ -66,7 +66,6 @@
   }
  },
  "sent": {
-  "2026-12-07|TRXUSDT|D|yaklasiyor_zirve": 1796602845,
   "2026-12-07|STRKUSDT|D|kirdi_dip": 1796604047,
   "2026-12-07|ETHUSDT|D|yaklasiyor_zirve": 1796610659,
   "2026-12-07|STRKUSDT|D|retest_dip": 1796611249,
@@ -987,6 +986,12 @@
    "away": 0.5604272433573039,
    "retested": false,
    "t": 1797268844908
+  },
+  "2026-12-15|HYPEUSDT|D|-1": {
+   "level": 60.21,
+   "away": 0.06643414715163452,
+   "retested": false,
+   "t": 1797294057811
   }
  },
  "signals": [
