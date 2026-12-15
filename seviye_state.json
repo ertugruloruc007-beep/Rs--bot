@@ -1369,28 +1369,17 @@
    "t": 1797336344192
   }
  },
- "signals": [
-  {
-   "sym": "EDENUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.11732,
-   "level": 0.11846,
-   "t0": 1797329749945,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 215,
-   "win": 114,
-   "sum": 21.321204837834387
+   "n": 216,
+   "win": 115,
+   "sum": 48.03446770861515
   },
   "kirdi_dip": {
-   "n": 52,
-   "win": 24,
-   "sum": -9.244499256519212
+   "n": 53,
+   "win": 25,
+   "sum": 17.46876361426155
   },
   "kirdi_zirve": {
    "n": 34,
