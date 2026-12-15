@@ -1004,26 +1004,6 @@
  },
  "signals": [
   {
-   "sym": "TRUMPUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.768,
-   "level": 0.769,
-   "t0": 1797268844908,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ENAUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.10155,
-   "level": 0.10155,
-   "t0": 1797268844908,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
