@@ -1305,16 +1305,6 @@
  },
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7384,
-   "level": 0.7393,
-   "t0": 1797316542147,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1337,9 +1327,9 @@
  ],
  "stats": {
   "all": {
-   "n": 209,
-   "win": 113,
-   "sum": 24.954632782018628
+   "n": 210,
+   "win": 114,
+   "sum": 25.415087819938442
   },
   "kirdi_dip": {
    "n": 51,
@@ -1357,9 +1347,9 @@
    "sum": -10.381094019897208
   },
   "retest_dip": {
-   "n": 33,
-   "win": 19,
-   "sum": 20.24372888537801
+   "n": 34,
+   "win": 20,
+   "sum": 20.704183923297826
   },
   "yaklasiyor_dip": {
    "n": 38,
