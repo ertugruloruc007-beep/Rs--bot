@@ -36,6 +36,12 @@
    "d": -1,
    "entry": 420.1,
    "t0": 1797322244684
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.04314,
+   "t0": 1797322535895
   }
  ],
  "sent": {
@@ -51,7 +57,7 @@
   "PEPEUSDT|low": 1797312335575,
   "TRXUSDT|low": 1797318070124,
   "MIRAUSDT|high": 1797316837280,
-  "STRKUSDT|high": 1797318632432,
+  "STRKUSDT|high": 1797322535895,
   "ANTBUSDT|high": 1797318939153
  },
  "stats": {
