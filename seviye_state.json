@@ -1337,7 +1337,7 @@
   },
   "2026-12-15|EDENUSDT|D|-1": {
    "level": 0.11846,
-   "away": 50.962350160391686,
+   "away": 52.4480837413473,
    "retested": false,
    "t": 1797329749945
   },
@@ -1367,22 +1367,12 @@
   },
   "2026-12-15|HYPEUSDT|D|1": {
    "level": 63.45,
-   "away": 2.285263987391651,
+   "away": 2.3167848699763574,
    "retested": false,
    "t": 1797358248481
   }
  },
  "signals": [
-  {
-   "sym": "NEARUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.261,
-   "level": 2.256,
-   "t0": 1797355252514,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ZECUSDT",
    "kind": "retest_dip",
@@ -1396,9 +1386,9 @@
  ],
  "stats": {
   "all": {
-   "n": 219,
+   "n": 220,
    "win": 117,
-   "sum": 50.11953464089665
+   "sum": 47.112015843904175
   },
   "kirdi_dip": {
    "n": 53,
@@ -1416,9 +1406,9 @@
    "sum": -9.391906074187528
   },
   "retest_dip": {
-   "n": 39,
+   "n": 40,
    "win": 21,
-   "sum": 20.546215964103354
+   "sum": 17.538697167110872
   },
   "yaklasiyor_dip": {
    "n": 38,
