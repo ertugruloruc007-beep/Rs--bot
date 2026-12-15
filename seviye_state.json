@@ -209,7 +209,11 @@
   "2026-12-15|NEARUSDT|D|yaklasiyor_dip": 1797295251,
   "2026-12-15|BTCUSDT|D|yaklasiyor_dip": 1797303341,
   "2026-12-15|ETHUSDT|D|yaklasiyor_dip": 1797307846,
-  "2026-12-15|SOLUSDT|D|yaklasiyor_dip": 1797307846
+  "2026-12-15|SOLUSDT|D|yaklasiyor_dip": 1797307846,
+  "2026-12-15|BTCUSDT|D|kirdi_dip": 1797308144,
+  "2026-12-15|XRPUSDT|D|kirdi_dip": 1797308144,
+  "2026-12-15|BNBUSDT|D|yaklasiyor_dip": 1797308144,
+  "2026-12-15|DOGEUSDT|D|yaklasiyor_dip": 1797308144
  },
  "breaks": {
   "2026-12-07|TRXUSDT|D|1": {
@@ -1028,6 +1032,46 @@
    "entry": 54.96,
    "level": 54.62,
    "t0": 1797307846764,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 44875.5,
+   "level": 45055.0,
+   "t0": 1797308144762,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.7389,
+   "level": 0.7393,
+   "t0": 1797308144762,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 430.76,
+   "level": 429.56,
+   "t0": 1797308144762,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.0451,
+   "level": 0.0451,
+   "t0": 1797308144762,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
