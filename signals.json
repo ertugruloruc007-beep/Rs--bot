@@ -102,14 +102,19 @@
    "d": -1,
    "entry": 149.2,
    "t0": 1797338734735
+  },
+  {
+   "sym": "EDENUSDT",
+   "d": -1,
+   "entry": 0.07628,
+   "t0": 1797340831653
   }
  ],
  "sent": {
   "DOGEUSDT|low": 1797323129111,
   "BNBUSDT|low": 1797322244684,
   "STRKUSDT|high": 1797337526818,
-  "ANTBUSDT|high": 1797318939153,
-  "EDENUSDT|low": 1797330647764,
+  "EDENUSDT|low": 1797340831653,
   "INITUSDT|low": 1797337237884,
   "TRUMPUSDT|high": 1797328235066,
   "TAOUSDT|high": 1797338734735,
