@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": -1,
-   "entry": 0.2766,
-   "t0": 1797318070124
-  },
-  {
    "sym": "STRKUSDT",
    "d": -1,
    "entry": 0.04245,
@@ -39,14 +33,12 @@
   }
  ],
  "sent": {
-  "ZECUSDT|low": 1797303930312,
   "XRPUSDT|low": 1797314455973,
   "DOGEUSDT|low": 1797323129111,
   "BNBUSDT|low": 1797322244684,
   "ETHUSDT|low": 1797317136290,
   "SOLUSDT|low": 1797307528671,
   "BTCUSDT|low": 1797307528671,
-  "TRXUSDT|high": 1797303930312,
   "PEPEUSDT|low": 1797312335575,
   "TRXUSDT|low": 1797318070124,
   "MIRAUSDT|high": 1797316837280,
@@ -54,8 +46,8 @@
   "ANTBUSDT|high": 1797318939153
  },
  "stats": {
-  "n": 1027,
+  "n": 1028,
   "win": 504,
-  "sum": 144.7412251495297
+  "sum": 144.41584553998524
  }
 }
