@@ -1367,28 +1367,17 @@
   },
   "2026-12-15|HYPEUSDT|D|1": {
    "level": 63.45,
-   "away": 2.5216706067769805,
+   "away": 2.6319936958234855,
    "retested": false,
    "t": 1797358248481
   }
  },
- "signals": [
-  {
-   "sym": "ZECUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 607.53,
-   "level": 607.8,
-   "t0": 1797355862343,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 220,
+   "n": 221,
    "win": 117,
-   "sum": 47.112015843904175
+   "sum": 42.81263968141015
   },
   "kirdi_dip": {
    "n": 53,
@@ -1406,9 +1395,9 @@
    "sum": -9.391906074187528
   },
   "retest_dip": {
-   "n": 40,
+   "n": 41,
    "win": 21,
-   "sum": 17.538697167110872
+   "sum": 13.239321004616844
   },
   "yaklasiyor_dip": {
    "n": 38,
