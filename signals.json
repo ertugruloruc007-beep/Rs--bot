@@ -18,6 +18,12 @@
    "d": -1,
    "entry": 0.1009,
    "t0": 1797426327580
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 62.08,
+   "t0": 1797428434050
   }
  ],
  "sent": {
@@ -28,7 +34,8 @@
   "ETHUSDT|low": 1797412834728,
   "SOXLBUSDT|high": 1797424531866,
   "PEPEUSDT|high": 1797426060804,
-  "ENAUSDT|high": 1797426327580
+  "ENAUSDT|high": 1797426327580,
+  "HYPEUSDT|low": 1797428434050
  },
  "stats": {
   "n": 1099,
