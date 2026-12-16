@@ -18,13 +18,19 @@
    "d": -1,
    "entry": 36.0,
    "t0": 1797448236558
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 36.25,
+   "t0": 1797452135444
   }
  ],
  "sent": {
   "NEARUSDT|low": 1797441336252,
   "DOGEUSDT|low": 1797438939568,
   "ETHUSDT|low": 1797443727973,
-  "SOXLBUSDT|high": 1797448236558,
+  "SOXLBUSDT|high": 1797452135444,
   "HYPEUSDT|low": 1797437139155,
   "SOLUSDT|low": 1797441336252,
   "XRPUSDT|low": 1797441336252,
