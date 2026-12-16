@@ -1417,16 +1417,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "EDENUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.05439,
-   "level": 0.05518,
-   "t0": 1797396941483,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "DOGEUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1439,14 +1429,14 @@
  ],
  "stats": {
   "all": {
-   "n": 224,
+   "n": 225,
    "win": 118,
-   "sum": 39.373162305481316
+   "sum": 20.196843129162126
   },
   "kirdi_dip": {
-   "n": 55,
+   "n": 56,
    "win": 25,
-   "sum": 12.8917474586016
+   "sum": -6.28457171771759
   },
   "kirdi_zirve": {
    "n": 34,
