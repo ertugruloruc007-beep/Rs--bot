@@ -519,7 +519,8 @@
   "2026-12-16|ENAUSDT|D|kirdi_dip": 1797380737,
   "2026-12-16|ENAUSDT|D|retest_dip": 1797381348,
   "2026-12-16|KORUUSDT|D|kirdi_dip": 1797381960,
-  "2026-12-16|ANTUSDT|D|kirdi_zirve": 1797393049
+  "2026-12-16|ANTUSDT|D|kirdi_zirve": 1797393049,
+  "2026-12-16|EDENUSDT|D|kirdi_dip": 1797396941
  },
  "breaks": {
   "2026-12-08|ENAUSDT|D|1": {
@@ -1415,6 +1416,16 @@
    "level": 131.84,
    "t0": 1797393049828,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "EDENUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.05439,
+   "level": 0.05518,
+   "t0": 1797396941483,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
