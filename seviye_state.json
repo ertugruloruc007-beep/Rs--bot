@@ -538,7 +538,8 @@
   "2026-12-16|ZECUSDT|D|yaklasiyor_dip": 1797438663,
   "2026-12-16|BNBUSDT|D|kirdi_dip": 1797438663,
   "2026-12-16|ENAUSDT|D|yaklasiyor_dip": 1797438663,
-  "2026-12-16|XRPUSDT|D|retest_dip": 1797447942
+  "2026-12-16|XRPUSDT|D|retest_dip": 1797447942,
+  "2026-12-16|ETHUSDT|D|retest_dip": 1797450045
  },
  "breaks": {
   "2026-12-09|STRKUSDT|D|-1": {
@@ -1426,7 +1427,7 @@
   "2026-12-16|ETHUSDT|D|-1": {
    "level": 1351.2,
    "away": 3.300029603315582,
-   "retested": false,
+   "retested": true,
    "t": 1797431147211
   },
   "2026-12-16|SOLUSDT|D|-1": {
@@ -1451,6 +1452,16 @@
    "entry": 0.7306,
    "level": 0.732,
    "t0": 1797447942793,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1347.85,
+   "level": 1351.2,
+   "t0": 1797450045877,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
