@@ -30,6 +30,12 @@
    "d": -1,
    "entry": 2.256,
    "t0": 1797412834728
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": -1,
+   "entry": 0.04363,
+   "t0": 1797413452048
   }
  ],
  "sent": {
@@ -40,7 +46,7 @@
   "STRKUSDT|low": 1797408640958,
   "EDENUSDT|high": 1797405636202,
   "NEARUSDT|low": 1797412834728,
-  "DOGEUSDT|low": 1797403234127,
+  "DOGEUSDT|low": 1797413452048,
   "BTCUSDT|low": 1797404730229,
   "XRPUSDT|low": 1797405033836,
   "TRXUSDT|high": 1797407435475,
