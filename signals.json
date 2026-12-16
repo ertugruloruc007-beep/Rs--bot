@@ -18,6 +18,12 @@
    "d": -1,
    "entry": 3.64e-06,
    "t0": 1797426060804
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": -1,
+   "entry": 0.1009,
+   "t0": 1797426327580
   }
  ],
  "sent": {
@@ -30,7 +36,8 @@
   "TRXUSDT|high": 1797407435475,
   "ETHUSDT|low": 1797412834728,
   "SOXLBUSDT|high": 1797424531866,
-  "PEPEUSDT|high": 1797426060804
+  "PEPEUSDT|high": 1797426060804,
+  "ENAUSDT|high": 1797426327580
  },
  "stats": {
   "n": 1098,
