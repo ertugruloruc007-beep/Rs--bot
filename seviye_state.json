@@ -1414,82 +1414,42 @@
   },
   "2026-12-16|BTCUSDT|D|-1": {
    "level": 43675.0,
-   "away": 2.2869834001144738,
+   "away": 2.5083915283342892,
    "retested": true,
    "t": 1797417951295
   },
   "2026-12-16|NEARUSDT|D|-1": {
    "level": 2.228,
-   "away": 3.9497307001795363,
+   "away": 4.174147217235206,
    "retested": true,
    "t": 1797421544174
   },
   "2026-12-16|XRPUSDT|D|-1": {
    "level": 0.732,
-   "away": 1.6530054644808743,
+   "away": 1.7076502732240377,
    "retested": false,
    "t": 1797428448916
   },
   "2026-12-16|ETHUSDT|D|-1": {
    "level": 1351.2,
-   "away": 3.021758436944949,
+   "away": 3.300029603315582,
    "retested": false,
    "t": 1797431147211
   },
   "2026-12-16|SOLUSDT|D|-1": {
    "level": 54.65,
-   "away": 2.232387923147299,
+   "away": 2.360475754803292,
    "retested": true,
    "t": 1797431147211
   },
   "2026-12-16|BNBUSDT|D|-1": {
    "level": 417.57,
-   "away": 0.052685777234947544,
+   "away": 0.27061331034317493,
    "retested": false,
    "t": 1797437749757
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 43600.89,
-   "level": 43675.0,
-   "t0": 1797431463048,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1347.78,
-   "level": 1351.2,
-   "t0": 1797431463048,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 54.69,
-   "level": 54.65,
-   "t0": 1797431463048,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7292,
-   "level": 0.732,
-   "t0": 1797431463048,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "BTCUSDT",
    "kind": "kirdi_dip",
@@ -1553,14 +1513,14 @@
  ],
  "stats": {
   "all": {
-   "n": 234,
-   "win": 125,
-   "sum": 24.846515566779203
+   "n": 238,
+   "win": 129,
+   "sum": 33.38441023257294
   },
   "kirdi_dip": {
-   "n": 58,
-   "win": 26,
-   "sum": -5.295502467909662
+   "n": 60,
+   "win": 28,
+   "sum": -1.1506112127123926
   },
   "kirdi_zirve": {
    "n": 35,
@@ -1573,9 +1533,9 @@
    "sum": -9.391906074187528
   },
   "retest_dip": {
-   "n": 43,
-   "win": 23,
-   "sum": 15.635852590103362
+   "n": 45,
+   "win": 25,
+   "sum": 20.028856000699825
   },
   "yaklasiyor_dip": {
    "n": 43,
