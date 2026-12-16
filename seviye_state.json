@@ -1451,16 +1451,6 @@
  },
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 420.19,
-   "level": 417.57,
-   "t0": 1797434739806,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1493,9 +1483,9 @@
  ],
  "stats": {
   "all": {
-   "n": 240,
+   "n": 241,
    "win": 131,
-   "sum": 37.47906686574445
+   "sum": 37.37911208338408
   },
   "kirdi_dip": {
    "n": 62,
@@ -1518,9 +1508,9 @@
    "sum": 20.028856000699825
   },
   "yaklasiyor_dip": {
-   "n": 43,
+   "n": 44,
    "win": 30,
-   "sum": 4.75755773299016
+   "sum": 4.6576029506297925
   },
   "yaklasiyor_zirve": {
    "n": 22,
