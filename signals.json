@@ -42,6 +42,12 @@
    "d": -1,
    "entry": 122.99,
    "t0": 1797431738397
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 61.78,
+   "t0": 1797432339745
   }
  ],
  "sent": {
@@ -51,7 +57,7 @@
   "SOXLBUSDT|high": 1797424531866,
   "PEPEUSDT|high": 1797426060804,
   "ENAUSDT|high": 1797426327580,
-  "HYPEUSDT|low": 1797428434050,
+  "HYPEUSDT|low": 1797432339745,
   "SOLUSDT|low": 1797431131767,
   "XRPUSDT|low": 1797431131767,
   "NVDABUSDT|high": 1797431738397
