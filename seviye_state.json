@@ -1425,16 +1425,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "DOGEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.04407,
-   "level": 0.04397,
-   "t0": 1797403546543,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1457,9 +1447,9 @@
  ],
  "stats": {
   "all": {
-   "n": 225,
-   "win": 118,
-   "sum": 20.196843129162126
+   "n": 226,
+   "win": 119,
+   "sum": 20.71874011123609
   },
   "kirdi_dip": {
    "n": 56,
@@ -1482,9 +1472,9 @@
    "sum": 14.376859784347962
   },
   "yaklasiyor_dip": {
-   "n": 38,
-   "win": 26,
-   "sum": 2.603027314997487
+   "n": 39,
+   "win": 27,
+   "sum": 3.1249242970714532
   },
   "yaklasiyor_zirve": {
    "n": 22,
