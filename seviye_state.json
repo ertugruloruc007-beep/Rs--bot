@@ -368,6 +368,12 @@
      0.06497,
      0.04518
     ]
+   },
+   "MRVLUSDT": {
+    "D": [
+     155.04,
+     147.99
+    ]
    }
   }
  },
@@ -512,7 +518,8 @@
   "2026-12-15|ZECUSDT|D|retest_dip": 1797355862,
   "2026-12-16|ENAUSDT|D|kirdi_dip": 1797380737,
   "2026-12-16|ENAUSDT|D|retest_dip": 1797381348,
-  "2026-12-16|KORUUSDT|D|kirdi_dip": 1797381960
+  "2026-12-16|KORUUSDT|D|kirdi_dip": 1797381960,
+  "2026-12-16|ANTUSDT|D|kirdi_zirve": 1797393049
  },
  "breaks": {
   "2026-12-08|ENAUSDT|D|1": {
@@ -1378,30 +1385,48 @@
    "away": 9.713664371148962,
    "retested": false,
    "t": 1797384338201
+  },
+  "2026-12-16|ANTUSDT|D|1": {
+   "level": 131.84,
+   "away": 1.304611650485436,
+   "retested": false,
+   "t": 1797393049828
+  },
+  "2026-12-16|AMDUSDT|D|1": {
+   "level": 426.83,
+   "away": 0.3139423189560321,
+   "retested": false,
+   "t": 1797393049828
+  },
+  "2026-12-16|TAOUSDT|D|1": {
+   "level": 150.33,
+   "away": 0.2793853522250965,
+   "retested": false,
+   "t": 1797393049828
   }
  },
  "signals": [
   {
-   "sym": "KORUUSDT",
-   "kind": "kirdi_dip",
+   "sym": "ANTUSDT",
+   "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 5.38,
-   "level": 5.433,
-   "t0": 1797381960954,
+   "d": 1,
+   "entry": 133.56,
+   "level": 131.84,
+   "t0": 1797393049828,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 223,
+   "n": 224,
    "win": 118,
-   "sum": 43.74119204525828
+   "sum": 39.373162305481316
   },
   "kirdi_dip": {
-   "n": 54,
+   "n": 55,
    "win": 25,
-   "sum": 17.25977719837857
+   "sum": 12.8917474586016
   },
   "kirdi_zirve": {
    "n": 34,
