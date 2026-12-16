@@ -1382,16 +1382,6 @@
  },
  "signals": [
   {
-   "sym": "ENAUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.0967,
-   "level": 0.0965,
-   "t0": 1797381348737,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "KORUUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1404,9 +1394,9 @@
  ],
  "stats": {
   "all": {
-   "n": 222,
-   "win": 117,
-   "sum": 42.603653265527164
+   "n": 223,
+   "win": 118,
+   "sum": 43.74119204525828
   },
   "kirdi_dip": {
    "n": 54,
@@ -1424,9 +1414,9 @@
    "sum": -9.391906074187528
   },
   "retest_dip": {
-   "n": 41,
-   "win": 21,
-   "sum": 13.239321004616844
+   "n": 42,
+   "win": 22,
+   "sum": 14.376859784347962
   },
   "yaklasiyor_dip": {
    "n": 38,
