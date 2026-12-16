@@ -1428,26 +1428,6 @@
  },
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7358,
-   "level": 0.732,
-   "t0": 1797405650094,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04394,
-   "level": 0.04397,
-   "t0": 1797405650094,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1460,14 +1440,14 @@
  ],
  "stats": {
   "all": {
-   "n": 227,
-   "win": 120,
-   "sum": 20.965820075297174
+   "n": 229,
+   "win": 121,
+   "sum": 21.658299862221522
   },
   "kirdi_dip": {
-   "n": 56,
+   "n": 57,
    "win": 25,
-   "sum": -6.28457171771759
+   "sum": -6.421121558409436
   },
   "kirdi_zirve": {
    "n": 35,
@@ -1485,9 +1465,9 @@
    "sum": 14.376859784347962
   },
   "yaklasiyor_dip": {
-   "n": 39,
-   "win": 27,
-   "sum": 3.1249242970714532
+   "n": 40,
+   "win": 28,
+   "sum": 3.953953924687649
   },
   "yaklasiyor_zirve": {
    "n": 22,
