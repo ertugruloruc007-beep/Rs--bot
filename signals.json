@@ -24,6 +24,18 @@
    "d": -1,
    "entry": 134.65,
    "t0": 1797398135780
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.04151,
+   "t0": 1797402035411
+  },
+  {
+   "sym": "EDENUSDT",
+   "d": -1,
+   "entry": 0.06539,
+   "t0": 1797402035411
   }
  ],
  "sent": {
@@ -31,7 +43,9 @@
   "EDENUSDT|low": 1797390631929,
   "ANTBUSDT|high": 1797398135780,
   "SOXLBUSDT|high": 1797397258898,
-  "NVDABUSDT|high": 1797398135780
+  "NVDABUSDT|high": 1797398135780,
+  "STRKUSDT|low": 1797402035411,
+  "EDENUSDT|high": 1797402035411
  },
  "stats": {
   "n": 1081,
