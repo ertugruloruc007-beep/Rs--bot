@@ -519,7 +519,9 @@
   "2026-12-16|KORUUSDT|D|kirdi_dip": 1797381960,
   "2026-12-16|ANTUSDT|D|kirdi_zirve": 1797393049,
   "2026-12-16|EDENUSDT|D|kirdi_dip": 1797396941,
-  "2026-12-16|DOGEUSDT|D|yaklasiyor_dip": 1797403546
+  "2026-12-16|DOGEUSDT|D|yaklasiyor_dip": 1797403546,
+  "2026-12-16|XRPUSDT|D|yaklasiyor_dip": 1797405650,
+  "2026-12-16|DOGEUSDT|D|kirdi_dip": 1797405650
  },
  "breaks": {
   "2026-12-08|ENAUSDT|D|1": {
@@ -1430,6 +1432,26 @@
    "entry": 0.04407,
    "level": 0.04397,
    "t0": 1797403546543,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.7358,
+   "level": 0.732,
+   "t0": 1797405650094,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.04394,
+   "level": 0.04397,
+   "t0": 1797405650094,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
