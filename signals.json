@@ -24,6 +24,18 @@
    "d": -1,
    "entry": 0.04106,
    "t0": 1797408640958
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1360.97,
+   "t0": 1797412834728
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": -1,
+   "entry": 2.256,
+   "t0": 1797412834728
   }
  ],
  "sent": {
@@ -33,11 +45,12 @@
   "NVDABUSDT|high": 1797398135780,
   "STRKUSDT|low": 1797408640958,
   "EDENUSDT|high": 1797405636202,
-  "NEARUSDT|low": 1797406834584,
+  "NEARUSDT|low": 1797412834728,
   "DOGEUSDT|low": 1797403234127,
   "BTCUSDT|low": 1797404730229,
   "XRPUSDT|low": 1797405033836,
-  "TRXUSDT|high": 1797407435475
+  "TRXUSDT|high": 1797407435475,
+  "ETHUSDT|low": 1797412834728
  },
  "stats": {
   "n": 1091,
