@@ -1442,23 +1442,12 @@
    "t": 1797437749757
   }
  },
- "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1347.85,
-   "level": 1351.2,
-   "t0": 1797450045877,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 245,
+   "n": 246,
    "win": 134,
-   "sum": 39.720109158658744
+   "sum": 39.4292756089314
   },
   "kirdi_dip": {
    "n": 63,
@@ -1476,9 +1465,9 @@
    "sum": -9.391906074187528
   },
   "retest_dip": {
-   "n": 46,
+   "n": 47,
    "win": 26,
-   "sum": 20.09729290187695
+   "sum": 19.80645935214961
   },
   "yaklasiyor_dip": {
    "n": 46,
