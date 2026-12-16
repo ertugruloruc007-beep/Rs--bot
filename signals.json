@@ -48,12 +48,18 @@
    "d": -1,
    "entry": 0.03899,
    "t0": 1797442260699
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1315.04,
+   "t0": 1797443727973
   }
  ],
  "sent": {
   "NEARUSDT|low": 1797441336252,
   "DOGEUSDT|low": 1797438939568,
-  "ETHUSDT|low": 1797431131767,
+  "ETHUSDT|low": 1797443727973,
   "SOXLBUSDT|high": 1797433837972,
   "PEPEUSDT|high": 1797426060804,
   "ENAUSDT|high": 1797426327580,
