@@ -24,11 +24,17 @@
    "d": -1,
    "entry": 0.05279,
    "t0": 1797384937098
+  },
+  {
+   "sym": "LTCUSDT",
+   "d": -1,
+   "entry": 41.5,
+   "t0": 1797386724953
   }
  ],
  "sent": {
   "NEARUSDT|high": 1797366330306,
-  "LTCUSDT|high": 1797365737606,
+  "LTCUSDT|high": 1797386724953,
   "BTCUSDT|low": 1797377726898,
   "ENAUSDT|low": 1797377726898,
   "DOGEUSDT|low": 1797378643868,
