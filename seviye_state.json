@@ -536,7 +536,10 @@
   "2026-12-16|XRPUSDT|D|kirdi_dip": 1797431463,
   "2026-12-16|BTCUSDT|D|kirdi_dip": 1797431748,
   "2026-12-16|SOLUSDT|D|kirdi_dip": 1797431748,
-  "2026-12-16|BNBUSDT|D|yaklasiyor_dip": 1797434739
+  "2026-12-16|BNBUSDT|D|yaklasiyor_dip": 1797434739,
+  "2026-12-16|ZECUSDT|D|yaklasiyor_dip": 1797438663,
+  "2026-12-16|BNBUSDT|D|kirdi_dip": 1797438663,
+  "2026-12-16|ENAUSDT|D|yaklasiyor_dip": 1797438663
  },
  "breaks": {
   "2026-12-08|STRKUSDT|D|-1": {
@@ -1411,13 +1414,13 @@
   },
   "2026-12-16|BTCUSDT|D|-1": {
    "level": 43675.0,
-   "away": 2.1855752718946833,
+   "away": 2.2869834001144738,
    "retested": true,
    "t": 1797417951295
   },
   "2026-12-16|NEARUSDT|D|-1": {
    "level": 2.228,
-   "away": 3.6355475763016334,
+   "away": 3.9497307001795363,
    "retested": true,
    "t": 1797421544174
   },
@@ -1429,19 +1432,19 @@
   },
   "2026-12-16|ETHUSDT|D|-1": {
    "level": 1351.2,
-   "away": 2.7952930728241547,
+   "away": 3.021758436944949,
    "retested": false,
    "t": 1797431147211
   },
   "2026-12-16|SOLUSDT|D|-1": {
    "level": 54.65,
-   "away": 2.0860018298261678,
+   "away": 2.232387923147299,
    "retested": true,
    "t": 1797431147211
   },
   "2026-12-16|BNBUSDT|D|-1": {
    "level": 417.57,
-   "away": 0.01436884833680635,
+   "away": 0.052685777234947544,
    "retested": false,
    "t": 1797437749757
   }
@@ -1515,6 +1518,36 @@
    "entry": 420.19,
    "level": 417.57,
    "t0": 1797434739806,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 597.36,
+   "level": 595.01,
+   "t0": 1797438663769,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 417.35,
+   "level": 417.57,
+   "t0": 1797438663769,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.0965,
+   "level": 0.0965,
+   "t0": 1797438663769,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
