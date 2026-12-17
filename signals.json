@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.327,
-   "t0": 1797503459483
-  },
-  {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.2782,
-   "t0": 1797503459483
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1422.32,
