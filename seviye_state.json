@@ -402,7 +402,6 @@
   }
  },
  "sent": {
-  "2026-12-09|ETHUSDT|D|retest_zirve": 1796844945,
   "2026-12-09|BNBUSDT|D|retest_zirve": 1796846149,
   "2026-12-10|ZECUSDT|D|yaklasiyor_zirve": 1796860871,
   "2026-12-10|PEPEUSDT|D|kirdi_dip": 1796867741,
@@ -1456,7 +1455,7 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 4.225539856038398,
+   "away": 4.278858970941085,
    "retested": false,
    "t": 1797488445736
   },
