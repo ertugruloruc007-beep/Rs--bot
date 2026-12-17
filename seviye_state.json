@@ -402,7 +402,6 @@
   }
  },
  "sent": {
-  "2026-12-09|SOLUSDT|D|retest_zirve": 1796843446,
   "2026-12-09|ETHUSDT|D|kirdi_zirve": 1796843749,
   "2026-12-09|SOLUSDT|D|kirdi_zirve": 1796843749,
   "2026-12-09|PEPEUSDT|D|yaklasiyor_dip": 1796843749,
@@ -552,12 +551,6 @@
   "2026-12-17|NEARUSDT|D|yaklasiyor_zirve": 1797529548
  },
  "breaks": {
-  "2026-12-09|PEPEUSDT|D|-1": {
-   "level": 3.56e-06,
-   "away": 0.28089887640449174,
-   "retested": false,
-   "t": 1796843446081
-  },
   "2026-12-09|DOGEUSDT|D|1": {
    "level": 0.04939,
    "away": 0.3037052034824809,
