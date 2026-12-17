@@ -520,7 +520,8 @@
   "2026-12-16|ETHUSDT|D|retest_dip": 1797450045,
   "2026-12-17|ENAUSDT|D|yaklasiyor_zirve": 1797467138,
   "2026-12-17|HYPEUSDT|D|yaklasiyor_zirve": 1797468047,
-  "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657
+  "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657,
+  "2026-12-17|BTCUSDT|D|yaklasiyor_zirve": 1797479450
  },
  "breaks": {
   "2026-12-09|BTCUSDT|D|1": {
@@ -1478,7 +1479,18 @@
    "t": 1797474657735
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 45051.8,
+   "level": 45239.99,
+   "t0": 1797479450681,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 249,
