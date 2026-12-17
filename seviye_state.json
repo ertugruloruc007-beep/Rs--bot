@@ -62,6 +62,12 @@
      0.1024,
      0.0947
     ]
+   },
+   "PEPEUSDT": {
+    "D": [
+     3.67e-06,
+     3.45e-06
+    ]
    }
   }
  },
@@ -215,7 +221,8 @@
   "2026-12-16|XRPUSDT|D|retest_dip": 1797447942,
   "2026-12-16|ETHUSDT|D|retest_dip": 1797450045,
   "2026-12-17|ENAUSDT|D|yaklasiyor_zirve": 1797467138,
-  "2026-12-17|HYPEUSDT|D|yaklasiyor_zirve": 1797468047
+  "2026-12-17|HYPEUSDT|D|yaklasiyor_zirve": 1797468047,
+  "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657
  },
  "breaks": {
   "2026-12-09|STRKUSDT|D|-1": {
@@ -1132,9 +1139,15 @@
   },
   "2026-12-17|HYPEUSDT|D|1": {
    "level": 64.62,
-   "away": 0.09285051067781225,
+   "away": 0.1547508511296724,
    "retested": false,
    "t": 1797468353267
+  },
+  "2026-12-17|PEPEUSDT|D|1": {
+   "level": 3.67e-06,
+   "away": 0.5449591280653898,
+   "retested": false,
+   "t": 1797468657203
   }
  },
  "signals": [
@@ -1156,6 +1169,16 @@
    "entry": 64.59,
    "level": 64.62,
    "t0": 1797468047848,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 64.72,
+   "level": 64.62,
+   "t0": 1797468657203,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
