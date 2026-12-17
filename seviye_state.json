@@ -577,7 +577,8 @@
   "2026-12-17|HYPEUSDT|D|retest_zirve": 1797542159,
   "2026-12-17|MUUSDT|D|kirdi_zirve": 1797542461,
   "2026-12-17|MUUUSDT|D|kirdi_zirve": 1797542461,
-  "2026-12-17|MUUSDT|D|retest_zirve": 1797543075
+  "2026-12-17|MUUSDT|D|retest_zirve": 1797543075,
+  "2026-12-17|BNBUSDT|D|retest_zirve": 1797550266
  },
  "breaks": {
   "2026-12-09|DOGEUSDT|D|1": {
@@ -1591,7 +1592,7 @@
   "2026-12-17|BNBUSDT|D|1": {
    "level": 437.27,
    "away": 2.385253962082925,
-   "retested": false,
+   "retested": true,
    "t": 1797510945421
   },
   "2026-12-17|SPCXUSDT|D|1": {
@@ -1631,6 +1632,16 @@
    "level": 818.28,
    "t0": 1797543075343,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 438.3,
+   "level": 437.27,
+   "t0": 1797550266672,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
