@@ -378,8 +378,6 @@
   }
  },
  "sent": {
-  "2026-12-09|ETHUSDT|D|kirdi_dip": 1796786974,
-  "2026-12-09|XRPUSDT|D|kirdi_dip": 1796786974,
   "2026-12-09|EDENUSDT|D|retest_zirve": 1796791553,
   "2026-12-09|NEARUSDT|D|retest_dip": 1796800245,
   "2026-12-09|BTCUSDT|D|yaklasiyor_zirve": 1796800548,
@@ -525,18 +523,6 @@
   "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657
  },
  "breaks": {
-  "2026-12-09|ETHUSDT|D|-1": {
-   "level": 1407.0,
-   "away": 0.19474058280028494,
-   "retested": false,
-   "t": 1796786974288
-  },
-  "2026-12-09|XRPUSDT|D|-1": {
-   "level": 0.7821,
-   "away": 0.21736350850275346,
-   "retested": false,
-   "t": 1796786974288
-  },
   "2026-12-09|BTCUSDT|D|1": {
    "level": 48168.0,
    "away": 5.850606211592764,
