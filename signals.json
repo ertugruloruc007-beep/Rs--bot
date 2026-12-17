@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": 0,
-   "entry": 1397.07,
-   "t0": 1797481239528
-  },
-  {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04495,
-   "t0": 1797481239528
-  },
-  {
    "sym": "NEARUSDT",
    "d": 0,
    "entry": 2.302,
@@ -54,12 +42,18 @@
    "d": 0,
    "entry": 38.69,
    "t0": 1797488140100
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 666.5,
+   "t0": 1797488731748
   }
  ],
  "sent": {
   "BNBUSDT|high": 1797469532285,
   "BTCUSDT|high": 1797467735337,
-  "ZECUSDT|high": 1797475235794,
+  "ZECUSDT|high": 1797488731748,
   "NEARUSDT|high": 1797481529069,
   "ETHUSDT|high": 1797485135613,
   "DOGEUSDT|high": 1797485135613,
