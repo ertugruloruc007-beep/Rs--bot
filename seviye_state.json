@@ -1408,7 +1408,7 @@
   },
   "2026-12-17|ENAUSDT|D|1": {
    "level": 0.1024,
-   "away": 8.59374999999999,
+   "away": 8.691406249999991,
    "retested": false,
    "t": 1797465942288
   },
@@ -1551,16 +1551,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1408.06,
-   "level": 1414.79,
-   "t0": 1797489949526,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SOLUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1583,9 +1573,9 @@
  ],
  "stats": {
   "all": {
-   "n": 250,
+   "n": 251,
    "win": 135,
-   "sum": 36.79595223892325
+   "sum": 36.58431353034548
   },
   "kirdi_dip": {
    "n": 63,
@@ -1613,9 +1603,9 @@
    "sum": 7.073927351395594
   },
   "yaklasiyor_zirve": {
-   "n": 25,
+   "n": 26,
    "win": 12,
-   "sum": 8.55136491965535
+   "sum": 8.339726211077584
   }
  },
  "perps": {
