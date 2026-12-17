@@ -72,12 +72,18 @@
    "d": 0,
    "entry": 0.1129,
    "t0": 1797507646246
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.04604,
+   "t0": 1797508255894
   }
  ],
  "sent": {
   "ZECUSDT|high": 1797488731748,
   "ETHUSDT|high": 1797503730983,
-  "DOGEUSDT|high": 1797502835811,
+  "DOGEUSDT|high": 1797508255894,
   "SOLUSDT|high": 1797502835811,
   "ENAUSDT|high": 1797507646246,
   "XRPUSDT|high": 1797507646246,
