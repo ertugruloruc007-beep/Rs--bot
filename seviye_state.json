@@ -1467,7 +1467,7 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 2.479338842975215,
+   "away": 2.4926686217008864,
    "retested": false,
    "t": 1797488445736
   },
@@ -1576,16 +1576,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 45687.77,
-   "level": 45239.99,
-   "t0": 1797506156935,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "EWYUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1608,9 +1598,9 @@
  ],
  "stats": {
   "all": {
-   "n": 256,
+   "n": 257,
    "win": 137,
-   "sum": 36.6831369706991
+   "sum": 36.50424883499015
   },
   "kirdi_dip": {
    "n": 63,
@@ -1618,9 +1608,9 @@
    "sum": 2.8002811937908554
   },
   "kirdi_zirve": {
-   "n": 37,
+   "n": 38,
    "win": 19,
-   "sum": 7.7575701432248785
+   "sum": 7.5786820075159245
   },
   "retest_zirve": {
    "n": 35,
