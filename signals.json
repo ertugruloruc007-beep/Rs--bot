@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.28,
-   "t0": 1797472869854
-  },
-  {
    "sym": "ZECUSDT",
    "d": 0,
    "entry": 660.89,
@@ -36,6 +30,12 @@
    "d": 0,
    "entry": 0.1049,
    "t0": 1797478834255
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 0,
+   "entry": 55.52,
+   "t0": 1797480339532
   }
  ],
  "sent": {
@@ -50,7 +50,7 @@
   "DOGEUSDT|high": 1797475235794,
   "HYPEUSDT|high": 1797468034758,
   "PEPEUSDT|high": 1797478834255,
-  "SOLUSDT|high": 1797476735569,
+  "SOLUSDT|high": 1797480339532,
   "ENAUSDT|high": 1797478834255,
   "XRPUSDT|high": 1797471942973
  },
