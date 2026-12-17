@@ -2,24 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": -1,
-   "entry": 44477.39,
-   "t0": 1797467735337
-  },
-  {
-   "sym": "ETHUSDT",
-   "d": -1,
-   "entry": 1373.6,
-   "t0": 1797467735337
-  },
-  {
-   "sym": "DOGEUSDT",
-   "d": -1,
-   "entry": 0.04431,
-   "t0": 1797467735337
-  },
-  {
    "sym": "HYPEUSDT",
    "d": -1,
    "entry": 64.59,
@@ -60,6 +42,18 @@
    "d": 0,
    "entry": 2.28,
    "t0": 1797472869854
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 660.89,
+   "t0": 1797475235794
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.04469,
+   "t0": 1797475235794
   }
  ],
  "sent": {
@@ -68,10 +62,10 @@
   "BNBUSDT|high": 1797469532285,
   "NVDABUSDT|high": 1797460244496,
   "BTCUSDT|high": 1797467735337,
-  "ZECUSDT|high": 1797463846406,
+  "ZECUSDT|high": 1797475235794,
   "NEARUSDT|high": 1797472869854,
   "ETHUSDT|high": 1797467735337,
-  "DOGEUSDT|high": 1797467735337,
+  "DOGEUSDT|high": 1797475235794,
   "HYPEUSDT|high": 1797468034758,
   "PEPEUSDT|high": 1797471351241,
   "SOLUSDT|high": 1797471635404,
@@ -79,8 +73,8 @@
   "XRPUSDT|high": 1797471942973
  },
  "stats": {
-  "n": 1135,
+  "n": 1138,
   "win": 570,
-  "sum": 232.48253145158
+  "sum": 229.80824096824654
  }
 }
