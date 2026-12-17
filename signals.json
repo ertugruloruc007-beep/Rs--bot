@@ -36,6 +36,18 @@
    "d": 0,
    "entry": 2.302,
    "t0": 1797481529069
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 0,
+   "entry": 1400.05,
+   "t0": 1797485135613
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.0451,
+   "t0": 1797485135613
   }
  ],
  "sent": {
@@ -43,8 +55,8 @@
   "BTCUSDT|high": 1797467735337,
   "ZECUSDT|high": 1797475235794,
   "NEARUSDT|high": 1797481529069,
-  "ETHUSDT|high": 1797481239528,
-  "DOGEUSDT|high": 1797481239528,
+  "ETHUSDT|high": 1797485135613,
+  "DOGEUSDT|high": 1797485135613,
   "HYPEUSDT|high": 1797468034758,
   "PEPEUSDT|high": 1797478834255,
   "SOLUSDT|high": 1797480339532,
