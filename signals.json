@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": 0,
-   "entry": 55.29,
-   "t0": 1797476735569
-  },
-  {
    "sym": "PEPEUSDT",
    "d": 0,
    "entry": 3.8e-06,
@@ -45,7 +39,6 @@
   }
  ],
  "sent": {
-  "SOXLBUSDT|high": 1797462638946,
   "BNBUSDT|high": 1797469532285,
   "BTCUSDT|high": 1797467735337,
   "ZECUSDT|high": 1797475235794,
