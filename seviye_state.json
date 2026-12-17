@@ -1501,19 +1501,15 @@
    "away": 0.8947815296192122,
    "retested": false,
    "t": 1797472541039
+  },
+  "2026-12-17|ZECUSDT|D|1": {
+   "level": 659.23,
+   "away": 0.06826145654778025,
+   "retested": false,
+   "t": 1797474657735
   }
  },
  "signals": [
-  {
-   "sym": "ENAUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.102,
-   "level": 0.1024,
-   "t0": 1797467138988,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "HYPEUSDT",
    "kind": "yaklasiyor_zirve",
@@ -1537,9 +1533,9 @@
  ],
  "stats": {
   "all": {
-   "n": 246,
+   "n": 247,
    "win": 134,
-   "sum": 39.4292756089314
+   "sum": 37.17437364814707
   },
   "kirdi_dip": {
    "n": 63,
@@ -1567,9 +1563,9 @@
    "sum": 7.073927351395594
   },
   "yaklasiyor_zirve": {
-   "n": 22,
+   "n": 23,
    "win": 12,
-   "sum": 13.919546138860031
+   "sum": 11.664644178075704
   }
  },
  "perps": {
