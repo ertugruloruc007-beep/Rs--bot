@@ -548,7 +548,8 @@
   "2026-12-17|INTCUSDT|D|kirdi_zirve": 1797509142,
   "2026-12-17|BTCUSDT|D|retest_zirve": 1797517869,
   "2026-12-17|BNBUSDT|D|kirdi_zirve": 1797519678,
-  "2026-12-17|ZECUSDT|D|kirdi_zirve": 1797521052
+  "2026-12-17|ZECUSDT|D|kirdi_zirve": 1797521052,
+  "2026-12-17|NEARUSDT|D|yaklasiyor_zirve": 1797529548
  },
  "breaks": {
   "2026-12-09|PEPEUSDT|D|-1": {
@@ -1351,7 +1352,7 @@
   },
   "2026-12-17|ENAUSDT|D|1": {
    "level": 0.1024,
-   "away": 16.21093749999999,
+   "away": 16.406249999999993,
    "retested": false,
    "t": 1797465942288
   },
@@ -1465,7 +1466,7 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 3.719008264462815,
+   "away": 3.985603838976278,
    "retested": false,
    "t": 1797488445736
   },
@@ -1592,6 +1593,16 @@
    "level": 54.59,
    "t0": 1797509142082,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.368,
+   "level": 2.379,
+   "t0": 1797529548600,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
