@@ -386,6 +386,18 @@
      683.01,
      653.09
     ]
+   },
+   "INITUSDT": {
+    "D": [
+     0.18398,
+     0.15233
+    ]
+   },
+   "EWJUSDT": {
+    "D": [
+     87.02,
+     84.09
+    ]
    }
   }
  },
@@ -536,7 +548,9 @@
   "2026-12-17|XRPUSDT|D|kirdi_zirve": 1797492343,
   "2026-12-17|SOLUSDT|D|retest_zirve": 1797499536,
   "2026-12-17|ZECUSDT|D|retest_zirve": 1797501343,
-  "2026-12-17|BTCUSDT|D|kirdi_zirve": 1797506156
+  "2026-12-17|BTCUSDT|D|kirdi_zirve": 1797506156,
+  "2026-12-17|EWYUSDT|D|yaklasiyor_zirve": 1797509142,
+  "2026-12-17|INTCUSDT|D|kirdi_zirve": 1797509142
  },
  "breaks": {
   "2026-12-09|SNDKUSDT|D|-1": {
@@ -1411,7 +1425,7 @@
   },
   "2026-12-17|ENAUSDT|D|1": {
    "level": 0.1024,
-   "away": 10.44921875,
+   "away": 10.830078124999988,
    "retested": false,
    "t": 1797465942288
   },
@@ -1429,49 +1443,49 @@
   },
   "2026-12-17|QQQUSDT|D|1": {
    "level": 643.39,
-   "away": 0.4709429739349342,
+   "away": 1.373972240787086,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|BZUSDT|D|1": {
    "level": 85.23,
-   "away": 1.4783526927138224,
+   "away": 1.7130118502874503,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|CLUSDT|D|1": {
    "level": 78.59,
-   "away": 1.2851507825422965,
+   "away": 1.9213640412266075,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|TQQQUSDT|D|1": {
    "level": 46.24,
-   "away": 1.3192041522491336,
+   "away": 4.022491349480967,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|GOOGLUSDT|D|1": {
    "level": 268.05,
-   "away": 0.671516508114162,
+   "away": 1.6302928558104848,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|AMDUSDT|D|1": {
    "level": 461.13,
-   "away": 0.6505757595471993,
+   "away": 2.1447314206405976,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|SQQQUSDT|D|-1": {
    "level": 46.98,
-   "away": 1.42613878246061,
+   "away": 4.1932737335036165,
    "retested": false,
    "t": 1797472541039
   },
   "2026-12-17|JASMYUSDT|D|1": {
    "level": 0.002659,
-   "away": 0.6769462203836112,
+   "away": 7.295975930801059,
    "retested": false,
    "t": 1797472541039
   },
@@ -1489,31 +1503,31 @@
   },
   "2026-12-17|SOXLUSDT|D|1": {
    "level": 37.36,
-   "away": 1.204496788008573,
+   "away": 5.781584582441123,
    "retested": false,
    "t": 1797483943648
   },
   "2026-12-17|SOXSUSDT|D|-1": {
    "level": 42.02,
-   "away": 0.45216563541172017,
+   "away": 5.473584007615432,
    "retested": false,
    "t": 1797483943648
   },
   "2026-12-17|NBISUSDT|D|1": {
    "level": 94.63,
-   "away": 0.9299376519074393,
+   "away": 3.561238507872773,
    "retested": false,
    "t": 1797483943648
   },
   "2026-12-17|SUIUSDT|D|1": {
    "level": 0.5395,
-   "away": 0.11121408711770991,
+   "away": 4.430027803521785,
    "retested": false,
    "t": 1797483943648
   },
   "2026-12-17|ADAUSDT|D|1": {
    "level": 0.1225,
-   "away": 0.326530612244896,
+   "away": 6.040816326530604,
    "retested": false,
    "t": 1797483943648
   },
@@ -1546,19 +1560,87 @@
    "away": 1.8801376882788354,
    "retested": false,
    "t": 1797503467343
+  },
+  "2026-12-17|ANTUSDT|D|1": {
+   "level": 135.38,
+   "away": 0.1034126163392043,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|MUUSDT|D|1": {
+   "level": 818.28,
+   "away": 0.5865962751136613,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|SKHYNIXUSDT|D|1": {
+   "level": 920.5,
+   "away": 0.4399782726778875,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|XAGUSDT|D|1": {
+   "level": 42.94,
+   "away": 0.7685142058686666,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|SKHYUSDT|D|1": {
+   "level": 129.81,
+   "away": 1.0322779446883934,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|MSTRUSDT|D|1": {
+   "level": 57.36,
+   "away": 0.22663877266388172,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|ORCLUSDT|D|1": {
+   "level": 115.72,
+   "away": 0.40615278257863713,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|WLDUSDT|D|1": {
+   "level": 0.2034,
+   "away": 0.5899705014749296,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|MUUUSDT|D|1": {
+   "level": 15.85,
+   "away": 1.0094637223974883,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|DRAMUSDT|D|1": {
+   "level": 41.98,
+   "away": 0.8099094807051059,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|INTCUSDT|D|1": {
+   "level": 54.59,
+   "away": 1.2822861329913826,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|TSLAUSDT|D|1": {
+   "level": 374.68,
+   "away": 0.563147218960183,
+   "retested": false,
+   "t": 1797509142082
+  },
+  "2026-12-17|EWJUSDT|D|1": {
+   "level": 87.02,
+   "away": 0.47115605607907474,
+   "retested": false,
+   "t": 1797509142082
   }
  },
  "signals": [
-  {
-   "sym": "DOGEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04506,
-   "level": 0.04515,
-   "t0": 1797483943648,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "BTCUSDT",
    "kind": "kirdi_zirve",
@@ -1568,13 +1650,33 @@
    "level": 45239.99,
    "t0": 1797506156935,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "EWYUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 124.39,
+   "level": 124.85,
+   "t0": 1797509142082,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "INTCUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 55.29,
+   "level": 54.59,
+   "t0": 1797509142082,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 255,
+   "n": 256,
    "win": 137,
-   "sum": 37.48207172436088
+   "sum": 36.6831369706991
   },
   "kirdi_dip": {
    "n": 63,
@@ -1602,9 +1704,9 @@
    "sum": 7.073927351395594
   },
   "yaklasiyor_zirve": {
-   "n": 27,
+   "n": 28,
    "win": 12,
-   "sum": 8.054622861113218
+   "sum": 7.255688107451445
   }
  },
  "perps": {
