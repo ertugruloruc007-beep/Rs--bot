@@ -578,7 +578,8 @@
   "2026-12-17|MUUSDT|D|kirdi_zirve": 1797542461,
   "2026-12-17|MUUUSDT|D|kirdi_zirve": 1797542461,
   "2026-12-17|MUUSDT|D|retest_zirve": 1797543075,
-  "2026-12-17|BNBUSDT|D|retest_zirve": 1797550266
+  "2026-12-17|BNBUSDT|D|retest_zirve": 1797550266,
+  "2026-12-17|ETHUSDT|D|kirdi_zirve": 1797550848
  },
  "breaks": {
   "2026-12-09|DOGEUSDT|D|1": {
@@ -1600,6 +1601,12 @@
    "away": 0.32311242993734296,
    "retested": false,
    "t": 1797542461504
+  },
+  "2026-12-17|DOGEUSDT|D|1": {
+   "level": 0.04515,
+   "away": 0.7308970099667706,
+   "retested": false,
+   "t": 1797550848862
   }
  },
  "signals": [
@@ -1641,6 +1648,16 @@
    "entry": 438.3,
    "level": 437.27,
    "t0": 1797550266672,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1433.69,
+   "level": 1414.79,
+   "t0": 1797550848862,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
