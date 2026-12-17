@@ -543,7 +543,8 @@
   "2026-12-17|BTCUSDT|D|retest_zirve": 1797517869,
   "2026-12-17|BNBUSDT|D|kirdi_zirve": 1797519678,
   "2026-12-17|ZECUSDT|D|kirdi_zirve": 1797521052,
-  "2026-12-17|NEARUSDT|D|yaklasiyor_zirve": 1797529548
+  "2026-12-17|NEARUSDT|D|yaklasiyor_zirve": 1797529548,
+  "2026-12-17|HYPEUSDT|D|retest_zirve": 1797542159
  },
  "breaks": {
   "2026-12-09|DOGEUSDT|D|1": {
@@ -1347,7 +1348,7 @@
   "2026-12-17|HYPEUSDT|D|1": {
    "level": 64.62,
    "away": 3.4818941504178267,
-   "retested": false,
+   "retested": true,
    "t": 1797468353267
   },
   "2026-12-17|PEPEUSDT|D|1": {
@@ -1561,7 +1562,18 @@
    "t": 1797510945421
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "HYPEUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 64.56,
+   "level": 64.62,
+   "t0": 1797542159687,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 261,
