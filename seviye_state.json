@@ -66,7 +66,6 @@
   }
  },
  "sent": {
-  "2026-12-09|ENAUSDT|D|yaklasiyor_zirve": 1796776861,
   "2026-12-09|STRKUSDT|D|kirdi_dip": 1796778338,
   "2026-12-09|NEARUSDT|D|yaklasiyor_dip": 1796783464,
   "2026-12-09|XRPUSDT|D|yaklasiyor_dip": 1796784345,
@@ -1130,6 +1129,12 @@
    "away": 0.29296874999999484,
    "retested": false,
    "t": 1797465942288
+  },
+  "2026-12-17|HYPEUSDT|D|1": {
+   "level": 64.62,
+   "away": 0.09285051067781225,
+   "retested": false,
+   "t": 1797468353267
   }
  },
  "signals": [
