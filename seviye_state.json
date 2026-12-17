@@ -579,15 +579,11 @@
   "2026-12-17|MUUUSDT|D|kirdi_zirve": 1797542461,
   "2026-12-17|MUUSDT|D|retest_zirve": 1797543075,
   "2026-12-17|BNBUSDT|D|retest_zirve": 1797550266,
-  "2026-12-17|ETHUSDT|D|kirdi_zirve": 1797550848
+  "2026-12-17|ETHUSDT|D|kirdi_zirve": 1797550848,
+  "2026-12-17|XAGUSDT|D|kirdi_zirve": 1797551156,
+  "2026-12-17|SKHYUSDT|D|retest_zirve": 1797551156
  },
  "breaks": {
-  "2026-12-09|DOGEUSDT|D|1": {
-   "level": 0.04939,
-   "away": 0.3037052034824809,
-   "retested": false,
-   "t": 1796859652051
-  },
   "2026-12-10|PEPEUSDT|D|-1": {
    "level": 3.55e-06,
    "away": 0.28169014084506777,
@@ -1539,7 +1535,7 @@
   "2026-12-17|SKHYUSDT|D|1": {
    "level": 129.81,
    "away": 3.1199445343193988,
-   "retested": false,
+   "retested": true,
    "t": 1797509142082
   },
   "2026-12-17|MSTRUSDT|D|1": {
@@ -1604,42 +1600,18 @@
   },
   "2026-12-17|DOGEUSDT|D|1": {
    "level": 0.04515,
-   "away": 0.7308970099667706,
+   "away": 1.1517165005537089,
    "retested": false,
    "t": 1797550848862
+  },
+  "2026-12-17|EWYUSDT|D|1": {
+   "level": 124.85,
+   "away": 0.04004805766921215,
+   "retested": false,
+   "t": 1797551156003
   }
  },
  "signals": [
-  {
-   "sym": "MUUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 826.8,
-   "level": 818.28,
-   "t0": 1797542461504,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "MUUUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 16.07,
-   "level": 15.85,
-   "t0": 1797542461504,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "MUUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 819.71,
-   "level": 818.28,
-   "t0": 1797543075343,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "BNBUSDT",
    "kind": "retest_zirve",
@@ -1659,13 +1631,33 @@
    "level": 1414.79,
    "t0": 1797550848862,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XAGUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 43.42,
+   "level": 42.94,
+   "t0": 1797551156003,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "SKHYUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 130.04,
+   "level": 129.81,
+   "t0": 1797551156003,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 262,
+   "n": 265,
    "win": 139,
-   "sum": 37.04522949240104
+   "sum": 22.107322550064396
   },
   "kirdi_dip": {
    "n": 63,
@@ -1673,14 +1665,14 @@
    "sum": 2.8002811937908554
   },
   "kirdi_zirve": {
-   "n": 40,
+   "n": 42,
    "win": 19,
-   "sum": 6.895759884209573
+   "sum": -4.9922879616173255
   },
   "retest_zirve": {
-   "n": 37,
+   "n": 38,
    "win": 19,
-   "sum": -8.729453964163534
+   "sum": -11.779313060673278
   },
   "retest_dip": {
    "n": 47,
