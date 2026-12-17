@@ -1595,16 +1595,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BTCUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 45299.45,
-   "level": 45239.99,
-   "t0": 1797517869346,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1627,9 +1617,9 @@
  ],
  "stats": {
   "all": {
-   "n": 257,
-   "win": 137,
-   "sum": 36.50424883499015
+   "n": 258,
+   "win": 138,
+   "sum": 37.21061502707417
   },
   "kirdi_dip": {
    "n": 63,
@@ -1642,9 +1632,9 @@
    "sum": 7.5786820075159245
   },
   "retest_zirve": {
-   "n": 35,
-   "win": 18,
-   "sum": -8.010789177313224
+   "n": 36,
+   "win": 19,
+   "sum": -7.304422985229206
   },
   "retest_dip": {
    "n": 47,

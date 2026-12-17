@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
-   "d": 1,
-   "entry": 132.24,
-   "t0": 1797517854199
-  },
-  {
-   "sym": "SOXLBUSDT",
-   "d": 1,
-   "entry": 40.71,
-   "t0": 1797517854199
-  },
-  {
    "sym": "ETHUSDT",
    "d": 1,
    "entry": 1449.25,
@@ -53,15 +41,14 @@
   "NVDABUSDT|high": 1797517854199,
   "SOXLBUSDT|high": 1797517854199,
   "NEARUSDT|high": 1797507328232,
-  "TRXUSDT|low": 1797503459483,
   "BTCUSDT|high": 1797510337154,
   "PEPEUSDT|high": 1797508530335,
   "BNBUSDT|high": 1797519330769,
   "ZECUSDT|high": 1797519664076
  },
  "stats": {
-  "n": 1144,
-  "win": 570,
-  "sum": 224.55611778918225
+  "n": 1146,
+  "win": 572,
+  "sum": 233.97486960863378
  }
 }
