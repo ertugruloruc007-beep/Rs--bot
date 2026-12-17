@@ -550,7 +550,8 @@
   "2026-12-17|EWYUSDT|D|yaklasiyor_zirve": 1797509142,
   "2026-12-17|INTCUSDT|D|kirdi_zirve": 1797509142,
   "2026-12-17|BTCUSDT|D|retest_zirve": 1797517869,
-  "2026-12-17|BNBUSDT|D|kirdi_zirve": 1797519678
+  "2026-12-17|BNBUSDT|D|kirdi_zirve": 1797519678,
+  "2026-12-17|ZECUSDT|D|kirdi_zirve": 1797521052
  },
  "breaks": {
   "2026-12-09|PEPEUSDT|D|-1": {
@@ -1613,6 +1614,16 @@
    "entry": 443.8,
    "level": 437.27,
    "t0": 1797519678562,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 668.0,
+   "level": 659.23,
+   "t0": 1797521052533,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
