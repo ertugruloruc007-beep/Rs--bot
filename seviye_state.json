@@ -390,7 +390,6 @@
   }
  },
  "sent": {
-  "2026-12-09|BTCUSDT|D|kirdi_zirve": 1796800849,
   "2026-12-09|XRPUSDT|D|kirdi_zirve": 1796822738,
   "2026-12-09|XRPUSDT|D|retest_zirve": 1796824537,
   "2026-12-09|ZECUSDT|D|retest_zirve": 1796830554,
@@ -532,7 +531,9 @@
   "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657,
   "2026-12-17|BTCUSDT|D|yaklasiyor_zirve": 1797479450,
   "2026-12-17|DOGEUSDT|D|yaklasiyor_zirve": 1797483943,
-  "2026-12-17|ETHUSDT|D|yaklasiyor_zirve": 1797489949
+  "2026-12-17|ETHUSDT|D|yaklasiyor_zirve": 1797489949,
+  "2026-12-17|SOLUSDT|D|yaklasiyor_zirve": 1797492343,
+  "2026-12-17|XRPUSDT|D|kirdi_zirve": 1797492343
  },
  "breaks": {
   "2026-12-09|SNDKUSDT|D|-1": {
@@ -1521,9 +1522,15 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 0.7464676086377032,
+   "away": 0.8531058384430915,
    "retested": false,
    "t": 1797488445736
+  },
+  "2026-12-17|BTCUSDT|D|1": {
+   "level": 45239.99,
+   "away": 0.07093281850858894,
+   "retested": false,
+   "t": 1797492343226
   }
  },
  "signals": [
@@ -1545,6 +1552,26 @@
    "entry": 1408.06,
    "level": 1414.79,
    "t0": 1797489949526,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 56.12,
+   "level": 56.22,
+   "t0": 1797492343226,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.7566,
+   "level": 0.7502,
+   "t0": 1797492343226,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
