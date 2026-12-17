@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 660.89,
-   "t0": 1797475235794
-  },
-  {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04469,
-   "t0": 1797475235794
-  },
-  {
    "sym": "SOLUSDT",
    "d": 0,
    "entry": 55.29,
