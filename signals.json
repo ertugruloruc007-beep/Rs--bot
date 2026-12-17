@@ -2,16 +2,16 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": 1,
-   "entry": 0.2815,
-   "t0": 1797531647340
-  },
-  {
    "sym": "XRPUSDT",
    "d": 1,
    "entry": 0.7879,
    "t0": 1797538843143
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": 1,
+   "entry": 447.3,
+   "t0": 1797539157456
   }
  ],
  "sent": {
@@ -22,14 +22,14 @@
   "NVDABUSDT|high": 1797517854199,
   "SOXLBUSDT|high": 1797517854199,
   "BTCUSDT|high": 1797531338415,
-  "BNBUSDT|high": 1797527135662,
+  "BNBUSDT|high": 1797539157456,
   "ZECUSDT|high": 1797519664076,
   "TRXUSDT|high": 1797531647340,
   "XRPUSDT|high": 1797538843143
  },
  "stats": {
-  "n": 1159,
+  "n": 1160,
   "win": 577,
-  "sum": 232.01290639842415
+  "sum": 231.76423854762487
  }
 }
