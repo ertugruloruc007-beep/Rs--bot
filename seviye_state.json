@@ -1500,23 +1500,12 @@
    "t": 1797474657735
   }
  },
- "signals": [
-  {
-   "sym": "HYPEUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 64.72,
-   "level": 64.62,
-   "t0": 1797468657203,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 248,
-   "win": 134,
-   "sum": 34.13984817980833
+   "n": 249,
+   "win": 135,
+   "sum": 36.87470602900487
   },
   "kirdi_dip": {
    "n": 63,
@@ -1524,9 +1513,9 @@
    "sum": 2.8002811937908554
   },
   "kirdi_zirve": {
-   "n": 35,
-   "win": 18,
-   "sum": 5.22096764692288
+   "n": 36,
+   "win": 19,
+   "sum": 7.955825496119417
   },
   "retest_zirve": {
    "n": 33,
