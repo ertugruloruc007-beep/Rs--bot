@@ -30,10 +30,16 @@
    "d": 1,
    "entry": 40.71,
    "t0": 1797517854199
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1449.25,
+   "t0": 1797519038619
   }
  ],
  "sent": {
-  "ETHUSDT|high": 1797515147014,
+  "ETHUSDT|high": 1797519038619,
   "DOGEUSDT|high": 1797508255894,
   "SOLUSDT|high": 1797511837279,
   "ENAUSDT|high": 1797507646246,
