@@ -48,6 +48,12 @@
    "d": 0,
    "entry": 0.04495,
    "t0": 1797481239528
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 2.302,
+   "t0": 1797481529069
   }
  ],
  "sent": {
@@ -56,7 +62,7 @@
   "NVDABUSDT|high": 1797460244496,
   "BTCUSDT|high": 1797467735337,
   "ZECUSDT|high": 1797475235794,
-  "NEARUSDT|high": 1797472869854,
+  "NEARUSDT|high": 1797481529069,
   "ETHUSDT|high": 1797481239528,
   "DOGEUSDT|high": 1797481239528,
   "HYPEUSDT|high": 1797468034758,
