@@ -48,6 +48,18 @@
    "d": -1,
    "entry": 3.72e-06,
    "t0": 1797471351241
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 55.11,
+   "t0": 1797471635404
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": -1,
+   "entry": 0.1035,
+   "t0": 1797471635404
   }
  ],
  "sent": {
@@ -61,7 +73,9 @@
   "ETHUSDT|high": 1797467735337,
   "DOGEUSDT|high": 1797467735337,
   "HYPEUSDT|high": 1797468034758,
-  "PEPEUSDT|high": 1797471351241
+  "PEPEUSDT|high": 1797471351241,
+  "SOLUSDT|high": 1797471635404,
+  "ENAUSDT|high": 1797471635404
  },
  "stats": {
   "n": 1133,
