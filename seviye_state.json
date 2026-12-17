@@ -402,7 +402,6 @@
   }
  },
  "sent": {
-  "2026-12-09|XRPUSDT|D|retest_zirve": 1796824537,
   "2026-12-09|ZECUSDT|D|retest_zirve": 1796830554,
   "2026-12-09|ZECUSDT|D|kirdi_zirve": 1796831165,
   "2026-12-09|BNBUSDT|D|kirdi_zirve": 1796836850,
@@ -1484,7 +1483,7 @@
   },
   "2026-12-17|ETHUSDT|D|1": {
    "level": 1414.79,
-   "away": 2.022208242919453,
+   "away": 2.104906028456518,
    "retested": false,
    "t": 1797503467343
   },
