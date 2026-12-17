@@ -12,6 +12,12 @@
    "d": 1,
    "entry": 447.3,
    "t0": 1797539157456
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 1,
+   "entry": 45.31,
+   "t0": 1797540936271
   }
  ],
  "sent": {
@@ -23,7 +29,8 @@
   "BNBUSDT|high": 1797539157456,
   "ZECUSDT|high": 1797519664076,
   "TRXUSDT|high": 1797531647340,
-  "XRPUSDT|high": 1797538843143
+  "XRPUSDT|high": 1797538843143,
+  "SOXLBUSDT|high": 1797540936271
  },
  "stats": {
   "n": 1160,
