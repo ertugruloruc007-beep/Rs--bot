@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.327,
-   "t0": 1797507328232
-  },
-  {
    "sym": "XRPUSDT",
    "d": 0,
    "entry": 0.7655,
