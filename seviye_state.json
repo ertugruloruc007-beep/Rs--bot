@@ -576,7 +576,8 @@
   "2026-12-17|NEARUSDT|D|yaklasiyor_zirve": 1797529548,
   "2026-12-17|HYPEUSDT|D|retest_zirve": 1797542159,
   "2026-12-17|MUUSDT|D|kirdi_zirve": 1797542461,
-  "2026-12-17|MUUUSDT|D|kirdi_zirve": 1797542461
+  "2026-12-17|MUUUSDT|D|kirdi_zirve": 1797542461,
+  "2026-12-17|MUUSDT|D|retest_zirve": 1797543075
  },
  "breaks": {
   "2026-12-09|DOGEUSDT|D|1": {
@@ -1463,7 +1464,7 @@
   },
   "2026-12-17|NBISUSDT|D|1": {
    "level": 94.63,
-   "away": 6.826587762865907,
+   "away": 6.974532389305726,
    "retested": false,
    "t": 1797483943648
   },
@@ -1475,7 +1476,7 @@
   },
   "2026-12-17|ADAUSDT|D|1": {
    "level": 0.1225,
-   "away": 6.122448979591842,
+   "away": 6.2040816326530575,
    "retested": false,
    "t": 1797483943648
   },
@@ -1511,14 +1512,14 @@
   },
   "2026-12-17|ANTUSDT|D|1": {
    "level": 135.38,
-   "away": 1.691534938691086,
+   "away": 1.9057467868222873,
    "retested": false,
    "t": 1797509142082
   },
   "2026-12-17|MUUSDT|D|1": {
    "level": 818.28,
    "away": 1.041208388326732,
-   "retested": false,
+   "retested": true,
    "t": 1797509142082
   },
   "2026-12-17|SKHYNIXUSDT|D|1": {
@@ -1541,7 +1542,7 @@
   },
   "2026-12-17|MSTRUSDT|D|1": {
    "level": 57.36,
-   "away": 2.2140864714086526,
+   "away": 2.3361227336122794,
    "retested": false,
    "t": 1797509142082
   },
@@ -1629,6 +1630,16 @@
    "entry": 16.07,
    "level": 15.85,
    "t0": 1797542461504,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "MUUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 819.71,
+   "level": 818.28,
+   "t0": 1797543075343,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
