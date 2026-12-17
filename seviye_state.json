@@ -1553,26 +1553,6 @@
   },
   {
    "sym": "SOLUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 56.12,
-   "level": 56.22,
-   "t0": 1797492343226,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7566,
-   "level": 0.7502,
-   "t0": 1797492343226,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOLUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1584,9 +1564,9 @@
  ],
  "stats": {
   "all": {
-   "n": 251,
+   "n": 253,
    "win": 135,
-   "sum": 36.58431353034548
+   "sum": 36.100954827486575
   },
   "kirdi_dip": {
    "n": 63,
@@ -1594,9 +1574,9 @@
    "sum": 2.8002811937908554
   },
   "kirdi_zirve": {
-   "n": 36,
+   "n": 37,
    "win": 19,
-   "sum": 7.955825496119417
+   "sum": 7.7575701432248785
   },
   "retest_zirve": {
    "n": 33,
@@ -1614,9 +1594,9 @@
    "sum": 7.073927351395594
   },
   "yaklasiyor_zirve": {
-   "n": 26,
+   "n": 27,
    "win": 12,
-   "sum": 8.339726211077584
+   "sum": 8.054622861113218
   }
  },
  "perps": {
