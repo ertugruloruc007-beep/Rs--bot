@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": 0,
-   "entry": 3.8e-06,
-   "t0": 1797478834255
-  },
-  {
-   "sym": "ENAUSDT",
-   "d": 0,
-   "entry": 0.1049,
-   "t0": 1797478834255
-  },
-  {
    "sym": "SOLUSDT",
    "d": 0,
    "entry": 55.52,
@@ -54,6 +42,12 @@
    "d": 0,
    "entry": 55.7,
    "t0": 1797485448349
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 0,
+   "entry": 0.7474,
+   "t0": 1797486337857
   }
  ],
  "sent": {
@@ -67,7 +61,7 @@
   "PEPEUSDT|high": 1797478834255,
   "SOLUSDT|high": 1797485448349,
   "ENAUSDT|high": 1797478834255,
-  "XRPUSDT|high": 1797471942973
+  "XRPUSDT|high": 1797486337857
  },
  "stats": {
   "n": 1144,
