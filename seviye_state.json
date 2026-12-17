@@ -533,7 +533,8 @@
   "2026-12-17|DOGEUSDT|D|yaklasiyor_zirve": 1797483943,
   "2026-12-17|ETHUSDT|D|yaklasiyor_zirve": 1797489949,
   "2026-12-17|SOLUSDT|D|yaklasiyor_zirve": 1797492343,
-  "2026-12-17|XRPUSDT|D|kirdi_zirve": 1797492343
+  "2026-12-17|XRPUSDT|D|kirdi_zirve": 1797492343,
+  "2026-12-17|SOLUSDT|D|retest_zirve": 1797499536
  },
  "breaks": {
   "2026-12-09|SNDKUSDT|D|-1": {
@@ -1535,7 +1536,7 @@
   "2026-12-17|SOLUSDT|D|1": {
    "level": 56.22,
    "away": 0.4268943436499502,
-   "retested": false,
+   "retested": true,
    "t": 1797492945765
   }
  },
@@ -1568,6 +1569,16 @@
    "entry": 0.7566,
    "level": 0.7502,
    "t0": 1797492343226,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 56.32,
+   "level": 56.22,
+   "t0": 1797499536899,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
