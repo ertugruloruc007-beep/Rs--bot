@@ -24,6 +24,12 @@
    "d": 0,
    "entry": 56.3,
    "t0": 1797498065805
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 0,
+   "entry": 128.93,
+   "t0": 1797498935601
   }
  ],
  "sent": {
@@ -35,7 +41,7 @@
   "SOLUSDT|high": 1797498065805,
   "ENAUSDT|high": 1797496256393,
   "XRPUSDT|high": 1797486337857,
-  "NVDABUSDT|high": 1797495333460,
+  "NVDABUSDT|high": 1797498935601,
   "SOXLBUSDT|high": 1797488140100
  },
  "stats": {
