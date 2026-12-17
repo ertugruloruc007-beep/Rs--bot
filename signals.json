@@ -48,12 +48,18 @@
    "d": -1,
    "entry": 64.59,
    "t0": 1797468034758
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": -1,
+   "entry": 433.35,
+   "t0": 1797469532285
   }
  ],
  "sent": {
   "SOXLBUSDT|high": 1797462638946,
   "TRXUSDT|high": 1797459339207,
-  "BNBUSDT|high": 1797465665488,
+  "BNBUSDT|high": 1797469532285,
   "NVDABUSDT|high": 1797460244496,
   "BTCUSDT|high": 1797467735337,
   "ZECUSDT|high": 1797463846406,

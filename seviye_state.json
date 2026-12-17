@@ -72,7 +72,6 @@
   }
  },
  "sent": {
-  "2026-12-09|STRKUSDT|D|kirdi_dip": 1796778338,
   "2026-12-09|NEARUSDT|D|yaklasiyor_dip": 1796783464,
   "2026-12-09|XRPUSDT|D|yaklasiyor_dip": 1796784345,
   "2026-12-09|NEARUSDT|D|kirdi_dip": 1796784345,
@@ -225,12 +224,6 @@
   "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657
  },
  "breaks": {
-  "2026-12-09|STRKUSDT|D|-1": {
-   "level": 0.04819,
-   "away": 13.654285121394471,
-   "retested": false,
-   "t": 1796778338250
-  },
   "2026-12-09|NEARUSDT|D|-1": {
    "level": 2.877,
    "away": 5.457073340285005,
@@ -1139,13 +1132,13 @@
   },
   "2026-12-17|HYPEUSDT|D|1": {
    "level": 64.62,
-   "away": 0.7118539151965239,
+   "away": 0.8666047663262183,
    "retested": false,
    "t": 1797468353267
   },
   "2026-12-17|PEPEUSDT|D|1": {
    "level": 3.67e-06,
-   "away": 0.5449591280653898,
+   "away": 1.0899182561307914,
    "retested": false,
    "t": 1797468657203
   }
