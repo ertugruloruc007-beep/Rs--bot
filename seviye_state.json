@@ -533,7 +533,8 @@
   "2026-12-17|HYPEUSDT|D|yaklasiyor_zirve": 1797468047,
   "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657,
   "2026-12-17|BTCUSDT|D|yaklasiyor_zirve": 1797479450,
-  "2026-12-17|DOGEUSDT|D|yaklasiyor_zirve": 1797483943
+  "2026-12-17|DOGEUSDT|D|yaklasiyor_zirve": 1797483943,
+  "2026-12-17|ETHUSDT|D|yaklasiyor_zirve": 1797489949
  },
  "breaks": {
   "2026-12-09|BTCUSDT|D|1": {
@@ -1528,7 +1529,7 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 0.11996800853105997,
+   "away": 0.2932551319648067,
    "retested": false,
    "t": 1797488445736
   }
@@ -1543,6 +1544,16 @@
    "level": 0.04515,
    "t0": 1797483943648,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1408.06,
+   "level": 1414.79,
+   "t0": 1797489949526,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
