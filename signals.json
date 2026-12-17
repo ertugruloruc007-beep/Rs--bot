@@ -30,6 +30,12 @@
    "d": 0,
    "entry": 128.93,
    "t0": 1797498935601
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 0,
+   "entry": 0.7568,
+   "t0": 1797499235172
   }
  ],
  "sent": {
@@ -40,7 +46,7 @@
   "PEPEUSDT|high": 1797478834255,
   "SOLUSDT|high": 1797498065805,
   "ENAUSDT|high": 1797496256393,
-  "XRPUSDT|high": 1797486337857,
+  "XRPUSDT|high": 1797499235172,
   "NVDABUSDT|high": 1797498935601,
   "SOXLBUSDT|high": 1797488140100
  },
