@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": 0,
-   "entry": 1410.38,
-   "t0": 1797495333460
-  },
-  {
-   "sym": "NVDABUSDT",
-   "d": 0,
-   "entry": 128.34,
-   "t0": 1797495333460
-  },
-  {
    "sym": "ENAUSDT",
    "d": 0,
    "entry": 0.1097,
@@ -42,14 +30,26 @@
    "d": 0,
    "entry": 39.53,
    "t0": 1797499527258
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 0,
+   "entry": 56.57,
+   "t0": 1797502835811
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.04585,
+   "t0": 1797502835811
   }
  ],
  "sent": {
   "ZECUSDT|high": 1797488731748,
   "NEARUSDT|high": 1797481529069,
   "ETHUSDT|high": 1797495333460,
-  "DOGEUSDT|high": 1797485135613,
-  "SOLUSDT|high": 1797498065805,
+  "DOGEUSDT|high": 1797502835811,
+  "SOLUSDT|high": 1797502835811,
   "ENAUSDT|high": 1797496256393,
   "XRPUSDT|high": 1797499235172,
   "NVDABUSDT|high": 1797498935601,
