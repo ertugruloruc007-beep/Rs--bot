@@ -390,7 +390,6 @@
   }
  },
  "sent": {
-  "2026-12-09|BTCUSDT|D|yaklasiyor_zirve": 1796800548,
   "2026-12-09|BTCUSDT|D|kirdi_zirve": 1796800849,
   "2026-12-09|XRPUSDT|D|kirdi_zirve": 1796822738,
   "2026-12-09|XRPUSDT|D|retest_zirve": 1796824537,
@@ -1522,7 +1521,7 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 0.7331378299120316,
+   "away": 0.7464676086377032,
    "retested": false,
    "t": 1797488445736
   }
