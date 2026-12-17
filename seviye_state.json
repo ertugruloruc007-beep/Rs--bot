@@ -1525,7 +1525,7 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 2.346041055718483,
+   "away": 2.386030391895498,
    "retested": false,
    "t": 1797488445736
   },
@@ -1560,16 +1560,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ZECUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 660.8,
-   "level": 659.23,
-   "t0": 1797501343865,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1582,9 +1572,9 @@
  ],
  "stats": {
   "all": {
-   "n": 254,
-   "win": 136,
-   "sum": 37.25507414566839
+   "n": 255,
+   "win": 137,
+   "sum": 37.48207172436088
   },
   "kirdi_dip": {
    "n": 63,
@@ -1597,9 +1587,9 @@
    "sum": 7.7575701432248785
   },
   "retest_zirve": {
-   "n": 34,
-   "win": 17,
-   "sum": -8.237786756005715
+   "n": 35,
+   "win": 18,
+   "sum": -8.010789177313224
   },
   "retest_dip": {
    "n": 47,
