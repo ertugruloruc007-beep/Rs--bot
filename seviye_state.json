@@ -549,7 +549,8 @@
   "2026-12-17|BTCUSDT|D|kirdi_zirve": 1797506156,
   "2026-12-17|EWYUSDT|D|yaklasiyor_zirve": 1797509142,
   "2026-12-17|INTCUSDT|D|kirdi_zirve": 1797509142,
-  "2026-12-17|BTCUSDT|D|retest_zirve": 1797517869
+  "2026-12-17|BTCUSDT|D|retest_zirve": 1797517869,
+  "2026-12-17|BNBUSDT|D|kirdi_zirve": 1797519678
  },
  "breaks": {
   "2026-12-09|PEPEUSDT|D|-1": {
@@ -1352,7 +1353,7 @@
   },
   "2026-12-17|ENAUSDT|D|1": {
    "level": 0.1024,
-   "away": 15.23437499999999,
+   "away": 16.015624999999996,
    "retested": false,
    "t": 1797465942288
   },
@@ -1424,7 +1425,7 @@
   },
   "2026-12-17|ZECUSDT|D|1": {
    "level": 659.23,
-   "away": 2.4832000970829613,
+   "away": 3.545044976715259,
    "retested": true,
    "t": 1797474657735
   },
@@ -1466,19 +1467,19 @@
   },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
-   "away": 3.025859770727813,
+   "away": 3.3724340175953063,
    "retested": false,
    "t": 1797488445736
   },
   "2026-12-17|BTCUSDT|D|1": {
    "level": 45239.99,
-   "away": 1.7118925092600576,
+   "away": 1.9374009587535348,
    "retested": true,
    "t": 1797492343226
   },
   "2026-12-17|SOLUSDT|D|1": {
    "level": 56.22,
-   "away": 2.863749555318391,
+   "away": 3.023834934187127,
    "retested": true,
    "t": 1797492945765
   },
@@ -1568,7 +1569,7 @@
   },
   "2026-12-17|BNBUSDT|D|1": {
    "level": 437.27,
-   "away": 1.3790106799002972,
+   "away": 1.493356507421051,
    "retested": false,
    "t": 1797510945421
   }
@@ -1602,6 +1603,16 @@
    "entry": 45299.45,
    "level": 45239.99,
    "t0": 1797517869346,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 443.8,
+   "level": 437.27,
+   "t0": 1797519678562,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
