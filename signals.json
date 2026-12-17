@@ -18,6 +18,12 @@
    "d": 0,
    "entry": 0.1097,
    "t0": 1797496256393
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 0,
+   "entry": 56.3,
+   "t0": 1797498065805
   }
  ],
  "sent": {
@@ -26,7 +32,7 @@
   "ETHUSDT|high": 1797495333460,
   "DOGEUSDT|high": 1797485135613,
   "PEPEUSDT|high": 1797478834255,
-  "SOLUSDT|high": 1797485448349,
+  "SOLUSDT|high": 1797498065805,
   "ENAUSDT|high": 1797496256393,
   "XRPUSDT|high": 1797486337857,
   "NVDABUSDT|high": 1797495333460,
