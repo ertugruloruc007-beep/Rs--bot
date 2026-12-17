@@ -378,8 +378,6 @@
   }
  },
  "sent": {
-  "2026-12-09|XRPUSDT|D|yaklasiyor_dip": 1796784345,
-  "2026-12-09|NEARUSDT|D|kirdi_dip": 1796784345,
   "2026-12-09|ETHUSDT|D|yaklasiyor_dip": 1796785272,
   "2026-12-09|EDENUSDT|D|kirdi_zirve": 1796786145,
   "2026-12-09|ETHUSDT|D|kirdi_dip": 1796786974,
@@ -529,12 +527,6 @@
   "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657
  },
  "breaks": {
-  "2026-12-09|NEARUSDT|D|-1": {
-   "level": 2.877,
-   "away": 5.457073340285005,
-   "retested": true,
-   "t": 1796784345954
-  },
   "2026-12-09|EDENUSDT|D|1": {
    "level": 0.09408,
    "away": 50.690901360544224,
@@ -1511,16 +1503,6 @@
  "signals": [
   {
    "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 64.59,
-   "level": 64.62,
-   "t0": 1797468047848,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "HYPEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1532,9 +1514,9 @@
  ],
  "stats": {
   "all": {
-   "n": 247,
+   "n": 248,
    "win": 134,
-   "sum": 37.17437364814707
+   "sum": 34.13984817980833
   },
   "kirdi_dip": {
    "n": 63,
@@ -1562,9 +1544,9 @@
    "sum": 7.073927351395594
   },
   "yaklasiyor_zirve": {
-   "n": 23,
+   "n": 24,
    "win": 12,
-   "sum": 11.664644178075704
+   "sum": 8.630118709736971
   }
  },
  "perps": {
