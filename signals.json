@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.302,
-   "t0": 1797481529069
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1400.05,
