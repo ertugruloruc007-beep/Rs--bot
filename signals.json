@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "PEPEUSDT",
-   "d": -1,
-   "entry": 3.72e-06,
-   "t0": 1797471351241
-  },
-  {
    "sym": "SOLUSDT",
    "d": -1,
    "entry": 55.11,
@@ -48,6 +42,18 @@
    "d": 0,
    "entry": 55.29,
    "t0": 1797476735569
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": 0,
+   "entry": 3.8e-06,
+   "t0": 1797478834255
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": 0,
+   "entry": 0.1049,
+   "t0": 1797478834255
   }
  ],
  "sent": {
@@ -61,14 +67,14 @@
   "ETHUSDT|high": 1797467735337,
   "DOGEUSDT|high": 1797475235794,
   "HYPEUSDT|high": 1797468034758,
-  "PEPEUSDT|high": 1797471351241,
+  "PEPEUSDT|high": 1797478834255,
   "SOLUSDT|high": 1797476735569,
-  "ENAUSDT|high": 1797471635404,
+  "ENAUSDT|high": 1797478834255,
   "XRPUSDT|high": 1797471942973
  },
  "stats": {
-  "n": 1140,
+  "n": 1141,
   "win": 570,
-  "sum": 226.69064177197427
+  "sum": 225.88419015907104
  }
 }
