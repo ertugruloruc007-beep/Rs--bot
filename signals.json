@@ -24,6 +24,12 @@
    "d": 1,
    "entry": 0.282,
    "t0": 1797627655830
+  },
+  {
+   "sym": "SNDKBUSDT",
+   "d": 1,
+   "entry": 92.73,
+   "t0": 1797628837860
   }
  ],
  "sent": {
@@ -36,7 +42,8 @@
   "DOGEUSDT|high": 1797611456354,
   "BNBUSDT|high": 1797612340196,
   "ENAUSDT|high": 1797625854408,
-  "TRXUSDT|high": 1797627655830
+  "TRXUSDT|high": 1797627655830,
+  "SNDKBUSDT|high": 1797628837860
  },
  "stats": {
   "n": 1197,
