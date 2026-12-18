@@ -30,13 +30,19 @@
    "d": -1,
    "entry": 44050.19,
    "t0": 1797599757580
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 54.75,
+   "t0": 1797601838521
   }
  ],
  "sent": {
   "TRXUSDT|high": 1797592238951,
   "ZECUSDT|low": 1797588937743,
   "NVDABUSDT|high": 1797595260797,
-  "SOLUSDT|low": 1797587728936,
+  "SOLUSDT|low": 1797601838521,
   "SOXLBUSDT|high": 1797596459756,
   "SOXSBUSDT|low": 1797596459756,
   "HYPEUSDT|high": 1797598858323,
