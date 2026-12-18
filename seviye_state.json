@@ -224,7 +224,8 @@
   "2026-12-17|BNBUSDT|D|retest_zirve": 1797550266,
   "2026-12-17|ETHUSDT|D|kirdi_zirve": 1797550848,
   "2026-12-17|XAGUSDT|D|kirdi_zirve": 1797551156,
-  "2026-12-17|SKHYUSDT|D|retest_zirve": 1797551156
+  "2026-12-17|SKHYUSDT|D|retest_zirve": 1797551156,
+  "2026-12-18|HYPEUSDT|D|yaklasiyor_dip": 1797560449
  },
  "breaks": {
   "2026-12-10|ZECUSDT|D|1": {
@@ -1268,6 +1269,16 @@
    "level": 129.81,
    "t0": 1797551156003,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 62.6,
+   "level": 62.35,
+   "t0": 1797560449960,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
