@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.2785,
-   "t0": 1797563154177
-  }
- ],
+ "signals": [],
  "sent": {
   "HYPEUSDT|low": 1797560433507,
   "TRXUSDT|low": 1797563154177,
