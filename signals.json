@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.338,
-   "t0": 1797616867438
-  },
-  {
    "sym": "SOLUSDT",
    "d": 1,
    "entry": 57.96,
@@ -17,7 +11,6 @@
  "sent": {
   "NVDABUSDT|high": 1797614439375,
   "HYPEUSDT|high": 1797611456354,
-  "XRPUSDT|low": 1797602480232,
   "SNDKBUSDT|low": 1797607872739,
   "ETHUSDT|high": 1797605151821,
   "NEARUSDT|high": 1797616867438,
