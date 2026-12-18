@@ -1535,16 +1535,6 @@
  },
  "signals": [
   {
-   "sym": "ANTUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 140.75,
-   "level": 139.93,
-   "t0": 1797590755168,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",

@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "d": 0,
-   "entry": 444.3,
-   "t0": 1797612340196
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 139.47,
