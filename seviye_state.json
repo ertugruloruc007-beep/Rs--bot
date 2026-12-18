@@ -1258,16 +1258,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1433.69,
-   "level": 1414.79,
-   "t0": 1797550848862,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XAGUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1290,9 +1280,9 @@
  ],
  "stats": {
   "all": {
-   "n": 266,
-   "win": 140,
-   "sum": 22.518000168134208
+   "n": 267,
+   "win": 141,
+   "sum": 23.883706841124884
   },
   "kirdi_dip": {
    "n": 63,
@@ -1300,9 +1290,9 @@
    "sum": 2.8002811937908554
   },
   "kirdi_zirve": {
-   "n": 42,
-   "win": 19,
-   "sum": -4.9922879616173255
+   "n": 43,
+   "win": 20,
+   "sum": -3.6265812886266513
   },
   "retest_zirve": {
    "n": 39,
