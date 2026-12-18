@@ -78,7 +78,6 @@
   }
  },
  "sent": {
-  "2026-12-10|ZECUSDT|D|kirdi_zirve": 1796873461,
   "2026-12-10|ZECUSDT|D|retest_zirve": 1796874654,
   "2026-12-10|STRKUSDT|D|kirdi_dip": 1796888749,
   "2026-12-10|BNBUSDT|D|yaklasiyor_dip": 1796892941,
@@ -230,12 +229,6 @@
   "2026-12-18|NEARUSDT|D|yaklasiyor_dip": 1797561061
  },
  "breaks": {
-  "2026-12-10|ZECUSDT|D|1": {
-   "level": 800.08,
-   "away": 1.0848915108489088,
-   "retested": true,
-   "t": 1796873461182
-  },
   "2026-12-10|STRKUSDT|D|-1": {
    "level": 0.04122,
    "away": 3.6875303250849116,
