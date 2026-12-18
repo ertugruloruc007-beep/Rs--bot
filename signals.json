@@ -36,10 +36,22 @@
    "d": 1,
    "entry": 3.88e-06,
    "t0": 1797632151150
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 1,
+   "entry": 141.72,
+   "t0": 1797635454680
+  },
+  {
+   "sym": "ANTBUSDT",
+   "d": 1,
+   "entry": 154.45,
+   "t0": 1797635454680
   }
  ],
  "sent": {
-  "NVDABUSDT|high": 1797627333556,
+  "NVDABUSDT|high": 1797635454680,
   "NEARUSDT|high": 1797630935545,
   "SOLUSDT|high": 1797631552468,
   "DOGEUSDT|high": 1797630935545,
@@ -47,7 +59,8 @@
   "TRXUSDT|high": 1797627655830,
   "SNDKBUSDT|high": 1797628837860,
   "ETHUSDT|high": 1797630935545,
-  "PEPEUSDT|high": 1797632151150
+  "PEPEUSDT|high": 1797632151150,
+  "ANTBUSDT|high": 1797635454680
  },
  "stats": {
   "n": 1201,
