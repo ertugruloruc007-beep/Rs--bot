@@ -1258,16 +1258,6 @@
  },
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 438.3,
-   "level": 437.27,
-   "t0": 1797550266672,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1300,9 +1290,9 @@
  ],
  "stats": {
   "all": {
-   "n": 265,
-   "win": 139,
-   "sum": 22.107322550064396
+   "n": 266,
+   "win": 140,
+   "sum": 22.518000168134208
   },
   "kirdi_dip": {
    "n": 63,
@@ -1315,9 +1305,9 @@
    "sum": -4.9922879616173255
   },
   "retest_zirve": {
-   "n": 38,
-   "win": 19,
-   "sum": -11.779313060673278
+   "n": 39,
+   "win": 20,
+   "sum": -11.368635442603468
   },
   "retest_dip": {
    "n": 47,
