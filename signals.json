@@ -12,13 +12,27 @@
    "d": -1,
    "entry": 136.84,
    "t0": 1797595260797
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 43.59,
+   "t0": 1797596459756
+  },
+  {
+   "sym": "SOXSBUSDT",
+   "d": -1,
+   "entry": 33.73,
+   "t0": 1797596459756
   }
  ],
  "sent": {
   "TRXUSDT|high": 1797592238951,
   "ZECUSDT|low": 1797588937743,
   "NVDABUSDT|high": 1797595260797,
-  "SOLUSDT|low": 1797587728936
+  "SOLUSDT|low": 1797587728936,
+  "SOXLBUSDT|high": 1797596459756,
+  "SOXSBUSDT|low": 1797596459756
  },
  "stats": {
   "n": 1186,
