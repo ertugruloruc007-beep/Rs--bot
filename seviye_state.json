@@ -378,9 +378,6 @@
   }
  },
  "sent": {
-  "2026-12-10|NEARUSDT|D|kirdi_dip": 1796916346,
-  "2026-12-10|DOGEUSDT|D|kirdi_dip": 1796916346,
-  "2026-12-10|SOLUSDT|D|yaklasiyor_dip": 1796916664,
   "2026-12-10|NEARUSDT|D|retest_dip": 1796916947,
   "2026-12-10|XAUTUSDT|D|yaklasiyor_dip": 1796918472,
   "2026-12-10|XRPUSDT|D|yaklasiyor_dip": 1796942449,
@@ -527,12 +524,6 @@
   "2026-12-18|BNBUSDT|D|yaklasiyor_dip": 1797603348
  },
  "breaks": {
-  "2026-12-10|DOGEUSDT|D|-1": {
-   "level": 0.04774,
-   "away": 0.27230833682446204,
-   "retested": false,
-   "t": 1796916346047
-  },
   "2026-12-10|XAUTUSDT|D|-1": {
    "level": 3702.87,
    "away": 1.2925109442135336,

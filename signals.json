@@ -24,6 +24,12 @@
    "d": -1,
    "entry": 1467.99,
    "t0": 1797605151821
+  },
+  {
+   "sym": "SNDKBUSDT",
+   "d": -1,
+   "entry": 86.84,
+   "t0": 1797607872739
   }
  ],
  "sent": {
@@ -36,7 +42,7 @@
   "HYPEUSDT|high": 1797598858323,
   "BTCUSDT|low": 1797599757580,
   "XRPUSDT|low": 1797602480232,
-  "SNDKBUSDT|low": 1797604271186,
+  "SNDKBUSDT|low": 1797607872739,
   "ETHUSDT|high": 1797605151821
  },
  "stats": {
