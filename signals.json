@@ -12,13 +12,18 @@
    "d": -1,
    "entry": 0.2813,
    "t0": 1797592238951
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": -1,
+   "entry": 136.84,
+   "t0": 1797595260797
   }
  ],
  "sent": {
-  "SNDKBUSDT|low": 1797573659419,
   "TRXUSDT|high": 1797592238951,
   "ZECUSDT|low": 1797588937743,
-  "NVDABUSDT|high": 1797586249700,
+  "NVDABUSDT|high": 1797595260797,
   "SOLUSDT|low": 1797587728936
  },
  "stats": {
