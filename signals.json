@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
-   "d": 0,
-   "entry": 139.47,
-   "t0": 1797614439375
-  },
-  {
    "sym": "SOLUSDT",
    "d": 0,
    "entry": 57.43,
