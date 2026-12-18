@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SNDKBUSDT",
-   "d": 0,
-   "entry": 89.67,
-   "t0": 1797573659419
-  },
-  {
    "sym": "TRXUSDT",
    "d": 0,
    "entry": 0.2808,
