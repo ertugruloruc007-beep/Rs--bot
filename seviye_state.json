@@ -78,7 +78,6 @@
   }
  },
  "sent": {
-  "2026-12-10|PEPEUSDT|D|yaklasiyor_dip": 1796868072,
   "2026-12-10|ZECUSDT|D|kirdi_zirve": 1796873461,
   "2026-12-10|ZECUSDT|D|retest_zirve": 1796874654,
   "2026-12-10|STRKUSDT|D|kirdi_dip": 1796888749,
@@ -228,12 +227,6 @@
   "2026-12-17|SKHYUSDT|D|retest_zirve": 1797551156
  },
  "breaks": {
-  "2026-12-10|PEPEUSDT|D|-1": {
-   "level": 3.55e-06,
-   "away": 0.28169014084506777,
-   "retested": false,
-   "t": 1796867741699
-  },
   "2026-12-10|ZECUSDT|D|1": {
    "level": 800.08,
    "away": 1.0848915108489088,
