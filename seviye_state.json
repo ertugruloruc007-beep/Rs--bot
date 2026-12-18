@@ -1275,33 +1275,13 @@
    "level": 129.81,
    "t0": 1797551156003,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ZECUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 648.5,
-   "level": 645.0,
-   "t0": 1797561061310,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "NEARUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.237,
-   "level": 2.225,
-   "t0": 1797561061310,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 268,
-   "win": 142,
-   "sum": 24.31501674527823
+   "n": 270,
+   "win": 143,
+   "sum": 25.19053533309942
   },
   "kirdi_dip": {
    "n": 63,
@@ -1324,9 +1304,9 @@
    "sum": 19.80645935214961
   },
   "yaklasiyor_dip": {
-   "n": 47,
-   "win": 33,
-   "sum": 7.505237255548937
+   "n": 49,
+   "win": 34,
+   "sum": 8.380755843370125
   },
   "yaklasiyor_zirve": {
    "n": 29,
