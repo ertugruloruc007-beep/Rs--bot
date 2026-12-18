@@ -42,10 +42,16 @@
    "d": 0,
    "entry": 444.3,
    "t0": 1797612340196
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 0,
+   "entry": 139.47,
+   "t0": 1797614439375
   }
  ],
  "sent": {
-  "NVDABUSDT|high": 1797595260797,
+  "NVDABUSDT|high": 1797614439375,
   "SOLUSDT|low": 1797601838521,
   "SOXLBUSDT|high": 1797596459756,
   "SOXSBUSDT|low": 1797596459756,
