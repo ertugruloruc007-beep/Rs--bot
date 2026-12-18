@@ -1533,23 +1533,12 @@
    "t": 1797590755168
   }
  },
- "signals": [
-  {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 445.0,
-   "level": 447.8,
-   "t0": 1797618669184,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 277,
-   "win": 148,
-   "sum": 31.683196397013806
+   "n": 278,
+   "win": 149,
+   "sum": 31.930387408249764
   },
   "kirdi_dip": {
    "n": 64,
@@ -1577,9 +1566,9 @@
    "sum": 12.706073630519587
   },
   "yaklasiyor_zirve": {
-   "n": 30,
-   "win": 13,
-   "sum": 9.017733426151423
+   "n": 31,
+   "win": 14,
+   "sum": 9.264924437387382
   }
  },
  "perps": {
