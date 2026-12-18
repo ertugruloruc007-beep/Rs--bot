@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 638.6,
-   "t0": 1797584461849
-  },
-  {
    "sym": "NVDABUSDT",
    "d": 0,
    "entry": 136.24,
