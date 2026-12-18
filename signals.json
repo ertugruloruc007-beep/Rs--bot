@@ -2,24 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": 0,
-   "entry": 56.91,
-   "t0": 1797611456354
-  },
-  {
-   "sym": "HYPEUSDT",
-   "d": 0,
-   "entry": 65.76,
-   "t0": 1797611456354
-  },
-  {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04736,
-   "t0": 1797611456354
-  },
-  {
    "sym": "BNBUSDT",
    "d": 0,
    "entry": 444.3,
