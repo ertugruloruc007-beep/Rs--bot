@@ -6,12 +6,19 @@
    "d": 0,
    "entry": 0.2808,
    "t0": 1797580859404
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 638.6,
+   "t0": 1797584461849
   }
  ],
  "sent": {
   "TRXUSDT|low": 1797563154177,
   "SNDKBUSDT|low": 1797573659419,
-  "TRXUSDT|high": 1797580859404
+  "TRXUSDT|high": 1797580859404,
+  "ZECUSDT|low": 1797584461849
  },
  "stats": {
   "n": 1185,
