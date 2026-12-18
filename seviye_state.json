@@ -520,7 +520,8 @@
   "2026-12-18|ZECUSDT|D|retest_dip": 1797595554,
   "2026-12-18|BTCUSDT|D|yaklasiyor_dip": 1797599766,
   "2026-12-18|BNBUSDT|D|yaklasiyor_dip": 1797603348,
-  "2026-12-18|ETHUSDT|D|yaklasiyor_zirve": 1797611470
+  "2026-12-18|ETHUSDT|D|yaklasiyor_zirve": 1797611470,
+  "2026-12-18|BNBUSDT|D|yaklasiyor_zirve": 1797618669
  },
  "breaks": {
   "2026-12-10|XAUTUSDT|D|-1": {
@@ -1551,6 +1552,16 @@
    "entry": 1501.2,
    "level": 1508.54,
    "t0": 1797611470115,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 445.0,
+   "level": 447.8,
+   "t0": 1797618669184,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
