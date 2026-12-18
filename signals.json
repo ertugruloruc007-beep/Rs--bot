@@ -48,6 +48,12 @@
    "d": 1,
    "entry": 154.45,
    "t0": 1797635454680
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 66.8,
+   "t0": 1797635739911
   }
  ],
  "sent": {
@@ -60,7 +66,8 @@
   "SNDKBUSDT|high": 1797628837860,
   "ETHUSDT|high": 1797630935545,
   "PEPEUSDT|high": 1797632151150,
-  "ANTBUSDT|high": 1797635454680
+  "ANTBUSDT|high": 1797635454680,
+  "HYPEUSDT|high": 1797635739911
  },
  "stats": {
   "n": 1201,
