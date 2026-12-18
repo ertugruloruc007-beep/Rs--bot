@@ -24,19 +24,38 @@
    "d": 1,
    "entry": 92.73,
    "t0": 1797628837860
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1532.08,
+   "t0": 1797630935545
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 2.375,
+   "t0": 1797630935545
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.04834,
+   "t0": 1797630935545
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1797627333556,
   "HYPEUSDT|high": 1797611456354,
-  "NEARUSDT|high": 1797616867438,
+  "NEARUSDT|high": 1797630935545,
   "ZECUSDT|high": 1797611130051,
   "SOLUSDT|high": 1797622840620,
-  "DOGEUSDT|high": 1797611456354,
+  "DOGEUSDT|high": 1797630935545,
   "BNBUSDT|high": 1797612340196,
   "ENAUSDT|high": 1797625854408,
   "TRXUSDT|high": 1797627655830,
-  "SNDKBUSDT|high": 1797628837860
+  "SNDKBUSDT|high": 1797628837860,
+  "ETHUSDT|high": 1797630935545
  },
  "stats": {
   "n": 1198,
