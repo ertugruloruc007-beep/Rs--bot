@@ -1541,23 +1541,13 @@
    "level": 139.93,
    "t0": 1797590755168,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 429.3,
-   "level": 428.79,
-   "t0": 1797603348735,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 275,
-   "win": 147,
-   "sum": 29.51105151334004
+   "n": 276,
+   "win": 148,
+   "sum": 31.86371864588138
   },
   "kirdi_dip": {
    "n": 64,
@@ -1580,9 +1570,9 @@
    "sum": 20.59887700286435
   },
   "yaklasiyor_dip": {
-   "n": 50,
-   "win": 35,
-   "sum": 10.353406497978245
+   "n": 51,
+   "win": 36,
+   "sum": 12.706073630519587
   },
   "yaklasiyor_zirve": {
    "n": 29,
