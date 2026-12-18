@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TRXUSDT",
-   "d": 0,
-   "entry": 0.2808,
-   "t0": 1797580859404
-  },
-  {
    "sym": "ZECUSDT",
    "d": 0,
    "entry": 638.6,
