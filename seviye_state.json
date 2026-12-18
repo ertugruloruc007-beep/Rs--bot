@@ -432,7 +432,6 @@
   }
  },
  "sent": {
-  "2026-12-10|XRPUSDT|D|kirdi_dip": 1796943675,
   "2026-12-11|BTCUSDT|D|yaklasiyor_dip": 1796947271,
   "2026-12-11|SOLUSDT|D|yaklasiyor_dip": 1796947271,
   "2026-12-11|XRPUSDT|D|yaklasiyor_dip": 1796947271,
@@ -579,12 +578,6 @@
   "2026-12-18|HYPEUSDT|D|yaklasiyor_zirve": 1797634544
  },
  "breaks": {
-  "2026-12-10|XRPUSDT|D|-1": {
-   "level": 0.7801,
-   "away": 0.08973208563005178,
-   "retested": false,
-   "t": 1796943675390
-  },
   "2026-12-11|HYPEUSDT|D|-1": {
    "level": 60.06,
    "away": 4.045954045954046,
