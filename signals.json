@@ -30,6 +30,24 @@
    "d": 0,
    "entry": 668.1,
    "t0": 1797611130051
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 0,
+   "entry": 56.91,
+   "t0": 1797611456354
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 0,
+   "entry": 65.76,
+   "t0": 1797611456354
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.04736,
+   "t0": 1797611456354
   }
  ],
  "sent": {
@@ -38,13 +56,15 @@
   "SOLUSDT|low": 1797601838521,
   "SOXLBUSDT|high": 1797596459756,
   "SOXSBUSDT|low": 1797596459756,
-  "HYPEUSDT|high": 1797598858323,
+  "HYPEUSDT|high": 1797611456354,
   "BTCUSDT|low": 1797599757580,
   "XRPUSDT|low": 1797602480232,
   "SNDKBUSDT|low": 1797607872739,
   "ETHUSDT|high": 1797605151821,
   "NEARUSDT|high": 1797609666230,
-  "ZECUSDT|high": 1797611130051
+  "ZECUSDT|high": 1797611130051,
+  "SOLUSDT|high": 1797611456354,
+  "DOGEUSDT|high": 1797611456354
  },
  "stats": {
   "n": 1194,
