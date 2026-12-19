@@ -195,12 +195,6 @@
   "2026-12-18|HYPEUSDT|D|yaklasiyor_zirve": 1797634544
  },
  "breaks": {
-  "2026-12-11|HYPEUSDT|D|-1": {
-   "level": 60.06,
-   "away": 4.045954045954046,
-   "retested": true,
-   "t": 1796947542399
-  },
   "2026-12-11|XAUTUSDT|D|-1": {
    "level": 3653.99,
    "away": 0.5848401336621034,
