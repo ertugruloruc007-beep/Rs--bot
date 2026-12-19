@@ -201,7 +201,8 @@
   "2026-12-19|XRPUSDT|D|yaklasiyor_zirve": 1797641150,
   "2026-12-19|ZECUSDT|D|kirdi_zirve": 1797641150,
   "2026-12-19|BNBUSDT|D|yaklasiyor_zirve": 1797641150,
-  "2026-12-19|ETHUSDT|D|yaklasiyor_zirve": 1797641447
+  "2026-12-19|ETHUSDT|D|yaklasiyor_zirve": 1797641447,
+  "2026-12-19|ZECUSDT|D|retest_zirve": 1797642090
  },
  "breaks": {
   "2026-12-11|ZECUSDT|D|-1": {
@@ -1263,7 +1264,7 @@
   "2026-12-19|ZECUSDT|D|1": {
    "level": 684.5,
    "away": 0.6281957633308918,
-   "retested": false,
+   "retested": true,
    "t": 1797640553268
   },
   "2026-12-19|BNBUSDT|D|1": {
@@ -1277,6 +1278,12 @@
    "away": 0.014949917775459884,
    "retested": false,
    "t": 1797640553268
+  },
+  "2026-12-19|BTCUSDT|D|1": {
+   "level": 46222.0,
+   "away": 0.28216001038466154,
+   "retested": false,
+   "t": 1797642090055
   }
  },
  "signals": [
@@ -1289,16 +1296,6 @@
    "level": 28.59,
    "t0": 1797633952521,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 66.66,
-   "level": 66.89,
-   "t0": 1797634544949,
-   "base": "https://data-api.binance.vision/api/v3"
   },
   {
    "sym": "HYPEUSDT",
@@ -1379,13 +1376,23 @@
    "level": 1539.77,
    "t0": 1797641447607,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 685.7,
+   "level": 684.5,
+   "t0": 1797642090055,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 281,
-   "win": 151,
-   "sum": 32.89108450326131
+   "n": 282,
+   "win": 152,
+   "sum": 33.026098004611455
   },
   "kirdi_dip": {
    "n": 64,
@@ -1413,9 +1420,9 @@
    "sum": 12.706073630519587
   },
   "yaklasiyor_zirve": {
-   "n": 33,
-   "win": 16,
-   "sum": 11.028600473016441
+   "n": 34,
+   "win": 17,
+   "sum": 11.163613974366587
   }
  },
  "perps": {
