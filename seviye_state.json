@@ -215,7 +215,8 @@
   "2026-12-19|ZECUSDT|D|retest_zirve": 1797642090,
   "2026-12-19|XRPUSDT|D|kirdi_zirve": 1797646853,
   "2026-12-19|BNBUSDT|D|kirdi_zirve": 1797650156,
-  "2026-12-19|NEARUSDT|D|kirdi_zirve": 1797676266
+  "2026-12-19|NEARUSDT|D|kirdi_zirve": 1797676266,
+  "2026-12-19|MMTUSDT|D|kirdi_zirve": 1797678656
  },
  "breaks": {
   "2026-12-11|DOGEUSDT|D|-1": {
@@ -1128,6 +1129,16 @@
    "entry": 2.415,
    "level": 2.388,
    "t0": 1797676266458,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "MMTUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.2014,
+   "level": 0.1988,
+   "t0": 1797678656054,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
