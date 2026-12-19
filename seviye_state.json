@@ -213,7 +213,8 @@
   "2026-12-19|BNBUSDT|D|yaklasiyor_zirve": 1797641150,
   "2026-12-19|ETHUSDT|D|yaklasiyor_zirve": 1797641447,
   "2026-12-19|ZECUSDT|D|retest_zirve": 1797642090,
-  "2026-12-19|XRPUSDT|D|kirdi_zirve": 1797646853
+  "2026-12-19|XRPUSDT|D|kirdi_zirve": 1797646853,
+  "2026-12-19|BNBUSDT|D|kirdi_zirve": 1797650156
  },
  "breaks": {
   "2026-12-11|EDENUSDT|D|-1": {
@@ -1298,6 +1299,16 @@
    "entry": 0.7915,
    "level": 0.7805,
    "t0": 1797646853227,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 449.7,
+   "level": 448.3,
+   "t0": 1797650156408,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
