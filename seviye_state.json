@@ -515,7 +515,8 @@
   "2026-12-19|MMTUSDT|D|retest_zirve": 1797688872,
   "2026-12-19|SPCXUSDT|D|kirdi_zirve": 1797698148,
   "2026-12-19|BTCUSDT|D|kirdi_zirve": 1797701156,
-  "2026-12-19|ZECUSDT|D|yaklasiyor_zirve": 1797714952
+  "2026-12-19|ZECUSDT|D|yaklasiyor_zirve": 1797714952,
+  "2026-12-19|INITUSDT|D|retest_zirve": 1797719748
  },
  "breaks": {
   "2026-12-12|BTCUSDT|D|1": {
@@ -1487,7 +1488,7 @@
   "2026-12-19|INITUSDT|D|1": {
    "level": 0.2867,
    "away": 13.958841995116847,
-   "retested": false,
+   "retested": true,
    "t": 1797711350013
   }
  },
@@ -1510,6 +1511,16 @@
    "entry": 682.2,
    "level": 684.5,
    "t0": 1797714952623,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "INITUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.28704,
+   "level": 0.2867,
+   "t0": 1797719748487,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
