@@ -18,6 +18,12 @@
    "d": 1,
    "entry": 0.05044,
    "t0": 1797676251481
+  },
+  {
+   "sym": "MMTUSDT",
+   "d": 1,
+   "entry": 0.196,
+   "t0": 1797677443713
   }
  ],
  "sent": {
@@ -28,7 +34,8 @@
   "BTCUSDT|high": 1797667280916,
   "XRPUSDT|high": 1797667839102,
   "PEPEUSDT|high": 1797666640574,
-  "EDENUSDT|high": 1797669637498
+  "EDENUSDT|high": 1797669637498,
+  "MMTUSDT|high": 1797677443713
  },
  "stats": {
   "n": 1242,
