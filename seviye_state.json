@@ -1115,22 +1115,12 @@
   },
   "2026-12-19|MMTUSDT|D|1": {
    "level": 0.1988,
-   "away": 2.414486921529174,
+   "away": 2.565392354124745,
    "retested": false,
    "t": 1797677744129
   }
  },
  "signals": [
-  {
-   "sym": "NEARUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.415,
-   "level": 2.388,
-   "t0": 1797676266458,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "MMTUSDT",
    "kind": "kirdi_zirve",
@@ -1144,9 +1134,9 @@
  ],
  "stats": {
   "all": {
-   "n": 293,
+   "n": 294,
    "win": 157,
-   "sum": 30.19997706555993
+   "sum": 29.537451185642745
   },
   "kirdi_dip": {
    "n": 64,
@@ -1154,9 +1144,9 @@
    "sum": 3.6404865773290727
   },
   "kirdi_zirve": {
-   "n": 50,
+   "n": 51,
    "win": 24,
-   "sum": -2.4487788565487283
+   "sum": -3.1113047364659145
   },
   "retest_zirve": {
    "n": 42,
