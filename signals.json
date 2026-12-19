@@ -54,15 +54,27 @@
    "d": 1,
    "entry": 1578.05,
    "t0": 1797667531628
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 1,
+   "entry": 0.8,
+   "t0": 1797667839102
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.05018,
+   "t0": 1797667839102
   }
  ],
  "sent": {
   "NEARUSDT|high": 1797657640472,
   "SOLUSDT|high": 1797666640574,
-  "DOGEUSDT|high": 1797661863207,
+  "DOGEUSDT|high": 1797667839102,
   "ETHUSDT|high": 1797667531628,
   "BTCUSDT|high": 1797667280916,
-  "XRPUSDT|high": 1797647736404,
+  "XRPUSDT|high": 1797667839102,
   "PEPEUSDT|high": 1797666640574,
   "EDENUSDT|high": 1797663657939
  },
