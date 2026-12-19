@@ -1316,66 +1316,6 @@
   },
   {
    "sym": "ETHUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1540.88,
-   "level": 1539.77,
-   "t0": 1797640849211,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 46170.71,
-   "level": 46222.0,
-   "t0": 1797641150495,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1541.89,
-   "level": 1539.77,
-   "t0": 1797641150495,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 59.14,
-   "level": 58.51,
-   "t0": 1797641150495,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7801,
-   "level": 0.7805,
-   "t0": 1797641150495,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 688.7,
-   "level": 684.5,
-   "t0": 1797641150495,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ETHUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
@@ -1407,9 +1347,9 @@
  ],
  "stats": {
   "all": {
-   "n": 283,
-   "win": 152,
-   "sum": 32.56126069766888
+   "n": 289,
+   "win": 155,
+   "sum": 32.48298186157917
   },
   "kirdi_dip": {
    "n": 64,
@@ -1417,14 +1357,14 @@
    "sum": 3.6404865773290727
   },
   "kirdi_zirve": {
-   "n": 45,
-   "win": 20,
-   "sum": -4.475621951952602
+   "n": 48,
+   "win": 22,
+   "sum": -3.0607963298386447
   },
   "retest_zirve": {
-   "n": 40,
-   "win": 21,
-   "sum": -10.607331228515491
+   "n": 41,
+   "win": 22,
+   "sum": -9.033555204425369
   },
   "retest_dip": {
    "n": 48,
@@ -1437,9 +1377,9 @@
    "sum": 12.706073630519587
   },
   "yaklasiyor_zirve": {
-   "n": 35,
+   "n": 37,
    "win": 17,
-   "sum": 10.69877666742401
+   "sum": 7.63189618513021
   }
  },
  "perps": {
