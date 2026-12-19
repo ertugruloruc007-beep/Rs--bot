@@ -514,7 +514,8 @@
   "2026-12-19|MMTUSDT|D|kirdi_zirve": 1797678656,
   "2026-12-19|NEARUSDT|D|retest_zirve": 1797686742,
   "2026-12-19|MMTUSDT|D|retest_zirve": 1797688872,
-  "2026-12-19|SPCXUSDT|D|kirdi_zirve": 1797698148
+  "2026-12-19|SPCXUSDT|D|kirdi_zirve": 1797698148,
+  "2026-12-19|BTCUSDT|D|kirdi_zirve": 1797701156
  },
  "breaks": {
   "2026-12-12|BTCUSDT|D|1": {
@@ -1494,6 +1495,16 @@
    "level": 155.31,
    "t0": 1797698148040,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 46766.84,
+   "level": 46222.0,
+   "t0": 1797701156051,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
