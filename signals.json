@@ -48,13 +48,19 @@
    "d": 1,
    "entry": 47282.27,
    "t0": 1797667280916
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1578.05,
+   "t0": 1797667531628
   }
  ],
  "sent": {
   "NEARUSDT|high": 1797657640472,
   "SOLUSDT|high": 1797666640574,
   "DOGEUSDT|high": 1797661863207,
-  "ETHUSDT|high": 1797659141557,
+  "ETHUSDT|high": 1797667531628,
   "BTCUSDT|high": 1797667280916,
   "XRPUSDT|high": 1797647736404,
   "PEPEUSDT|high": 1797666640574,
