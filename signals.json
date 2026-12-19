@@ -54,6 +54,18 @@
    "d": 1,
    "entry": 450.3,
    "t0": 1797643851665
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 691.8,
+   "t0": 1797644439908
+  },
+  {
+   "sym": "ANTBUSDT",
+   "d": 1,
+   "entry": 155.3,
+   "t0": 1797644439908
   }
  ],
  "sent": {
@@ -66,9 +78,9 @@
   "SNDKBUSDT|high": 1797628837860,
   "ETHUSDT|high": 1797640543997,
   "PEPEUSDT|high": 1797636334280,
-  "ANTBUSDT|high": 1797635454680,
+  "ANTBUSDT|high": 1797644439908,
   "HYPEUSDT|high": 1797635739911,
-  "ZECUSDT|high": 1797640543997,
+  "ZECUSDT|high": 1797644439908,
   "BTCUSDT|high": 1797643851665,
   "XRPUSDT|high": 1797643851665,
   "BNBUSDT|high": 1797643851665
