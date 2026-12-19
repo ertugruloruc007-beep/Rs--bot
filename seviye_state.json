@@ -215,7 +215,8 @@
   "2026-12-19|ETHUSDT|D|yaklasiyor_zirve": 1797641447,
   "2026-12-19|ZECUSDT|D|retest_zirve": 1797642090,
   "2026-12-19|XRPUSDT|D|kirdi_zirve": 1797646853,
-  "2026-12-19|BNBUSDT|D|kirdi_zirve": 1797650156
+  "2026-12-19|BNBUSDT|D|kirdi_zirve": 1797650156,
+  "2026-12-19|NEARUSDT|D|kirdi_zirve": 1797676266
  },
  "breaks": {
   "2026-12-11|DOGEUSDT|D|-1": {
@@ -1113,7 +1114,18 @@
    "t": 1797645051956
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "NEARUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 2.415,
+   "level": 2.388,
+   "t0": 1797676266458,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 293,
