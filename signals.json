@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 1,
-   "entry": 2.446,
-   "t0": 1797651055290
-  },
-  {
    "sym": "SOLUSDT",
    "d": 1,
    "entry": 59.92,
@@ -18,12 +12,18 @@
    "d": 1,
    "entry": 2.452,
    "t0": 1797657640472
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 1,
+   "entry": 60.1,
+   "t0": 1797658263478
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1797641140742,
   "NEARUSDT|high": 1797657640472,
-  "SOLUSDT|high": 1797652864277,
+  "SOLUSDT|high": 1797658263478,
   "DOGEUSDT|high": 1797640543997,
   "ENAUSDT|high": 1797645333312,
   "ETHUSDT|high": 1797640543997,
@@ -35,8 +35,8 @@
   "UNIUSDT|high": 1797644741049
  },
  "stats": {
-  "n": 1225,
-  "win": 608,
-  "sum": 226.18710252983735
+  "n": 1226,
+  "win": 609,
+  "sum": 226.35063482746614
  }
 }
