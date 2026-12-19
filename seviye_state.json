@@ -66,7 +66,6 @@
   }
  },
  "sent": {
-  "2026-12-11|SKHYUSDT|D|retest_dip": 1796982349,
   "2026-12-11|NEARUSDT|D|retest_dip": 1796985952,
   "2026-12-11|EDENUSDT|D|retest_dip": 1796993724,
   "2026-12-11|XRPUSDT|D|kirdi_dip": 1796996754,
@@ -213,24 +212,6 @@
   "2026-12-19|BNBUSDT|D|kirdi_zirve": 1797650156
  },
  "breaks": {
-  "2026-12-11|SKHYNIXUSDT|D|-1": {
-   "level": 896.96,
-   "away": 0.6510881198715697,
-   "retested": false,
-   "t": 1796982349283
-  },
-  "2026-12-11|SPYUSDT|D|-1": {
-   "level": 701.83,
-   "away": 0.13821010786088186,
-   "retested": false,
-   "t": 1796982349283
-  },
-  "2026-12-11|AAPLUSDT|D|-1": {
-   "level": 341.09,
-   "away": 0.2022926500337148,
-   "retested": false,
-   "t": 1796982349283
-  },
   "2026-12-11|DOGEUSDT|D|-1": {
    "level": 0.04665,
    "away": 1.2861736334405067,
