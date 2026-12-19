@@ -6,13 +6,20 @@
    "d": 1,
    "entry": 0.6033,
    "t0": 1797693640071
+  },
+  {
+   "sym": "ENAUSDT",
+   "d": 1,
+   "entry": 0.1284,
+   "t0": 1797695136741
   }
  ],
  "sent": {
   "DOGEUSDT|high": 1797676251481,
   "MMTUSDT|high": 1797684351973,
   "ZECUSDT|low": 1797687051301,
-  "SUIUSDT|low": 1797693640071
+  "SUIUSDT|low": 1797693640071,
+  "ENAUSDT|high": 1797695136741
  },
  "stats": {
   "n": 1248,
