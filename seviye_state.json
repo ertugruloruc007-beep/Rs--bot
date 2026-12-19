@@ -1290,16 +1290,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7915,
-   "level": 0.7805,
-   "t0": 1797646853227,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1312,9 +1302,9 @@
  ],
  "stats": {
   "all": {
-   "n": 291,
-   "win": 155,
-   "sum": 29.587959592270014
+   "n": 292,
+   "win": 156,
+   "sum": 29.777473174076714
   },
   "kirdi_dip": {
    "n": 64,
@@ -1322,9 +1312,9 @@
    "sum": 3.6404865773290727
   },
   "kirdi_zirve": {
-   "n": 48,
-   "win": 22,
-   "sum": -3.0607963298386447
+   "n": 49,
+   "win": 23,
+   "sum": -2.871282748031945
   },
   "retest_zirve": {
    "n": 42,
