@@ -42,6 +42,12 @@
    "d": 1,
    "entry": 4.21e-06,
    "t0": 1797666640574
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 47282.27,
+   "t0": 1797667280916
   }
  ],
  "sent": {
@@ -49,7 +55,7 @@
   "SOLUSDT|high": 1797666640574,
   "DOGEUSDT|high": 1797661863207,
   "ETHUSDT|high": 1797659141557,
-  "BTCUSDT|high": 1797660640436,
+  "BTCUSDT|high": 1797667280916,
   "XRPUSDT|high": 1797647736404,
   "PEPEUSDT|high": 1797666640574,
   "EDENUSDT|high": 1797663657939
