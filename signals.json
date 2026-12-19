@@ -1,6 +1,13 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 66.82,
+   "t0": 1797712841056
+  }
+ ],
  "sent": {
   "SUIUSDT|low": 1797700253053,
   "ENAUSDT|high": 1797695136741,
@@ -11,7 +18,8 @@
   "NEARUSDT|low": 1797701146699,
   "BTCUSDT|low": 1797701453477,
   "XRPUSDT|low": 1797701453477,
-  "BNBUSDT|low": 1797701453477
+  "BNBUSDT|low": 1797701453477,
+  "HYPEUSDT|high": 1797712841056
  },
  "stats": {
   "n": 1259,
