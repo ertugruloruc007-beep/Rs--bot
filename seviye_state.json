@@ -194,7 +194,13 @@
   "2026-12-18|MINIMAXUSDT|D|kirdi_zirve": 1797633952,
   "2026-12-18|HYPEUSDT|D|yaklasiyor_zirve": 1797634544,
   "2026-12-19|HYPEUSDT|D|yaklasiyor_zirve": 1797639352,
-  "2026-12-19|ETHUSDT|D|retest_zirve": 1797640849
+  "2026-12-19|ETHUSDT|D|retest_zirve": 1797640849,
+  "2026-12-19|BTCUSDT|D|yaklasiyor_zirve": 1797641150,
+  "2026-12-19|ETHUSDT|D|kirdi_zirve": 1797641150,
+  "2026-12-19|SOLUSDT|D|kirdi_zirve": 1797641150,
+  "2026-12-19|XRPUSDT|D|yaklasiyor_zirve": 1797641150,
+  "2026-12-19|ZECUSDT|D|kirdi_zirve": 1797641150,
+  "2026-12-19|BNBUSDT|D|yaklasiyor_zirve": 1797641150
  },
  "breaks": {
   "2026-12-11|ZECUSDT|D|-1": {
@@ -1311,6 +1317,56 @@
    "entry": 1540.88,
    "level": 1539.77,
    "t0": 1797640849211,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 46170.71,
+   "level": 46222.0,
+   "t0": 1797641150495,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1541.89,
+   "level": 1539.77,
+   "t0": 1797641150495,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 59.14,
+   "level": 58.51,
+   "t0": 1797641150495,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.7801,
+   "level": 0.7805,
+   "t0": 1797641150495,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 688.7,
+   "level": 684.5,
+   "t0": 1797641150495,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
