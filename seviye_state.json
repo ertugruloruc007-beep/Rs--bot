@@ -216,30 +216,6 @@
   "2026-12-19|XRPUSDT|D|kirdi_zirve": 1797646853
  },
  "breaks": {
-  "2026-12-11|BTCUSDT|D|-1": {
-   "level": 46693.0,
-   "away": 2.0359582806844743,
-   "retested": true,
-   "t": 1796958073763
-  },
-  "2026-12-11|SOLUSDT|D|-1": {
-   "level": 57.66,
-   "away": 2.809573361082202,
-   "retested": false,
-   "t": 1796958073763
-  },
-  "2026-12-11|XRPUSDT|D|-1": {
-   "level": 0.7767,
-   "away": 2.034247457190669,
-   "retested": true,
-   "t": 1796958073763
-  },
-  "2026-12-11|NEARUSDT|D|-1": {
-   "level": 2.603,
-   "away": 3.649635036496358,
-   "retested": true,
-   "t": 1796958073763
-  },
   "2026-12-11|EDENUSDT|D|-1": {
    "level": 0.09828,
    "away": 10.276760276760289,
@@ -1315,16 +1291,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ZECUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 685.7,
-   "level": 684.5,
-   "t0": 1797642090055,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1337,9 +1303,9 @@
  ],
  "stats": {
   "all": {
-   "n": 290,
+   "n": 291,
    "win": 155,
-   "sum": 30.608814193407536
+   "sum": 29.587959592270014
   },
   "kirdi_dip": {
    "n": 64,
@@ -1352,9 +1318,9 @@
    "sum": -3.0607963298386447
   },
   "retest_zirve": {
-   "n": 41,
+   "n": 42,
    "win": 22,
-   "sum": -9.033555204425369
+   "sum": -10.05440980556289
   },
   "retest_dip": {
    "n": 48,
