@@ -1125,23 +1125,12 @@
    "t": 1797677744129
   }
  },
- "signals": [
-  {
-   "sym": "MMTUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.2014,
-   "level": 0.1988,
-   "t0": 1797678656054,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 294,
-   "win": 157,
-   "sum": 29.537451185642745
+   "n": 295,
+   "win": 158,
+   "sum": 32.81451176161096
   },
   "kirdi_dip": {
    "n": 64,
@@ -1149,9 +1138,9 @@
    "sum": 3.6404865773290727
   },
   "kirdi_zirve": {
-   "n": 51,
-   "win": 24,
-   "sum": -3.1113047364659145
+   "n": 52,
+   "win": 25,
+   "sum": 0.16575583950230133
   },
   "retest_zirve": {
    "n": 42,
