@@ -48,11 +48,17 @@
    "d": 1,
    "entry": 0.7918,
    "t0": 1797647736404
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 2.446,
+   "t0": 1797651055290
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1797641140742,
-  "NEARUSDT|high": 1797643240676,
+  "NEARUSDT|high": 1797651055290,
   "SOLUSDT|high": 1797640543997,
   "DOGEUSDT|high": 1797640543997,
   "ENAUSDT|high": 1797645333312,
