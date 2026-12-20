@@ -545,7 +545,8 @@
   "2026-12-20|SOXLUSDT|D|kirdi_dip": 1797762668,
   "2026-12-20|SOXSUSDT|D|kirdi_zirve": 1797762668,
   "2026-12-20|FILUSDT|D|retest_dip": 1797762668,
-  "2026-12-20|TRUMPUSDT|D|kirdi_dip": 1797762668
+  "2026-12-20|TRUMPUSDT|D|kirdi_dip": 1797762668,
+  "2026-12-20|MMTUSDT|D|kirdi_dip": 1797766541
  },
  "breaks": {
   "2026-12-12|MUUSDT|D|1": {
@@ -1573,6 +1574,12 @@
    "away": 0.6041222459132908,
    "retested": false,
    "t": 1797762668988
+  },
+  "2026-12-20|MMTUSDT|D|-1": {
+   "level": 0.1478,
+   "away": 1.2855209742895704,
+   "retested": false,
+   "t": 1797766541837
   }
  },
  "signals": [
@@ -1615,6 +1622,16 @@
    "level": 0.7624,
    "t0": 1797762668988,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "MMTUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.1459,
+   "level": 0.1478,
+   "t0": 1797766541837,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
