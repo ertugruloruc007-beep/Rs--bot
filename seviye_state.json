@@ -546,7 +546,8 @@
   "2026-12-20|MMTUSDT|D|kirdi_dip": 1797766541,
   "2026-12-20|SOLUSDT|D|kirdi_zirve": 1797772548,
   "2026-12-20|BTCUSDT|D|yaklasiyor_zirve": 1797773145,
-  "2026-12-20|XRPUSDT|D|yaklasiyor_zirve": 1797773145
+  "2026-12-20|XRPUSDT|D|yaklasiyor_zirve": 1797773145,
+  "2026-12-20|ZECUSDT|D|kirdi_zirve": 1797774647
  },
  "breaks": {
   "2026-12-12|XRPUSDT|D|1": {
@@ -1541,7 +1542,7 @@
   },
   "2026-12-20|MMTUSDT|D|-1": {
    "level": 0.1478,
-   "away": 7.2395128552097345,
+   "away": 7.510148849797023,
    "retested": false,
    "t": 1797766541837
   },
@@ -1550,6 +1551,12 @@
    "away": 1.2028340748064,
    "retested": false,
    "t": 1797772251802
+  },
+  "2026-12-20|ZECUSDT|D|1": {
+   "level": 694.9,
+   "away": 0.7051374298460178,
+   "retested": false,
+   "t": 1797774647622
   }
  },
  "signals": [
@@ -1621,6 +1628,16 @@
    "entry": 0.7972,
    "level": 0.8028,
    "t0": 1797773145867,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 699.8,
+   "level": 694.9,
+   "t0": 1797774647622,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
