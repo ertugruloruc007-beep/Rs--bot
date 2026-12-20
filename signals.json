@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ENAUSDT",
-   "d": 0,
-   "entry": 0.1251,
-   "t0": 1797767439085
-  },
-  {
    "sym": "MMTUSDT",
    "d": 1,
    "entry": 0.1444,
