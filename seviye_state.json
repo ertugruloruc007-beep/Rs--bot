@@ -398,6 +398,36 @@
      0.11256,
      0.10723
     ]
+   },
+   "VVVUSDT": {
+    "D": [
+     29.248,
+     27.672
+    ]
+   },
+   "ONDOUSDT": {
+    "D": [
+     0.226,
+     0.2166
+    ]
+   },
+   "AKEUSDT": {
+    "D": [
+     0.0006075,
+     0.0005345
+    ]
+   },
+   "KORUUSDT": {
+    "D": [
+     6.645,
+     6.502
+    ]
+   },
+   "ASTERUSDT": {
+    "D": [
+     0.4178,
+     0.4006
+    ]
    }
   }
  },
@@ -1466,13 +1496,13 @@
   },
   "2026-12-20|BTWUSDT|D|-1": {
    "level": 2.874,
-   "away": 19.091858037578294,
+   "away": 33.503827418232426,
    "retested": false,
    "t": 1797744662503
   },
   "2026-12-20|EVAAUSDT|D|-1": {
    "level": 0.506,
-   "away": 2.826086956521735,
+   "away": 5.158102766798421,
    "retested": false,
    "t": 1797744662503
   },
@@ -1496,7 +1526,7 @@
   },
   "2026-12-20|TRUMPUSDT|D|-1": {
    "level": 0.7624,
-   "away": 0.9837355718782727,
+   "away": 1.862539349422874,
    "retested": false,
    "t": 1797744662503
   },
@@ -1514,7 +1544,7 @@
   },
   "2026-12-20|USELESSUSDT|D|1": {
    "level": 0.11777,
-   "away": 0.17831366222297856,
+   "away": 9.060032266281736,
    "retested": false,
    "t": 1797762668988
   },
@@ -1559,49 +1589,15 @@
    "away": 0.47210300429185065,
    "retested": true,
    "t": 1797786073305
+  },
+  "2026-12-20|ASTERUSDT|D|-1": {
+   "level": 0.4006,
+   "away": 0.9236145781328099,
+   "retested": false,
+   "t": 1797790250138
   }
  },
  "signals": [
-  {
-   "sym": "SOXLUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 43.93,
-   "level": 44.36,
-   "t0": 1797762668988,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SOXSUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 33.52,
-   "level": 33.2,
-   "t0": 1797762668988,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "FILUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.4544,
-   "level": 0.4552,
-   "t0": 1797762668988,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "TRUMPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7549,
-   "level": 0.7624,
-   "t0": 1797762668988,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "NEARUSDT",
    "kind": "retest_dip",
@@ -1615,19 +1611,19 @@
  ],
  "stats": {
   "all": {
-   "n": 312,
-   "win": 168,
-   "sum": 36.3022201612974
+   "n": 316,
+   "win": 170,
+   "sum": 37.01567797202871
   },
   "kirdi_dip": {
-   "n": 65,
-   "win": 32,
-   "sum": 8.918073965951423
+   "n": 67,
+   "win": 33,
+   "sum": 9.659894074575092
   },
   "kirdi_zirve": {
-   "n": 55,
-   "win": 26,
-   "sum": -5.040776256473889
+   "n": 56,
+   "win": 27,
+   "sum": -4.9811103853521725
   },
   "retest_zirve": {
    "n": 46,
@@ -1635,9 +1631,9 @@
    "sum": -14.479755574612053
   },
   "retest_dip": {
-   "n": 48,
+   "n": 49,
    "win": 27,
-   "sum": 20.59887700286435
+   "sum": 20.51084883385027
   },
   "yaklasiyor_dip": {
    "n": 55,
