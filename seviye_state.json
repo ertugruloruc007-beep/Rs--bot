@@ -547,7 +547,8 @@
   "2026-12-20|SOLUSDT|D|kirdi_zirve": 1797772548,
   "2026-12-20|BTCUSDT|D|yaklasiyor_zirve": 1797773145,
   "2026-12-20|XRPUSDT|D|yaklasiyor_zirve": 1797773145,
-  "2026-12-20|ZECUSDT|D|kirdi_zirve": 1797774647
+  "2026-12-20|ZECUSDT|D|kirdi_zirve": 1797774647,
+  "2026-12-20|SOLUSDT|D|yaklasiyor_zirve": 1797775846
  },
  "breaks": {
   "2026-12-12|XRPUSDT|D|1": {
@@ -1638,6 +1639,16 @@
    "entry": 699.8,
    "level": 694.9,
    "t0": 1797774647622,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 60.39,
+   "level": 60.69,
+   "t0": 1797775846738,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
