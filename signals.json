@@ -42,6 +42,18 @@
    "d": 1,
    "entry": 683.2,
    "t0": 1797773451484
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 67.21,
+   "t0": 1797773729825
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": 1,
+   "entry": 456.9,
+   "t0": 1797773729825
   }
  ],
  "sent": {
@@ -53,7 +65,9 @@
   "ETHUSDT|high": 1797772241083,
   "SOLUSDT|high": 1797772241083,
   "XRPUSDT|high": 1797772241083,
-  "ZECUSDT|high": 1797773451484
+  "ZECUSDT|high": 1797773451484,
+  "HYPEUSDT|high": 1797773729825,
+  "BNBUSDT|high": 1797773729825
  },
  "stats": {
   "n": 1281,
