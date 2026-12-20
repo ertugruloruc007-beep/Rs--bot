@@ -1190,23 +1190,12 @@
    "t": 1797711350013
   }
  },
- "signals": [
-  {
-   "sym": "INITUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.28704,
-   "level": 0.2867,
-   "t0": 1797719748487,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 299,
+   "n": 300,
    "win": 160,
-   "sum": 32.313030757088725
+   "sum": 29.89873309822585
   },
   "kirdi_dip": {
    "n": 64,
@@ -1219,9 +1208,9 @@
    "sum": 0.5379853936051777
   },
   "retest_zirve": {
-   "n": 44,
+   "n": 45,
    "win": 22,
-   "sum": -11.074704943490254
+   "sum": -13.489002602353128
   },
   "retest_dip": {
    "n": 48,
