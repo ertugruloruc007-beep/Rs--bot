@@ -544,7 +544,8 @@
   "2026-12-20|SOXSUSDT|D|kirdi_zirve": 1797762668,
   "2026-12-20|FILUSDT|D|retest_dip": 1797762668,
   "2026-12-20|TRUMPUSDT|D|kirdi_dip": 1797762668,
-  "2026-12-20|MMTUSDT|D|kirdi_dip": 1797766541
+  "2026-12-20|MMTUSDT|D|kirdi_dip": 1797766541,
+  "2026-12-20|SOLUSDT|D|kirdi_zirve": 1797772548
  },
  "breaks": {
   "2026-12-12|ETHUSDT|D|1": {
@@ -1545,13 +1546,13 @@
   },
   "2026-12-20|MMTUSDT|D|-1": {
    "level": 0.1478,
-   "away": 6.156968876860621,
+   "away": 6.359945872801077,
    "retested": false,
    "t": 1797766541837
   },
   "2026-12-20|SOLUSDT|D|1": {
    "level": 60.69,
-   "away": 0.16477179106937126,
+   "away": 0.3624979403526098,
    "retested": false,
    "t": 1797772251802
   }
@@ -1605,6 +1606,16 @@
    "entry": 0.1459,
    "level": 0.1478,
    "t0": 1797766541837,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 60.91,
+   "level": 60.69,
+   "t0": 1797772548460,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
