@@ -1,9 +1,24 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ENAUSDT",
+   "d": 0,
+   "entry": 0.1228,
+   "t0": 1797805853722
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.04861,
+   "t0": 1797805853722
+  }
+ ],
  "sent": {
   "STRKUSDT|high": 1797796240932,
-  "HYPEUSDT|high": 1797797757251
+  "HYPEUSDT|high": 1797797757251,
+  "ENAUSDT|low": 1797805853722,
+  "DOGEUSDT|low": 1797805853722
  },
  "stats": {
   "n": 1293,
