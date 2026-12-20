@@ -368,6 +368,36 @@
      4.1464,
      3.5625
     ]
+   },
+   "CYSUSDT": {
+    "D": [
+     0.03837,
+     0.03635
+    ]
+   },
+   "EGLDUSDT": {
+    "D": [
+     2.594,
+     2.445
+    ]
+   },
+   "EIGENUSDT": {
+    "D": [
+     0.087,
+     0.07591
+    ]
+   },
+   "APRUSDT": {
+    "D": [
+     0.02218,
+     0.01828
+    ]
+   },
+   "ARBUSDT": {
+    "D": [
+     0.11256,
+     0.10723
+    ]
    }
   }
  },
@@ -512,7 +542,11 @@
   "2026-12-20|HYPEUSDT|D|yaklasiyor_zirve": 1797727549,
   "2026-12-20|ZECUSDT|D|yaklasiyor_dip": 1797736252,
   "2026-12-20|HYPEUSDT|D|yaklasiyor_dip": 1797737139,
-  "2026-12-20|SUIUSDT|D|yaklasiyor_dip": 1797744662
+  "2026-12-20|SUIUSDT|D|yaklasiyor_dip": 1797744662,
+  "2026-12-20|SOXLUSDT|D|kirdi_dip": 1797762668,
+  "2026-12-20|SOXSUSDT|D|kirdi_zirve": 1797762668,
+  "2026-12-20|FILUSDT|D|retest_dip": 1797762668,
+  "2026-12-20|TRUMPUSDT|D|kirdi_dip": 1797762668
  },
  "breaks": {
   "2026-12-12|EDENUSDT|D|1": {
@@ -1477,13 +1511,13 @@
   },
   "2026-12-20|BTWUSDT|D|-1": {
    "level": 2.874,
-   "away": 1.4892136395267979,
+   "away": 19.091858037578294,
    "retested": false,
    "t": 1797744662503
   },
   "2026-12-20|EVAAUSDT|D|-1": {
    "level": 0.506,
-   "away": 1.4426877470355788,
+   "away": 2.826086956521735,
    "retested": false,
    "t": 1797744662503
   },
@@ -1502,12 +1536,12 @@
   "2026-12-20|FILUSDT|D|-1": {
    "level": 0.4552,
    "away": 1.0325131810193282,
-   "retested": false,
+   "retested": true,
    "t": 1797744662503
   },
   "2026-12-20|TRUMPUSDT|D|-1": {
    "level": 0.7624,
-   "away": 0.9575026232948548,
+   "away": 0.9837355718782727,
    "retested": false,
    "t": 1797744662503
   },
@@ -1516,25 +1550,85 @@
    "away": 0.5754385964912332,
    "retested": false,
    "t": 1797744662503
+  },
+  "2026-12-20|SOXLUSDT|D|-1": {
+   "level": 44.36,
+   "away": 0.9693417493237145,
+   "retested": false,
+   "t": 1797762668988
+  },
+  "2026-12-20|USELESSUSDT|D|1": {
+   "level": 0.11777,
+   "away": 0.17831366222297856,
+   "retested": false,
+   "t": 1797762668988
+  },
+  "2026-12-20|SOXSUSDT|D|1": {
+   "level": 33.2,
+   "away": 0.9638554216867478,
+   "retested": false,
+   "t": 1797762668988
+  },
+  "2026-12-20|WOOUSDT|D|-1": {
+   "level": 0.00884,
+   "away": 0.5656108597285229,
+   "retested": false,
+   "t": 1797762668988
+  },
+  "2026-12-20|ARBUSDT|D|1": {
+   "level": 0.11256,
+   "away": 0.6041222459132908,
+   "retested": false,
+   "t": 1797762668988
   }
  },
  "signals": [
   {
-   "sym": "SUIUSDT",
-   "kind": "yaklasiyor_dip",
+   "sym": "SOXLUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 43.93,
+   "level": 44.36,
+   "t0": 1797762668988,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "SOXSUSDT",
+   "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
-   "entry": 0.5921,
-   "level": 0.59,
-   "t0": 1797744662503,
+   "entry": 33.52,
+   "level": 33.2,
+   "t0": 1797762668988,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "FILUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.4544,
+   "level": 0.4552,
+   "t0": 1797762668988,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "TRUMPUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.7549,
+   "level": 0.7624,
+   "t0": 1797762668988,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 303,
-   "win": 162,
-   "sum": 31.375914134237817
+   "n": 304,
+   "win": 163,
+   "sum": 31.477248368319913
   },
   "kirdi_dip": {
    "n": 64,
@@ -1557,9 +1651,9 @@
    "sum": 20.59887700286435
   },
   "yaklasiyor_dip": {
-   "n": 53,
-   "win": 37,
-   "sum": 13.377164205268688
+   "n": 54,
+   "win": 38,
+   "sum": 13.478498439350783
   },
   "yaklasiyor_zirve": {
    "n": 40,
