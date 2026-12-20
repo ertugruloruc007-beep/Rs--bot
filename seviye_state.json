@@ -1596,26 +1596,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 47244.04,
-   "level": 47478.0,
-   "t0": 1797773145867,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7972,
-   "level": 0.8028,
-   "t0": 1797773145867,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1658,9 +1638,9 @@
  ],
  "stats": {
   "all": {
-   "n": 306,
-   "win": 164,
-   "sum": 35.27724587022415
+   "n": 308,
+   "win": 166,
+   "sum": 39.65195786011401
   },
   "kirdi_dip": {
    "n": 65,
@@ -1688,9 +1668,9 @@
    "sum": 13.478498439350783
   },
   "yaklasiyor_zirve": {
-   "n": 40,
-   "win": 19,
-   "sum": 6.710403557523698
+   "n": 42,
+   "win": 21,
+   "sum": 11.085115547413555
   }
  },
  "perps": {
