@@ -6,12 +6,19 @@
    "d": 1,
    "entry": 0.05459,
    "t0": 1797796240932
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 67.88,
+   "t0": 1797797757251
   }
  ],
  "sent": {
   "NEARUSDT|low": 1797781560600,
   "ETHUSDT|low": 1797777057878,
-  "STRKUSDT|high": 1797796240932
+  "STRKUSDT|high": 1797796240932,
+  "HYPEUSDT|high": 1797797757251
  },
  "stats": {
   "n": 1291,
