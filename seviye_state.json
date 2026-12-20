@@ -580,7 +580,8 @@
   "2026-12-20|SOLUSDT|D|retest_zirve": 1797776451,
   "2026-12-20|ETHUSDT|D|yaklasiyor_dip": 1797778426,
   "2026-12-20|NEARUSDT|D|retest_dip": 1797786947,
-  "2026-12-20|XRPUSDT|D|yaklasiyor_dip": 1797806144
+  "2026-12-20|XRPUSDT|D|yaklasiyor_dip": 1797806144,
+  "2026-12-20|BTCUSDT|D|yaklasiyor_dip": 1797807046
  },
  "breaks": {
   "2026-12-13|ZECUSDT|D|-1": {
@@ -1587,7 +1588,7 @@
   },
   "2026-12-20|NEARUSDT|D|-1": {
    "level": 2.33,
-   "away": 2.0171673819742555,
+   "away": 2.060085836909873,
    "retested": true,
    "t": 1797786073305
   },
@@ -1613,6 +1614,16 @@
    "entry": 0.7724,
    "level": 0.7701,
    "t0": 1797806144487,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 45903.49,
+   "level": 45712.16,
+   "t0": 1797807046302,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
