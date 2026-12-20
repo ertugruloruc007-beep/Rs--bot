@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.318,
-   "t0": 1797781560600
-  },
-  {
    "sym": "STRKUSDT",
    "d": 1,
    "entry": 0.05337,
@@ -15,7 +9,6 @@
   }
  ],
  "sent": {
-  "ENAUSDT|low": 1797767439085,
   "NEARUSDT|low": 1797781560600,
   "MMTUSDT|low": 1797769536628,
   "BTCUSDT|high": 1797772241083,
