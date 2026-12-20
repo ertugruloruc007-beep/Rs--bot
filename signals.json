@@ -18,13 +18,20 @@
    "d": 0,
    "entry": 2.348,
    "t0": 1797764466204
+  },
+  {
+   "sym": "MMTUSDT",
+   "d": 0,
+   "entry": 0.1454,
+   "t0": 1797765931835
   }
  ],
  "sent": {
   "XRPUSDT|low": 1797744334609,
   "ENAUSDT|low": 1797760862624,
   "STRKUSDT|high": 1797762657503,
-  "NEARUSDT|low": 1797764466204
+  "NEARUSDT|low": 1797764466204,
+  "MMTUSDT|low": 1797765931835
  },
  "stats": {
   "n": 1279,
