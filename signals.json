@@ -1,10 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "STRKUSDT",
+   "d": 1,
+   "entry": 0.05459,
+   "t0": 1797796240932
+  }
+ ],
  "sent": {
   "NEARUSDT|low": 1797781560600,
   "ETHUSDT|low": 1797777057878,
-  "STRKUSDT|high": 1797787852846
+  "STRKUSDT|high": 1797796240932
  },
  "stats": {
   "n": 1291,
