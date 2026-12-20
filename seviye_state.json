@@ -548,7 +548,8 @@
   "2026-12-20|ZECUSDT|D|kirdi_zirve": 1797774647,
   "2026-12-20|SOLUSDT|D|yaklasiyor_zirve": 1797775846,
   "2026-12-20|SOLUSDT|D|retest_zirve": 1797776451,
-  "2026-12-20|ETHUSDT|D|yaklasiyor_dip": 1797778426
+  "2026-12-20|ETHUSDT|D|yaklasiyor_dip": 1797778426,
+  "2026-12-20|NEARUSDT|D|retest_dip": 1797786947
  },
  "breaks": {
   "2026-12-13|ZECUSDT|D|-1": {
@@ -1556,7 +1557,7 @@
   "2026-12-20|NEARUSDT|D|-1": {
    "level": 2.33,
    "away": 0.47210300429185065,
-   "retested": false,
+   "retested": true,
    "t": 1797786073305
   }
  },
@@ -1600,6 +1601,16 @@
    "level": 0.7624,
    "t0": 1797762668988,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.33,
+   "level": 2.33,
+   "t0": 1797786947946,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
