@@ -1594,23 +1594,13 @@
    "level": 0.7624,
    "t0": 1797762668988,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1524.1,
-   "level": 1514.45,
-   "t0": 1797778426861,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 311,
-   "win": 167,
-   "sum": 35.20583540964068
+   "n": 312,
+   "win": 168,
+   "sum": 36.3022201612974
   },
   "kirdi_dip": {
    "n": 65,
@@ -1633,9 +1623,9 @@
    "sum": 20.59887700286435
   },
   "yaklasiyor_dip": {
-   "n": 54,
-   "win": 38,
-   "sum": 13.478498439350783
+   "n": 55,
+   "win": 39,
+   "sum": 14.574883191007505
   },
   "yaklasiyor_zirve": {
    "n": 43,
