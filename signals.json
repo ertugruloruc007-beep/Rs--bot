@@ -12,13 +12,20 @@
    "d": 1,
    "entry": 0.05165,
    "t0": 1797762657503
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 2.348,
+   "t0": 1797764466204
   }
  ],
  "sent": {
   "XRPUSDT|low": 1797744334609,
   "BTCUSDT|low": 1797743132147,
   "ENAUSDT|low": 1797760862624,
-  "STRKUSDT|high": 1797762657503
+  "STRKUSDT|high": 1797762657503,
+  "NEARUSDT|low": 1797764466204
  },
  "stats": {
   "n": 1279,
