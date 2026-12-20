@@ -1190,23 +1190,12 @@
    "t": 1797728745958
   }
  },
- "signals": [
-  {
-   "sym": "HYPEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 66.99,
-   "level": 67.25,
-   "t0": 1797727549818,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 300,
-   "win": 160,
-   "sum": 29.89873309822585
+   "n": 301,
+   "win": 161,
+   "sum": 30.704823559488716
   },
   "kirdi_dip": {
    "n": 64,
@@ -1234,9 +1223,9 @@
    "sum": 12.706073630519587
   },
   "yaklasiyor_zirve": {
-   "n": 39,
-   "win": 18,
-   "sum": 5.904313096260832
+   "n": 40,
+   "win": 19,
+   "sum": 6.710403557523698
   }
  },
  "perps": {
