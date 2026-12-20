@@ -1596,16 +1596,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "SOLUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 60.56,
-   "level": 60.69,
-   "t0": 1797776451291,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1618,9 +1608,9 @@
  ],
  "stats": {
   "all": {
-   "n": 310,
+   "n": 311,
    "win": 167,
-   "sum": 36.1965883818996
+   "sum": 35.20583540964068
   },
   "kirdi_dip": {
    "n": 65,
@@ -1633,9 +1623,9 @@
    "sum": -5.040776256473889
   },
   "retest_zirve": {
-   "n": 45,
+   "n": 46,
    "win": 22,
-   "sum": -13.489002602353128
+   "sum": -14.479755574612053
   },
   "retest_dip": {
    "n": 48,
