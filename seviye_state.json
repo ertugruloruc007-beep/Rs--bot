@@ -402,8 +402,6 @@
   }
  },
  "sent": {
-  "2026-12-12|MUUUSDT|D|kirdi_zirve": 1797081049,
-  "2026-12-12|AVGOUSDT|D|kirdi_zirve": 1797081049,
   "2026-12-12|ETHUSDT|D|kirdi_zirve": 1797083142,
   "2026-12-12|HYPEUSDT|D|kirdi_zirve": 1797085857,
   "2026-12-12|ETHUSDT|D|retest_zirve": 1797087671,
@@ -549,36 +547,6 @@
   "2026-12-20|MMTUSDT|D|kirdi_dip": 1797766541
  },
  "breaks": {
-  "2026-12-12|MUUSDT|D|1": {
-   "level": 765.46,
-   "away": 0.10712512737438093,
-   "retested": false,
-   "t": 1797081049971
-  },
-  "2026-12-12|GOOGLUSDT|D|1": {
-   "level": 271.15,
-   "away": 0.2028397565922963,
-   "retested": false,
-   "t": 1797081049971
-  },
-  "2026-12-12|MUUUSDT|D|1": {
-   "level": 13.96,
-   "away": 0.28653295128939216,
-   "retested": false,
-   "t": 1797081049971
-  },
-  "2026-12-12|NATGASUSDT|D|-1": {
-   "level": 3.404,
-   "away": 0.9106933019976409,
-   "retested": false,
-   "t": 1797081049971
-  },
-  "2026-12-12|AVGOUSDT|D|1": {
-   "level": 353.62,
-   "away": 0.03676262654827087,
-   "retested": false,
-   "t": 1797081049971
-  },
   "2026-12-12|ETHUSDT|D|1": {
    "level": 1467.44,
    "away": 0.581965872539931,
@@ -1577,9 +1545,15 @@
   },
   "2026-12-20|MMTUSDT|D|-1": {
    "level": 0.1478,
-   "away": 5.886332882273333,
+   "away": 6.156968876860621,
    "retested": false,
    "t": 1797766541837
+  },
+  "2026-12-20|SOLUSDT|D|1": {
+   "level": 60.69,
+   "away": 0.16477179106937126,
+   "retested": false,
+   "t": 1797772251802
   }
  },
  "signals": [
