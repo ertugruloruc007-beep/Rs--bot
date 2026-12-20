@@ -6,12 +6,18 @@
    "d": 1,
    "entry": 1526.39,
    "t0": 1797777057878
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 2.318,
+   "t0": 1797781560600
   }
  ],
  "sent": {
   "ENAUSDT|low": 1797767439085,
   "STRKUSDT|high": 1797762657503,
-  "NEARUSDT|low": 1797764466204,
+  "NEARUSDT|low": 1797781560600,
   "MMTUSDT|low": 1797769536628,
   "BTCUSDT|high": 1797772241083,
   "ETHUSDT|high": 1797772241083,
