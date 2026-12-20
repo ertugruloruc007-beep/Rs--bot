@@ -214,7 +214,8 @@
   "2026-12-19|ZECUSDT|D|yaklasiyor_zirve": 1797714952,
   "2026-12-19|INITUSDT|D|retest_zirve": 1797719748,
   "2026-12-20|HYPEUSDT|D|yaklasiyor_zirve": 1797727549,
-  "2026-12-20|ZECUSDT|D|yaklasiyor_dip": 1797736252
+  "2026-12-20|ZECUSDT|D|yaklasiyor_dip": 1797736252,
+  "2026-12-20|HYPEUSDT|D|yaklasiyor_dip": 1797737139
  },
  "breaks": {
   "2026-12-12|HYPEUSDT|D|1": {
@@ -1193,6 +1194,16 @@
    "entry": 661.1,
    "level": 657.8,
    "t0": 1797736252788,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 65.61,
+   "level": 65.17,
+   "t0": 1797737139926,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
