@@ -72,7 +72,6 @@
   }
  },
  "sent": {
-  "2026-12-12|ETHUSDT|D|yaklasiyor_zirve": 1797039063,
   "2026-12-12|NATGASUSDT|D|yaklasiyor_dip": 1797044476,
   "2026-12-12|XRPUSDT|D|yaklasiyor_zirve": 1797050746,
   "2026-12-12|BTCUSDT|D|retest_zirve": 1797051672,
@@ -218,12 +217,6 @@
   "2026-12-20|HYPEUSDT|D|yaklasiyor_zirve": 1797727549
  },
  "breaks": {
-  "2026-12-12|BTCUSDT|D|1": {
-   "level": 47441.16,
-   "away": 1.6029119018168927,
-   "retested": true,
-   "t": 1797039063924
-  },
   "2026-12-12|METAUSDT|D|1": {
    "level": 690.07,
    "away": 0.19997971220310917,
