@@ -205,7 +205,8 @@
   "2026-12-21|ETHUSDT|D|yaklasiyor_dip": 1797814871,
   "2026-12-21|XRPUSDT|D|yaklasiyor_dip": 1797814871,
   "2026-12-21|SOLUSDT|D|yaklasiyor_dip": 1797815141,
-  "2026-12-21|ETHUSDT|D|kirdi_dip": 1797819944
+  "2026-12-21|ETHUSDT|D|kirdi_dip": 1797819944,
+  "2026-12-21|XRPUSDT|D|kirdi_dip": 1797821152
  },
  "breaks": {
   "2026-12-13|FIGHTUSDT|D|1": {
@@ -1212,13 +1213,13 @@
   },
   "2026-12-21|ETHUSDT|D|-1": {
    "level": 1515.13,
-   "away": 0.4144858856995901,
+   "away": 0.5827882755935235,
    "retested": false,
    "t": 1797815141901
   },
   "2026-12-21|XRPUSDT|D|-1": {
    "level": 0.7677,
-   "away": 0.013025921583965093,
+   "away": 0.02605184316791572,
    "retested": false,
    "t": 1797815767614
   }
@@ -1272,6 +1273,16 @@
    "entry": 1514.79,
    "level": 1515.13,
    "t0": 1797819944887,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.7675,
+   "level": 0.7677,
+   "t0": 1797821152749,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
