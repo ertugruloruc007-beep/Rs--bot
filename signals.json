@@ -18,12 +18,18 @@
    "d": -1,
    "entry": 623.2,
    "t0": 1797870936267
+  },
+  {
+   "sym": "ONDOUSDT",
+   "d": -1,
+   "entry": 0.1548,
+   "t0": 1797873645836
   }
  ],
  "sent": {
   "SOLUSDT|low": 1797857735734,
   "XRPUSDT|low": 1797865859018,
-  "ONDOUSDT|low": 1797857444511,
+  "ONDOUSDT|low": 1797873645836,
   "BTCUSDT|low": 1797852935248,
   "ENAUSDT|low": 1797856845108,
   "INITUSDT|low": 1797863458052,
