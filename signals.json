@@ -6,13 +6,19 @@
    "d": 0,
    "entry": 0.1867,
    "t0": 1797811839340
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 0,
+   "entry": 0.04817,
+   "t0": 1797814532166
   }
  ],
  "sent": {
   "STRKUSDT|high": 1797796240932,
   "HYPEUSDT|high": 1797797757251,
   "ENAUSDT|low": 1797805853722,
-  "DOGEUSDT|low": 1797805853722,
+  "DOGEUSDT|low": 1797814532166,
   "BTCUSDT|low": 1797806135033,
   "ETHUSDT|low": 1797806135033,
   "SOLUSDT|low": 1797806135033,
