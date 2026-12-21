@@ -30,12 +30,18 @@
    "d": -1,
    "entry": 0.1759,
    "t0": 1797857444511
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 57.64,
+   "t0": 1797857735734
   }
  ],
  "sent": {
   "STRKUSDT|low": 1797836470038,
   "TRXUSDT|low": 1797842760384,
-  "SOLUSDT|low": 1797849056157,
+  "SOLUSDT|low": 1797857735734,
   "ETHUSDT|low": 1797843666219,
   "XRPUSDT|low": 1797850535555,
   "ONDOUSDT|low": 1797857444511,
