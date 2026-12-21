@@ -1232,28 +1232,17 @@
    "t": 1797845466972
   }
  },
- "signals": [
-  {
-   "sym": "SOLUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 57.74,
-   "level": 58.37,
-   "t0": 1797862550551,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 331,
+   "n": 332,
    "win": 177,
-   "sum": 34.98051143206128
+   "sum": 34.911235366941774
   },
   "kirdi_dip": {
-   "n": 72,
+   "n": 73,
    "win": 35,
-   "sum": 10.10129025625832
+   "sum": 10.032014191138813
   },
   "kirdi_zirve": {
    "n": 56,
