@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": -1,
-   "entry": 627.8,
-   "t0": 1797867075931
-  },
-  {
    "sym": "HOMEUSDT",
    "d": -1,
    "entry": 0.00719,
@@ -30,7 +24,6 @@
   "SOLUSDT|low": 1797857735734,
   "XRPUSDT|low": 1797865859018,
   "ONDOUSDT|low": 1797873645836,
-  "BTCUSDT|low": 1797852935248,
   "ENAUSDT|low": 1797856845108,
   "INITUSDT|low": 1797863458052,
   "BNBUSDT|low": 1797860440368,
@@ -39,8 +32,8 @@
   "HOMEUSDT|high": 1797869742413
  },
  "stats": {
-  "n": 1314,
-  "win": 650,
-  "sum": 185.7750738808407
+  "n": 1315,
+  "win": 651,
+  "sum": 186.7307922624909
  }
 }
