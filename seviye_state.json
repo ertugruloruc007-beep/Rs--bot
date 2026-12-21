@@ -78,7 +78,6 @@
   }
  },
  "sent": {
-  "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541,
   "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246,
   "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936,
   "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055,
@@ -235,24 +234,6 @@
   "2026-12-21|HYPEUSDT|D|retest_dip": 1797877548
  },
  "breaks": {
-  "2026-12-13|PIEVERSEUSDT|D|1": {
-   "level": 4.9,
-   "away": 0.3918367346938706,
-   "retested": false,
-   "t": 1797187541815
-  },
-  "2026-12-13|CFXUSDT|D|1": {
-   "level": 0.02752,
-   "away": 1.380813953488379,
-   "retested": false,
-   "t": 1797187541815
-  },
-  "2026-12-13|FILUSDT|D|1": {
-   "level": 0.3996,
-   "away": 0.8258258258258181,
-   "retested": false,
-   "t": 1797187541815
-  },
   "2026-12-13|EDENUSDT|D|1": {
    "level": 0.13196,
    "away": 1.9551379205819939,
