@@ -54,8 +54,6 @@
   }
  },
  "sent": {
-  "2026-12-13|LTCUSDT|D|kirdi_zirve": 1797128144,
-  "2026-12-13|SKYAIUSDT|D|kirdi_dip": 1797128144,
   "2026-12-13|EDENUSDT|D|kirdi_dip": 1797136151,
   "2026-12-13|EVAAUSDT|D|kirdi_dip": 1797143975,
   "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
@@ -209,18 +207,6 @@
   "2026-12-21|SOLUSDT|D|yaklasiyor_dip": 1797815141
  },
  "breaks": {
-  "2026-12-13|LTCUSDT|D|1": {
-   "level": 40.13,
-   "away": 0.523299277348619,
-   "retested": true,
-   "t": 1797128144606
-  },
-  "2026-12-13|SKYAIUSDT|D|-1": {
-   "level": 0.04556,
-   "away": 15.474100087796314,
-   "retested": false,
-   "t": 1797128144606
-  },
   "2026-12-13|FIGHTUSDT|D|1": {
    "level": 0.032467,
    "away": 16.216465950041574,

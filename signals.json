@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ONDOUSDT",
-   "d": 0,
-   "entry": 0.1867,
-   "t0": 1797811839340
-  },
-  {
    "sym": "DOGEUSDT",
    "d": 0,
    "entry": 0.04817,
