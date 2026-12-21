@@ -24,13 +24,19 @@
    "d": 0,
    "entry": 0.2792,
    "t0": 1797815134047
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 0,
+   "entry": 1513.02,
+   "t0": 1797820271186
   }
  ],
  "sent": {
   "ENAUSDT|low": 1797805853722,
   "DOGEUSDT|low": 1797814532166,
   "BTCUSDT|low": 1797806135033,
-  "ETHUSDT|low": 1797815134047,
+  "ETHUSDT|low": 1797820271186,
   "SOLUSDT|low": 1797806135033,
   "XRPUSDT|low": 1797815134047,
   "NEARUSDT|low": 1797806135033,
