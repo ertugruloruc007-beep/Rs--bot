@@ -1204,16 +1204,6 @@
  "signals": [
   {
    "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7675,
-   "level": 0.7677,
-   "t0": 1797821152749,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
@@ -1235,14 +1225,14 @@
  ],
  "stats": {
   "all": {
-   "n": 325,
+   "n": 326,
    "win": 174,
-   "sum": 34.54596109519429
+   "sum": 34.4677851994288
   },
   "kirdi_dip": {
-   "n": 69,
+   "n": 70,
    "win": 34,
-   "sum": 9.747686268743859
+   "sum": 9.669510372978372
   },
   "kirdi_zirve": {
    "n": 56,
