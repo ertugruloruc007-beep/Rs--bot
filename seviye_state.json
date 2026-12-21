@@ -1205,23 +1205,12 @@
    "t": 1797833451330
   }
  },
- "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 45630.17,
-   "level": 45738.0,
-   "t0": 1797831662758,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 328,
+   "n": 329,
    "win": 175,
-   "sum": 34.05427821900632
+   "sum": 33.22842111612897
   },
   "kirdi_dip": {
    "n": 71,
@@ -1239,9 +1228,9 @@
    "sum": -14.479755574612053
   },
   "retest_dip": {
-   "n": 51,
+   "n": 52,
    "win": 28,
-   "sum": 19.81639081547101
+   "sum": 18.990533712593663
   },
   "yaklasiyor_dip": {
    "n": 61,
