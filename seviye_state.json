@@ -60,9 +60,6 @@
   }
  },
  "sent": {
-  "2026-12-13|EVAAUSDT|D|kirdi_dip": 1797143975,
-  "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
-  "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975,
   "2026-12-13|EDENUSDT|D|yaklasiyor_zirve": 1797183056,
   "2026-12-13|PIEVERSEUSDT|D|kirdi_zirve": 1797187541,
   "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246,
@@ -217,18 +214,6 @@
   "2026-12-21|BTCUSDT|D|retest_dip": 1797831662
  },
  "breaks": {
-  "2026-12-13|EVAAUSDT|D|-1": {
-   "level": 0.6544,
-   "away": 9.413202933985328,
-   "retested": false,
-   "t": 1797143975013
-  },
-  "2026-12-13|MSTRUSDT|D|1": {
-   "level": 63.15,
-   "away": 0.38004750593824543,
-   "retested": false,
-   "t": 1797143975013
-  },
   "2026-12-13|PIEVERSEUSDT|D|1": {
    "level": 4.9,
    "away": 0.3918367346938706,
