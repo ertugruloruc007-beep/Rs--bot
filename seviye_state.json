@@ -217,7 +217,8 @@
   "2026-12-21|XRPUSDT|D|kirdi_dip": 1797821152,
   "2026-12-21|XRPUSDT|D|retest_dip": 1797822951,
   "2026-12-21|BTCUSDT|D|kirdi_dip": 1797826549,
-  "2026-12-21|BTCUSDT|D|retest_dip": 1797831662
+  "2026-12-21|BTCUSDT|D|retest_dip": 1797831662,
+  "2026-12-21|ZECUSDT|D|retest_dip": 1797852341
  },
  "breaks": {
   "2026-12-13|PIEVERSEUSDT|D|1": {
@@ -1201,7 +1202,7 @@
   "2026-12-21|ZECUSDT|D|-1": {
    "level": 652.3,
    "away": 0.9964740150237621,
-   "retested": false,
+   "retested": true,
    "t": 1797833451330
   },
   "2026-12-21|SOLUSDT|D|-1": {
@@ -1217,7 +1218,18 @@
    "t": 1797845466972
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 651.6,
+   "level": 652.3,
+   "t0": 1797852341059,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 329,
