@@ -54,7 +54,6 @@
   }
  },
  "sent": {
-  "2026-12-13|EDENUSDT|D|kirdi_dip": 1797136151,
   "2026-12-13|EVAAUSDT|D|kirdi_dip": 1797143975,
   "2026-12-13|LTCUSDT|D|retest_zirve": 1797143975,
   "2026-12-13|MSTRUSDT|D|kirdi_zirve": 1797143975,
@@ -211,12 +210,6 @@
   "2026-12-21|BTCUSDT|D|kirdi_dip": 1797826549
  },
  "breaks": {
-  "2026-12-13|EDENUSDT|D|-1": {
-   "level": 0.07762,
-   "away": 4.83122906467404,
-   "retested": false,
-   "t": 1797136151170
-  },
   "2026-12-13|EVAAUSDT|D|-1": {
    "level": 0.6544,
    "away": 9.413202933985328,
@@ -1200,19 +1193,15 @@
    "away": 0.5067558703922315,
    "retested": false,
    "t": 1797821743768
+  },
+  "2026-12-21|STRKUSDT|D|1": {
+   "level": 0.05544,
+   "away": 1.0642135642135646,
+   "retested": false,
+   "t": 1797827460281
   }
  },
  "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1514.79,
-   "level": 1515.13,
-   "t0": 1797819944887,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "XRPUSDT",
    "kind": "kirdi_dip",
@@ -1246,14 +1235,14 @@
  ],
  "stats": {
   "all": {
-   "n": 324,
-   "win": 173,
-   "sum": 33.955120120537735
+   "n": 325,
+   "win": 174,
+   "sum": 34.54596109519429
   },
   "kirdi_dip": {
-   "n": 68,
-   "win": 33,
-   "sum": 9.1568452940873
+   "n": 69,
+   "win": 34,
+   "sum": 9.747686268743859
   },
   "kirdi_zirve": {
    "n": 56,
