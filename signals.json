@@ -18,16 +18,28 @@
    "d": -1,
    "entry": 2.163,
    "t0": 1797884754213
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 56.81,
+   "t0": 1797885078650
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": -1,
+   "entry": 615.5,
+   "t0": 1797885078650
   }
  ],
  "sent": {
   "XRPUSDT|low": 1797865859018,
   "ONDOUSDT|low": 1797873645836,
-  "INITUSDT|low": 1797863458052,
   "SOXLBUSDT|low": 1797865267006,
-  "ZECUSDT|low": 1797879664640,
+  "ZECUSDT|low": 1797885078650,
   "HOMEUSDT|high": 1797869742413,
-  "NEARUSDT|low": 1797884754213
+  "NEARUSDT|low": 1797884754213,
+  "SOLUSDT|low": 1797885078650
  },
  "stats": {
   "n": 1319,
