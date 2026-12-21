@@ -202,7 +202,10 @@
   "2026-12-20|NEARUSDT|D|retest_dip": 1797786947,
   "2026-12-20|XRPUSDT|D|yaklasiyor_dip": 1797806144,
   "2026-12-20|BTCUSDT|D|yaklasiyor_dip": 1797807046,
-  "2026-12-20|ZECUSDT|D|kirdi_dip": 1797807344
+  "2026-12-20|ZECUSDT|D|kirdi_dip": 1797807344,
+  "2026-12-21|BTCUSDT|D|yaklasiyor_dip": 1797814871,
+  "2026-12-21|ETHUSDT|D|yaklasiyor_dip": 1797814871,
+  "2026-12-21|XRPUSDT|D|yaklasiyor_dip": 1797814871
  },
  "breaks": {
   "2026-12-13|LTCUSDT|D|1": {
@@ -1222,26 +1225,46 @@
  },
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_dip",
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 656.0,
-   "level": 657.8,
-   "t0": 1797807344926,
+   "d": 1,
+   "entry": 45976.11,
+   "level": 45738.0,
+   "t0": 1797814871729,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1522.31,
+   "level": 1515.13,
+   "t0": 1797814871729,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.7711,
+   "level": 0.7677,
+   "t0": 1797814871729,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 319,
+   "n": 320,
    "win": 172,
-   "sum": 37.08735208224071
+   "sum": 36.584303301752925
   },
   "kirdi_dip": {
-   "n": 67,
+   "n": 68,
    "win": 33,
-   "sum": 9.659894074575092
+   "sum": 9.1568452940873
   },
   "kirdi_zirve": {
    "n": 56,
