@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04817,
-   "t0": 1797814532166
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1513.24,
