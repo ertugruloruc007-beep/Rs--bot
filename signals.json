@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ENAUSDT",
-   "d": 0,
-   "entry": 0.1228,
-   "t0": 1797805853722
-  },
-  {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04861,
-   "t0": 1797805853722
-  },
-  {
    "sym": "BTCUSDT",
    "d": 0,
    "entry": 46016.2,
