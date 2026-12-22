@@ -1572,7 +1572,7 @@
   },
   "2026-12-22|ETHUSDT|D|-1": {
    "level": 1458.39,
-   "away": 0.5855772461413058,
+   "away": 0.6925445182701565,
    "retested": true,
    "t": 1797921650533
   }
@@ -1639,16 +1639,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 437.5,
-   "level": 435.1,
-   "t0": 1797919277326,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1681,9 +1671,9 @@
  ],
  "stats": {
   "all": {
-   "n": 341,
-   "win": 181,
-   "sum": 31.4270483660363
+   "n": 342,
+   "win": 182,
+   "sum": 31.907048366036314
   },
   "kirdi_dip": {
    "n": 75,
@@ -1706,9 +1696,9 @@
    "sum": 17.620125991603132
   },
   "yaklasiyor_dip": {
-   "n": 66,
-   "win": 44,
-   "sum": 13.106142083689875
+   "n": 67,
+   "win": 45,
+   "sum": 13.58614208368989
   },
   "yaklasiyor_zirve": {
    "n": 43,
