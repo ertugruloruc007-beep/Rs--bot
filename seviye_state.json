@@ -366,8 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-14|TRUMPUSDT|D|retest_zirve": 1797268844,
-  "2026-12-14|ENAUSDT|D|retest_zirve": 1797268844,
   "2026-12-15|XRPUSDT|D|yaklasiyor_dip": 1797294336,
   "2026-12-15|HYPEUSDT|D|yaklasiyor_dip": 1797294660,
   "2026-12-15|NEARUSDT|D|yaklasiyor_dip": 1797295251,
@@ -534,18 +532,6 @@
   "2026-12-22|ETHUSDT|D|retest_dip": 1797922543
  },
  "breaks": {
-  "2026-12-14|SNXXUSDT|D|1": {
-   "level": 15.41,
-   "away": 1.1031797534068781,
-   "retested": false,
-   "t": 1797268844908
-  },
-  "2026-12-14|TAOUSDT|D|1": {
-   "level": 151.67,
-   "away": 0.5604272433573039,
-   "retested": false,
-   "t": 1797268844908
-  },
   "2026-12-15|HYPEUSDT|D|-1": {
    "level": 60.21,
    "away": 1.627636605215087,
@@ -1532,7 +1518,7 @@
   },
   "2026-12-22|XRPUSDT|D|-1": {
    "level": 0.7436,
-   "away": 0.83378160301237,
+   "away": 0.8472296933835506,
    "retested": true,
    "t": 1797917467151
   },
