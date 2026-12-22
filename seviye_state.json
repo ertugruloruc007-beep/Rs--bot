@@ -60,7 +60,6 @@
   }
  },
  "sent": {
-  "2026-12-14|INITUSDT|D|yaklasiyor_dip": 1797211246,
   "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936,
   "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055,
   "2026-12-14|EDENUSDT|D|retest_zirve": 1797225351,
@@ -214,7 +213,9 @@
   "2026-12-21|ZECUSDT|D|kirdi_dip": 1797852663,
   "2026-12-21|SOLUSDT|D|kirdi_dip": 1797862550,
   "2026-12-21|HYPEUSDT|D|retest_dip": 1797877548,
-  "2026-12-22|ZECUSDT|D|yaklasiyor_dip": 1797897693
+  "2026-12-22|ZECUSDT|D|yaklasiyor_dip": 1797897693,
+  "2026-12-22|ZECUSDT|D|retest_dip": 1797902453,
+  "2026-12-22|HYPEUSDT|D|yaklasiyor_dip": 1797902453
  },
  "breaks": {
   "2026-12-14|INITUSDT|D|-1": {
@@ -1210,7 +1211,7 @@
   "2026-12-22|ZECUSDT|D|-1": {
    "level": 608.8,
    "away": 0.4763469119579464,
-   "retested": false,
+   "retested": true,
    "t": 1797900956505
   }
  },
@@ -1223,6 +1224,26 @@
    "entry": 609.9,
    "level": 608.8,
    "t0": 1797897693001,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 607.7,
+   "level": 608.8,
+   "t0": 1797902453275,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 64.52,
+   "level": 64.11,
+   "t0": 1797902453275,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
