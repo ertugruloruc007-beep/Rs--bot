@@ -528,7 +528,9 @@
   "2026-12-22|EWYUSDT|D|yaklasiyor_dip": 1797914453,
   "2026-12-22|TSLAUSDT|D|kirdi_dip": 1797914453,
   "2026-12-22|SQQQUSDT|D|yaklasiyor_zirve": 1797914453,
-  "2026-12-22|CRWVUSDT|D|yaklasiyor_dip": 1797914453
+  "2026-12-22|CRWVUSDT|D|yaklasiyor_dip": 1797914453,
+  "2026-12-22|ETHUSDT|D|yaklasiyor_dip": 1797917467,
+  "2026-12-22|XRPUSDT|D|kirdi_dip": 1797917467
  },
  "breaks": {
   "2026-12-14|KORUUSDT|D|-1": {
@@ -1505,7 +1507,7 @@
   },
   "2026-12-22|ZECUSDT|D|-1": {
    "level": 608.8,
-   "away": 0.8541392904073476,
+   "away": 1.4126149802890784,
    "retested": true,
    "t": 1797900956505
   },
@@ -1586,6 +1588,12 @@
    "away": 0.543727982845764,
    "retested": false,
    "t": 1797914453044
+  },
+  "2026-12-22|XRPUSDT|D|-1": {
+   "level": 0.7436,
+   "away": 0.026896180742346554,
+   "retested": false,
+   "t": 1797917467151
   }
  },
  "signals": [
@@ -1648,6 +1656,26 @@
    "level": 124.13,
    "t0": 1797914453044,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1465.38,
+   "level": 1458.39,
+   "t0": 1797917467151,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.7434,
+   "level": 0.7436,
+   "t0": 1797917467151,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
