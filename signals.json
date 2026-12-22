@@ -18,6 +18,18 @@
    "d": -1,
    "entry": 45772.08,
    "t0": 1797909345304
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 0,
+   "entry": 41.48,
+   "t0": 1797912942821
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 0,
+   "entry": 139.44,
+   "t0": 1797912942821
   }
  ],
  "sent": {
@@ -26,7 +38,9 @@
   "SOLUSDT|high": 1797899454164,
   "BNBUSDT|high": 1797906937038,
   "ETHUSDT|high": 1797907547177,
-  "BTCUSDT|high": 1797909345304
+  "BTCUSDT|high": 1797909345304,
+  "SOXLBUSDT|low": 1797912942821,
+  "NVDABUSDT|low": 1797912942821
  },
  "stats": {
   "n": 1329,
