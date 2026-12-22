@@ -215,7 +215,8 @@
   "2026-12-21|HYPEUSDT|D|retest_dip": 1797877548,
   "2026-12-22|ZECUSDT|D|yaklasiyor_dip": 1797897693,
   "2026-12-22|ZECUSDT|D|retest_dip": 1797902453,
-  "2026-12-22|HYPEUSDT|D|yaklasiyor_dip": 1797902453
+  "2026-12-22|HYPEUSDT|D|yaklasiyor_dip": 1797902453,
+  "2026-12-22|ZECUSDT|D|kirdi_dip": 1797903950
  },
  "breaks": {
   "2026-12-14|ZECUSDT|D|-1": {
@@ -1238,6 +1239,16 @@
    "entry": 64.52,
    "level": 64.11,
    "t0": 1797902453275,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 606.3,
+   "level": 608.8,
+   "t0": 1797903950929,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
