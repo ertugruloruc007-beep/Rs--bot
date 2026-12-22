@@ -1569,33 +1569,12 @@
    "t": 1797975953502
   }
  },
- "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 46350.23,
-   "level": 46472.66,
-   "t0": 1797971469045,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 450.3,
-   "level": 451.6,
-   "t0": 1797971469045,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 347,
+   "n": 349,
    "win": 183,
-   "sum": 4.7498903271693536
+   "sum": -3.430059571305083
   },
   "kirdi_dip": {
    "n": 77,
@@ -1623,9 +1602,9 @@
    "sum": 13.58614208368989
   },
   "yaklasiyor_zirve": {
-   "n": 44,
+   "n": 46,
    "win": 22,
-   "sum": -6.8086602012570605
+   "sum": -14.988610099731497
   }
  },
  "perps": {
