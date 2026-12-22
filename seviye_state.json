@@ -1482,7 +1482,7 @@
   },
   "2026-12-22|ZECUSDT|D|-1": {
    "level": 608.8,
-   "away": 1.8725361366622828,
+   "away": 1.971090670170828,
    "retested": true,
    "t": 1797900956505
   },
@@ -1639,16 +1639,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 56.63,
-   "level": 56.29,
-   "t0": 1797918649168,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1691,9 +1681,9 @@
  ],
  "stats": {
   "all": {
-   "n": 340,
-   "win": 180,
-   "sum": 30.879635334074457
+   "n": 341,
+   "win": 181,
+   "sum": 31.4270483660363
   },
   "kirdi_dip": {
    "n": 75,
@@ -1716,9 +1706,9 @@
    "sum": 17.620125991603132
   },
   "yaklasiyor_dip": {
-   "n": 65,
-   "win": 43,
-   "sum": 12.558729051728033
+   "n": 66,
+   "win": 44,
+   "sum": 13.106142083689875
   },
   "yaklasiyor_zirve": {
    "n": 43,
