@@ -1578,16 +1578,6 @@
  },
  "signals": [
   {
-   "sym": "SKHYUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 127.58,
-   "level": 127.77,
-   "t0": 1797907252810,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
    "sym": "SOXLUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
