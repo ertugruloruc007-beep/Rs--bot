@@ -534,7 +534,8 @@
   "2026-12-22|SOLUSDT|D|yaklasiyor_dip": 1797918649,
   "2026-12-22|BNBUSDT|D|yaklasiyor_dip": 1797919277,
   "2026-12-22|XRPUSDT|D|retest_dip": 1797919864,
-  "2026-12-22|ETHUSDT|D|kirdi_dip": 1797921949
+  "2026-12-22|ETHUSDT|D|kirdi_dip": 1797921949,
+  "2026-12-22|ETHUSDT|D|retest_dip": 1797922543
  },
  "breaks": {
   "2026-12-14|HYPEUSDT|D|1": {
@@ -1572,7 +1573,7 @@
   "2026-12-22|ETHUSDT|D|-1": {
    "level": 1458.39,
    "away": 0.5094659178957661,
-   "retested": false,
+   "retested": true,
    "t": 1797921650533
   }
  },
@@ -1705,6 +1706,16 @@
    "entry": 1450.96,
    "level": 1458.39,
    "t0": 1797921949661,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1455.68,
+   "level": 1458.39,
+   "t0": 1797922543363,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
