@@ -1523,16 +1523,6 @@
  },
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 606.3,
-   "level": 608.8,
-   "t0": 1797903950929,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SKHYUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1545,14 +1535,14 @@
  ],
  "stats": {
   "all": {
-   "n": 336,
+   "n": 337,
    "win": 179,
-   "sum": 33.99134469515523
+   "sum": 31.9461525460541
   },
   "kirdi_dip": {
-   "n": 73,
+   "n": 74,
    "win": 35,
-   "sum": 10.032014191138813
+   "sum": 7.986822042037686
   },
   "kirdi_zirve": {
    "n": 56,
