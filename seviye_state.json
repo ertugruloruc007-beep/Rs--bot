@@ -60,7 +60,6 @@
   }
  },
  "sent": {
-  "2026-12-14|ZECUSDT|D|kirdi_dip": 1797213936,
   "2026-12-14|EDENUSDT|D|kirdi_zirve": 1797219055,
   "2026-12-14|EDENUSDT|D|retest_zirve": 1797225351,
   "2026-12-14|TRUMPUSDT|D|kirdi_zirve": 1797229537,
@@ -219,12 +218,6 @@
   "2026-12-22|ZECUSDT|D|kirdi_dip": 1797903950
  },
  "breaks": {
-  "2026-12-14|ZECUSDT|D|-1": {
-   "level": 712.8,
-   "away": 12.480359147025803,
-   "retested": true,
-   "t": 1797213936799
-  },
   "2026-12-14|EDENUSDT|D|1": {
    "level": 0.13959,
    "away": 34.02106168063616,
@@ -1213,16 +1206,6 @@
  "signals": [
   {
    "sym": "ZECUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 609.9,
-   "level": 608.8,
-   "t0": 1797897693001,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ZECUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
@@ -1254,9 +1237,9 @@
  ],
  "stats": {
   "all": {
-   "n": 333,
+   "n": 334,
    "win": 178,
-   "sum": 35.493075820164854
+   "sum": 35.36190677605927
   },
   "kirdi_dip": {
    "n": 73,
@@ -1279,9 +1262,9 @@
    "sum": 20.401103447584692
   },
   "yaklasiyor_dip": {
-   "n": 61,
+   "n": 62,
    "win": 42,
-   "sum": 12.789906308845511
+   "sum": 12.658737264739928
   },
   "yaklasiyor_zirve": {
    "n": 43,
