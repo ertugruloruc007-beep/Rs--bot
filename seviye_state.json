@@ -529,7 +529,8 @@
   "2026-12-22|BNBUSDT|D|yaklasiyor_dip": 1797919277,
   "2026-12-22|XRPUSDT|D|retest_dip": 1797919864,
   "2026-12-22|ETHUSDT|D|kirdi_dip": 1797921949,
-  "2026-12-22|ETHUSDT|D|retest_dip": 1797922543
+  "2026-12-22|ETHUSDT|D|retest_dip": 1797922543,
+  "2026-12-22|ZECUSDT|D|yaklasiyor_zirve": 1797969675
  },
  "breaks": {
   "2026-12-15|HYPEUSDT|D|-1": {
@@ -1529,7 +1530,18 @@
    "t": 1797921650533
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 668.3,
+   "level": 669.9,
+   "t0": 1797969675805,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 345,
