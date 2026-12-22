@@ -1639,26 +1639,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1465.38,
-   "level": 1458.39,
-   "t0": 1797917467151,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7434,
-   "level": 0.7436,
-   "t0": 1797917467151,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1721,14 +1701,14 @@
  ],
  "stats": {
   "all": {
-   "n": 337,
-   "win": 179,
-   "sum": 31.9461525460541
+   "n": 339,
+   "win": 180,
+   "sum": 31.550686199730077
   },
   "kirdi_dip": {
-   "n": 74,
-   "win": 35,
-   "sum": 7.986822042037686
+   "n": 75,
+   "win": 36,
+   "sum": 8.430728418147446
   },
   "kirdi_zirve": {
    "n": 56,
@@ -1746,9 +1726,9 @@
    "sum": 17.620125991603132
   },
   "yaklasiyor_dip": {
-   "n": 63,
+   "n": 64,
    "win": 43,
-   "sum": 14.069152639817439
+   "sum": 13.229779917383654
   },
   "yaklasiyor_zirve": {
    "n": 43,
