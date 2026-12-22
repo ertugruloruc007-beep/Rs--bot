@@ -531,7 +531,8 @@
   "2026-12-22|CRWVUSDT|D|yaklasiyor_dip": 1797914453,
   "2026-12-22|ETHUSDT|D|yaklasiyor_dip": 1797917467,
   "2026-12-22|XRPUSDT|D|kirdi_dip": 1797917467,
-  "2026-12-22|XRPUSDT|D|yaklasiyor_dip": 1797918054
+  "2026-12-22|XRPUSDT|D|yaklasiyor_dip": 1797918054,
+  "2026-12-22|SOLUSDT|D|yaklasiyor_dip": 1797918649
  },
  "breaks": {
   "2026-12-14|KORUUSDT|D|-1": {
@@ -1592,7 +1593,7 @@
   },
   "2026-12-22|XRPUSDT|D|-1": {
    "level": 0.7436,
-   "away": 0.2689618074233461,
+   "away": 0.416890801506185,
    "retested": false,
    "t": 1797917467151
   }
@@ -1686,6 +1687,16 @@
    "entry": 0.7451,
    "level": 0.7436,
    "t0": 1797918054326,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 56.63,
+   "level": 56.29,
+   "t0": 1797918649168,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
