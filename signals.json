@@ -12,10 +12,16 @@
    "d": -1,
    "entry": 133.65,
    "t0": 1797945939085
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 37.01,
+   "t0": 1797949864933
   }
  ],
  "sent": {
-  "SOXLBUSDT|low": 1797938141072,
+  "SOXLBUSDT|low": 1797949864933,
   "NVDABUSDT|low": 1797945939085,
   "HYPEUSDT|high": 1797937265076,
   "ANTBUSDT|low": 1797945345189
