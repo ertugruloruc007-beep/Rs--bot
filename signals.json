@@ -2,28 +2,28 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": -1,
-   "entry": 58.23,
-   "t0": 1797899454164
-  },
-  {
    "sym": "ZECUSDT",
    "d": -1,
    "entry": 607.3,
    "t0": 1797901266508
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": -1,
+   "entry": 444.9,
+   "t0": 1797906937038
   }
  ],
  "sent": {
   "ZECUSDT|low": 1797901266508,
   "NEARUSDT|low": 1797888932273,
-  "SOLUSDT|low": 1797885078650,
   "ONDOUSDT|low": 1797896748169,
-  "SOLUSDT|high": 1797899454164
+  "SOLUSDT|high": 1797899454164,
+  "BNBUSDT|high": 1797906937038
  },
  "stats": {
-  "n": 1327,
-  "win": 654,
-  "sum": 174.90360889107282
+  "n": 1328,
+  "win": 655,
+  "sum": 175.64205986136304
  }
 }
