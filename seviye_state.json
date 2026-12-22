@@ -1567,58 +1567,7 @@
    "t": 1797921650533
   }
  },
- "signals": [
-  {
-   "sym": "SOXLUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 41.01,
-   "level": 41.17,
-   "t0": 1797914453044,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "NVDAUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 138.18,
-   "level": 139.07,
-   "t0": 1797914453044,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "TQQQUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 53.33,
-   "level": 52.99,
-   "t0": 1797914453044,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "NBISUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 97.36,
-   "level": 98.56,
-   "t0": 1797914453044,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "EWYUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 124.66,
-   "level": 124.13,
-   "t0": 1797914453044,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 345,
