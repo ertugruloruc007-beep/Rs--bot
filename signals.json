@@ -12,12 +12,18 @@
    "d": 1,
    "entry": 0.04992,
    "t0": 1798064139974
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 1,
+   "entry": 141.33,
+   "t0": 1798068353135
   }
  ],
  "sent": {
   "ENAUSDT|high": 1798047338410,
   "HYPEUSDT|high": 1798054535123,
-  "NVDABUSDT|high": 1798059668655,
+  "NVDABUSDT|high": 1798068353135,
   "TRXUSDT|high": 1798048867980,
   "SOLUSDT|high": 1798050671177,
   "XRPUSDT|high": 1798050671177,
