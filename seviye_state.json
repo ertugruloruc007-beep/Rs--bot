@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-15|EDENUSDT|D|kirdi_dip": 1797329749,
   "2026-12-15|STRKUSDT|D|retest_zirve": 1797344745,
   "2026-12-15|BNBUSDT|D|retest_dip": 1797345344,
   "2026-12-15|DOGEUSDT|D|retest_dip": 1797345344,
@@ -522,12 +521,6 @@
   "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953
  },
  "breaks": {
-  "2026-12-15|EDENUSDT|D|-1": {
-   "level": 0.11846,
-   "away": 53.317575552929256,
-   "retested": false,
-   "t": 1797329749945
-  },
   "2026-12-15|SKHYUSDT|D|-1": {
    "level": 124.08,
    "away": 4.569632495164411,
