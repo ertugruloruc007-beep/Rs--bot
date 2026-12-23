@@ -565,7 +565,8 @@
   "2026-12-23|HOMEUSDT|D|yaklasiyor_zirve": 1798042258,
   "2026-12-23|ENAUSDT|D|yaklasiyor_zirve": 1798048254,
   "2026-12-23|ENAUSDT|D|kirdi_zirve": 1798048881,
-  "2026-12-23|SQQQUSDT|D|yaklasiyor_dip": 1798051562
+  "2026-12-23|SQQQUSDT|D|yaklasiyor_dip": 1798051562,
+  "2026-12-23|ENAUSDT|D|retest_zirve": 1798053656
  },
  "breaks": {
   "2026-12-15|SOXLUSDT|D|-1": {
@@ -1525,7 +1526,7 @@
   "2026-12-23|ENAUSDT|D|1": {
    "level": 0.1274,
    "away": 3.767660910518052,
-   "retested": false,
+   "retested": true,
    "t": 1798048881455
   },
   "2026-12-23|RIVERUSDT|D|1": {
@@ -1571,6 +1572,16 @@
    "level": 38.98,
    "t0": 1798051562734,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.1276,
+   "level": 0.1274,
+   "t0": 1798053656960,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
