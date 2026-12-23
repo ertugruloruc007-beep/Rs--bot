@@ -6,10 +6,16 @@
    "d": 1,
    "entry": 3.82e-06,
    "t0": 1798003857484
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2847,
+   "t0": 1798009264725
   }
  ],
  "sent": {
-  "TRXUSDT|high": 1798001441829,
+  "TRXUSDT|high": 1798009264725,
   "SOXLBUSDT|low": 1797996655101,
   "NVDABUSDT|low": 1797996655101,
   "PEPEUSDT|low": 1798003857484
