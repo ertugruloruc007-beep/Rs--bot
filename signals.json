@@ -36,16 +36,29 @@
    "d": 1,
    "entry": 0.04874,
    "t0": 1798036258870
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": 1,
+   "entry": 445.7,
+   "t0": 1798036535279
+  },
+  {
+   "sym": "HOMEUSDT",
+   "d": 1,
+   "entry": 0.00815,
+   "t0": 1798036535279
   }
  ],
  "sent": {
-  "HOMEUSDT|high": 1798019443155,
+  "HOMEUSDT|high": 1798036535279,
   "ADAUSDT|low": 1798033844020,
   "XRPUSDT|low": 1798034143029,
   "TRXUSDT|low": 1798034143029,
   "BTCUSDT|low": 1798036258870,
   "ETHUSDT|low": 1798036258870,
-  "DOGEUSDT|low": 1798036258870
+  "DOGEUSDT|low": 1798036258870,
+  "BNBUSDT|low": 1798036535279
  },
  "stats": {
   "n": 1380,
