@@ -380,6 +380,18 @@
      0.002796,
      0.002463
     ]
+   },
+   "RIVERUSDT": {
+    "D": [
+     1.1765,
+     0.9863
+    ]
+   },
+   "AVAXUSDT": {
+    "D": [
+     5.999,
+     5.535
+    ]
    }
   }
  },
@@ -538,7 +550,10 @@
   "2026-12-23|INTCUSDT|D|yaklasiyor_dip": 1797996953,
   "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953,
   "2026-12-23|BZUSDT|D|yaklasiyor_dip": 1798026949,
-  "2026-12-23|CLUSDT|D|yaklasiyor_dip": 1798026949
+  "2026-12-23|CLUSDT|D|yaklasiyor_dip": 1798026949,
+  "2026-12-23|SOXSUSDT|D|kirdi_zirve": 1798033859,
+  "2026-12-23|XAGUSDT|D|yaklasiyor_dip": 1798033859,
+  "2026-12-23|1000PEPEUSDT|D|kirdi_dip": 1798033859
  },
  "breaks": {
   "2026-12-15|ZECUSDT|D|-1": {
@@ -1494,6 +1509,12 @@
    "away": 1.0606060606060648,
    "retested": false,
    "t": 1797996953295
+  },
+  "2026-12-23|1000PEPEUSDT|D|-1": {
+   "level": 0.0038451,
+   "away": 0.14043848014355992,
+   "retested": false,
+   "t": 1798033859212
   }
  },
  "signals": [
@@ -1515,6 +1536,36 @@
    "entry": 81.69,
    "level": 81.27,
    "t0": 1798026949261,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "SOXSUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 39.76,
+   "level": 39.6,
+   "t0": 1798033859212,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "XAGUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 40.96,
+   "level": 40.79,
+   "t0": 1798033859212,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "1000PEPEUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.0038397,
+   "level": 0.0038451,
+   "t0": 1798033859212,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
