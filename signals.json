@@ -48,13 +48,19 @@
    "d": 1,
    "entry": 0.00821,
    "t0": 1798040135616
+  },
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2826,
+   "t0": 1798042243216
   }
  ],
  "sent": {
   "HOMEUSDT|high": 1798040135616,
   "ADAUSDT|low": 1798039243339,
   "XRPUSDT|low": 1798038336542,
-  "TRXUSDT|low": 1798034143029,
+  "TRXUSDT|low": 1798042243216,
   "BTCUSDT|low": 1798036258870,
   "ETHUSDT|low": 1798036258870,
   "DOGEUSDT|low": 1798036258870,
