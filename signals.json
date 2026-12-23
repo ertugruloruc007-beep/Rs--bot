@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "WLDUSDT",
-   "d": 0,
-   "entry": 0.2475,
-   "t0": 1797976535845
-  },
-  {
    "sym": "STRKUSDT",
    "d": 1,
    "entry": 0.05599,
