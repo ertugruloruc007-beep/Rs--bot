@@ -48,12 +48,18 @@
    "d": 1,
    "entry": 0.00815,
    "t0": 1798036535279
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 1,
+   "entry": 0.7574,
+   "t0": 1798038336542
   }
  ],
  "sent": {
   "HOMEUSDT|high": 1798036535279,
   "ADAUSDT|low": 1798033844020,
-  "XRPUSDT|low": 1798034143029,
+  "XRPUSDT|low": 1798038336542,
   "TRXUSDT|low": 1798034143029,
   "BTCUSDT|low": 1798036258870,
   "ETHUSDT|low": 1798036258870,
