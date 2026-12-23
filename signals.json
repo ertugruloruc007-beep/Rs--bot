@@ -1,8 +1,15 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "TRXUSDT",
+   "d": 1,
+   "entry": 0.2836,
+   "t0": 1797989458230
+  }
+ ],
  "sent": {
-  "TRXUSDT|high": 1797972341321,
+  "TRXUSDT|high": 1797989458230,
   "HOMEUSDT|high": 1797972933674,
   "ZECUSDT|high": 1797969337781,
   "NEARUSDT|high": 1797970250388,
