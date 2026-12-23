@@ -68,11 +68,16 @@
      0.0526,
      0.04669
     ]
+   },
+   "ENAUSDT": {
+    "D": [
+     0.1274,
+     0.1147
+    ]
    }
   }
  },
  "sent": {
-  "2026-12-15|XRPUSDT|D|yaklasiyor_dip": 1797294336,
   "2026-12-15|HYPEUSDT|D|yaklasiyor_dip": 1797294660,
   "2026-12-15|NEARUSDT|D|yaklasiyor_dip": 1797295251,
   "2026-12-15|BTCUSDT|D|yaklasiyor_dip": 1797303341,
