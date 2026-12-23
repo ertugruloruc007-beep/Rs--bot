@@ -558,7 +558,8 @@
   "2026-12-23|ANTUSDT|D|kirdi_zirve": 1798042258,
   "2026-12-23|HOMEUSDT|D|yaklasiyor_zirve": 1798042258,
   "2026-12-23|ENAUSDT|D|yaklasiyor_zirve": 1798048254,
-  "2026-12-23|ENAUSDT|D|kirdi_zirve": 1798048881
+  "2026-12-23|ENAUSDT|D|kirdi_zirve": 1798048881,
+  "2026-12-23|SQQQUSDT|D|yaklasiyor_dip": 1798051562
  },
  "breaks": {
   "2026-12-15|SOXLUSDT|D|-1": {
@@ -1511,7 +1512,7 @@
   },
   "2026-12-23|ANTUSDT|D|1": {
    "level": 148.04,
-   "away": 0.9389354228586969,
+   "away": 2.4587949202918233,
    "retested": false,
    "t": 1798042258082
   },
@@ -1520,29 +1521,21 @@
    "away": 3.767660910518052,
    "retested": false,
    "t": 1798048881455
+  },
+  "2026-12-23|RIVERUSDT|D|1": {
+   "level": 1.1765,
+   "away": 0.24649383765405036,
+   "retested": false,
+   "t": 1798051562734
+  },
+  "2026-12-23|ZHIPUUSDT|D|-1": {
+   "level": 60.0,
+   "away": 0.766666666666668,
+   "retested": false,
+   "t": 1798051562734
   }
  },
  "signals": [
-  {
-   "sym": "ANTUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 149.43,
-   "level": 148.04,
-   "t0": 1798042258082,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "HOMEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.008343,
-   "level": 0.0084,
-   "t0": 1798042258082,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "ENAUSDT",
    "kind": "yaklasiyor_zirve",
@@ -1562,13 +1555,23 @@
    "level": 0.1274,
    "t0": 1798048881455,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SQQQUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 39.15,
+   "level": 38.98,
+   "t0": 1798051562734,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 354,
-   "win": 186,
-   "sum": -5.115418678228484
+   "n": 356,
+   "win": 187,
+   "sum": -4.687848809045864
   },
   "kirdi_dip": {
    "n": 78,
@@ -1576,9 +1579,9 @@
    "sum": 0.6407271506709362
   },
   "kirdi_zirve": {
-   "n": 57,
-   "win": 27,
-   "sum": -7.999219037263628
+   "n": 58,
+   "win": 28,
+   "sum": -6.373039555231908
   },
   "retest_zirve": {
    "n": 46,
@@ -1596,9 +1599,9 @@
    "sum": 14.947539700141864
   },
   "yaklasiyor_zirve": {
-   "n": 46,
+   "n": 47,
    "win": 22,
-   "sum": -14.988610099731497
+   "sum": -16.187219712580596
   }
  },
  "perps": {
