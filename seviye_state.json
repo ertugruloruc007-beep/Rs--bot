@@ -74,6 +74,294 @@
      0.1274,
      0.1147
     ]
+   },
+   "SOXLUSDT": {
+    "D": [
+     43.94,
+     35.85
+    ]
+   },
+   "XAUUSDT": {
+    "D": [
+     3633.75,
+     3574.01
+    ]
+   },
+   "ANTUSDT": {
+    "D": [
+     148.04,
+     135.26
+    ]
+   },
+   "NVDAUSDT": {
+    "D": [
+     142.43,
+     133.58
+    ]
+   },
+   "SNDKUSDT": {
+    "D": [
+     92.02,
+     83.82
+    ]
+   },
+   "SOXSUSDT": {
+    "D": [
+     39.6,
+     33.5
+    ]
+   },
+   "INITUSDT": {
+    "D": [
+     0.22644,
+     0.10812
+    ]
+   },
+   "SKHYNIXUSDT": {
+    "D": [
+     932.21,
+     863.86
+    ]
+   },
+   "MUUSDT": {
+    "D": [
+     800.03,
+     749.02
+    ]
+   },
+   "XAGUSDT": {
+    "D": [
+     42.4,
+     40.79
+    ]
+   },
+   "SKYAIUSDT": {
+    "D": [
+     0.1414,
+     0.04212
+    ]
+   },
+   "KORUUSDT": {
+    "D": [
+     6.872,
+     6.038
+    ]
+   },
+   "BZUSDT": {
+    "D": [
+     92.16,
+     88.26
+    ]
+   },
+   "QQQUSDT": {
+    "D": [
+     680.03,
+     664.43
+    ]
+   },
+   "MSTRUSDT": {
+    "D": [
+     66.64,
+     57.21
+    ]
+   },
+   "CLUSDT": {
+    "D": [
+     85.14,
+     81.27
+    ]
+   },
+   "SPCXUSDT": {
+    "D": [
+     154.27,
+     147.12
+    ]
+   },
+   "BTWUSDT": {
+    "D": [
+     1.6328,
+     1.0238
+    ]
+   },
+   "WLDUSDT": {
+    "D": [
+     0.2682,
+     0.2333
+    ]
+   },
+   "TQQQUSDT": {
+    "D": [
+     54.46,
+     50.69
+    ]
+   },
+   "SNXXUSDT": {
+    "D": [
+     16.54,
+     13.6
+    ]
+   },
+   "SKHYUSDT": {
+    "D": [
+     131.39,
+     122.73
+    ]
+   },
+   "GOOGLUSDT": {
+    "D": [
+     292.94,
+     287.03
+    ]
+   },
+   "1000PEPEUSDT": {
+    "D": [
+     0.004151,
+     0.0038451
+    ]
+   },
+   "INTCUSDT": {
+    "D": [
+     59.0,
+     55.54
+    ]
+   },
+   "BMTUSDT": {
+    "D": [
+     0.02028,
+     0.01332
+    ]
+   },
+   "SAMSUNGUSDT": {
+    "D": [
+     139.44,
+     131.26
+    ]
+   },
+   "SQQQUSDT": {
+    "D": [
+     41.36,
+     38.98
+    ]
+   },
+   "MIRAUSDT": {
+    "D": [
+     0.03166,
+     0.02296
+    ]
+   },
+   "ADAUSDT": {
+    "D": [
+     0.134,
+     0.1217
+    ]
+   },
+   "ONDOUSDT": {
+    "D": [
+     0.1655,
+     0.1401
+    ]
+   },
+   "SUIUSDT": {
+    "D": [
+     0.5965,
+     0.5441
+    ]
+   },
+   "OUSDT": {
+    "D": [
+     0.3503,
+     0.1873
+    ]
+   },
+   "LINKUSDT": {
+    "D": [
+     8.113,
+     7.47
+    ]
+   },
+   "SPYUSDT": {
+    "D": [
+     733.72,
+     725.72
+    ]
+   },
+   "CRCLUSDT": {
+    "D": [
+     49.26,
+     44.76
+    ]
+   },
+   "AMDUSDT": {
+    "D": [
+     504.28,
+     463.74
+    ]
+   },
+   "\u9f99\u867eUSDT": {
+    "D": [
+     0.01649,
+     0.00881
+    ]
+   },
+   "MINIMAXUSDT": {
+    "D": [
+     32.52,
+     28.3
+    ]
+   },
+   "UNIUSDT": {
+    "D": [
+     4.552,
+     4.158
+    ]
+   },
+   "EWYUSDT": {
+    "D": [
+     127.98,
+     122.91
+    ]
+   },
+   "POWERUSDT": {
+    "D": [
+     0.17934,
+     0.1264
+    ]
+   },
+   "NATGASUSDT": {
+    "D": [
+     3.252,
+     3.136
+    ]
+   },
+   "TAOUSDT": {
+    "D": [
+     174.74,
+     161.32
+    ]
+   },
+   "ZHIPUUSDT": {
+    "D": [
+     71.73,
+     60.0
+    ]
+   },
+   "TSLAUSDT": {
+    "D": [
+     394.63,
+     382.63
+    ]
+   },
+   "MUUUSDT": {
+    "D": [
+     14.96,
+     13.06
+    ]
+   },
+   "BANKUSDT": {
+    "D": [
+     0.01581,
+     0.01106
+    ]
    }
   }
  },
@@ -241,7 +529,12 @@
   "2026-12-22|ZECUSDT|D|yaklasiyor_zirve": 1797969675,
   "2026-12-22|NEARUSDT|D|kirdi_dip": 1797970856,
   "2026-12-22|BTCUSDT|D|yaklasiyor_zirve": 1797971469,
-  "2026-12-22|BNBUSDT|D|yaklasiyor_zirve": 1797971469
+  "2026-12-22|BNBUSDT|D|yaklasiyor_zirve": 1797971469,
+  "2026-12-23|SOXLUSDT|D|yaklasiyor_dip": 1797996953,
+  "2026-12-23|BTWUSDT|D|yaklasiyor_dip": 1797996953,
+  "2026-12-23|TQQQUSDT|D|yaklasiyor_dip": 1797996953,
+  "2026-12-23|INTCUSDT|D|yaklasiyor_dip": 1797996953,
+  "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953
  },
  "breaks": {
   "2026-12-15|BTCUSDT|D|-1": {
@@ -1263,9 +1556,72 @@
    "away": 2.3178936724614,
    "retested": false,
    "t": 1797975953502
+  },
+  "2026-12-23|NVDAUSDT|D|-1": {
+   "level": 133.58,
+   "away": 0.3368767779607853,
+   "retested": false,
+   "t": 1797996953295
+  },
+  "2026-12-23|SOXSUSDT|D|1": {
+   "level": 39.6,
+   "away": 1.0606060606060648,
+   "retested": false,
+   "t": 1797996953295
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "SOXLUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 35.98,
+   "level": 35.85,
+   "t0": 1797996953295,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "BTWUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1.0245,
+   "level": 1.0238,
+   "t0": 1797996953295,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "TQQQUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 50.9,
+   "level": 50.69,
+   "t0": 1797996953295,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "INTCUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 55.86,
+   "level": 55.54,
+   "t0": 1797996953295,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "AMDUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 466.45,
+   "level": 463.74,
+   "t0": 1797996953295,
+   "base": "https://fapi.binance.com/fapi/v1"
+  }
+ ],
  "stats": {
   "all": {
    "n": 349,
