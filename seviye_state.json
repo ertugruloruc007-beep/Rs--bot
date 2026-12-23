@@ -569,48 +569,6 @@
   "2026-12-23|ENAUSDT|D|retest_zirve": 1798053656
  },
  "breaks": {
-  "2026-12-15|SOXLUSDT|D|-1": {
-   "level": 30.68,
-   "away": 0.13037809647978862,
-   "retested": false,
-   "t": 1797369944059
-  },
-  "2026-12-15|SOXSUSDT|D|1": {
-   "level": 53.69,
-   "away": 0.03725088470851765,
-   "retested": false,
-   "t": 1797369944059
-  },
-  "2026-12-15|QQQUSDT|D|-1": {
-   "level": 631.43,
-   "away": 0.3484155013223844,
-   "retested": false,
-   "t": 1797369944059
-  },
-  "2026-12-15|SPCXUSDT|D|1": {
-   "level": 148.94,
-   "away": 0.3491338794145362,
-   "retested": false,
-   "t": 1797369944059
-  },
-  "2026-12-15|TQQQUSDT|D|-1": {
-   "level": 43.83,
-   "away": 1.072324891626737,
-   "retested": false,
-   "t": 1797369944059
-  },
-  "2026-12-15|GOOGLUSDT|D|-1": {
-   "level": 266.66,
-   "away": 1.1887797194929932,
-   "retested": false,
-   "t": 1797369944059
-  },
-  "2026-12-15|INTCUSDT|D|-1": {
-   "level": 51.76,
-   "away": 0.2125193199381751,
-   "retested": false,
-   "t": 1797369944059
-  },
   "2026-12-15|ENAUSDT|D|-1": {
    "level": 0.09726,
    "away": 0.678593460826644,
@@ -1552,23 +1510,13 @@
    "level": 38.98,
    "t0": 1798051562734,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ENAUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.1276,
-   "level": 0.1274,
-   "t0": 1798053656960,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 358,
+   "n": 359,
    "win": 187,
-   "sum": -6.10804403957132
+   "sum": -7.675442158693574
   },
   "kirdi_dip": {
    "n": 78,
@@ -1581,9 +1529,9 @@
    "sum": -6.5294117209864115
   },
   "retest_zirve": {
-   "n": 46,
+   "n": 47,
    "win": 22,
-   "sum": -14.479755574612053
+   "sum": -16.04715369373431
   },
   "retest_dip": {
    "n": 57,
