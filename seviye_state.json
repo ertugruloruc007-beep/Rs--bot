@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-15|ETHUSDT|D|kirdi_dip": 1797317146,
   "2026-12-15|ETHUSDT|D|retest_dip": 1797318645,
   "2026-12-15|STRKUSDT|D|kirdi_zirve": 1797324653,
   "2026-12-15|HYPEUSDT|D|retest_dip": 1797325278,
@@ -527,12 +526,6 @@
   "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953
  },
  "breaks": {
-  "2026-12-15|ETHUSDT|D|-1": {
-   "level": 1366.64,
-   "away": 0.8231867938886611,
-   "retested": true,
-   "t": 1797317146810
-  },
   "2026-12-15|STRKUSDT|D|1": {
    "level": 0.04342,
    "away": 13.127590971902341,
