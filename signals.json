@@ -2,20 +2,21 @@
  "version": 2,
  "signals": [
   {
-   "sym": "STRKUSDT",
+   "sym": "HOMEUSDT",
    "d": 1,
-   "entry": 0.05706,
-   "t0": 1798011946585
+   "entry": 0.00774,
+   "t0": 1798019443155
   }
  ],
  "sent": {
   "TRXUSDT|high": 1798009264725,
   "PEPEUSDT|low": 1798003857484,
-  "STRKUSDT|high": 1798011946585
+  "STRKUSDT|high": 1798011946585,
+  "HOMEUSDT|high": 1798019443155
  },
  "stats": {
-  "n": 1378,
+  "n": 1379,
   "win": 676,
-  "sum": 119.0608517719299
+  "sum": 114.97743081153733
  }
 }
