@@ -556,7 +556,8 @@
   "2026-12-23|XAGUSDT|D|yaklasiyor_dip": 1798033859,
   "2026-12-23|1000PEPEUSDT|D|kirdi_dip": 1798033859,
   "2026-12-23|ANTUSDT|D|kirdi_zirve": 1798042258,
-  "2026-12-23|HOMEUSDT|D|yaklasiyor_zirve": 1798042258
+  "2026-12-23|HOMEUSDT|D|yaklasiyor_zirve": 1798042258,
+  "2026-12-23|ENAUSDT|D|yaklasiyor_zirve": 1798048254
  },
  "breaks": {
   "2026-12-15|HYPEUSDT|D|1": {
@@ -1540,6 +1541,16 @@
    "level": 0.0084,
    "t0": 1798042258082,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.1266,
+   "level": 0.1274,
+   "t0": 1798048254252,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
