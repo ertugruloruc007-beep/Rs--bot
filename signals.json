@@ -30,11 +30,16 @@
    "d": 1,
    "entry": 1533.07,
    "t0": 1798063542176
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.04992,
+   "t0": 1798064139974
   }
  ],
  "sent": {
   "HOMEUSDT|high": 1798044042784,
-  "TRXUSDT|low": 1798042243216,
   "ENAUSDT|high": 1798047338410,
   "HYPEUSDT|high": 1798054535123,
   "NVDABUSDT|high": 1798059668655,
@@ -45,7 +50,8 @@
   "SOXLBUSDT|high": 1798059937800,
   "ZECUSDT|high": 1798058443105,
   "BNBUSDT|high": 1798058443105,
-  "ETHUSDT|high": 1798063542176
+  "ETHUSDT|high": 1798063542176,
+  "DOGEUSDT|high": 1798064139974
  },
  "stats": {
   "n": 1404,
