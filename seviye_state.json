@@ -366,9 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-15|HYPEUSDT|D|kirdi_dip": 1797308744,
-  "2026-12-15|BNBUSDT|D|kirdi_dip": 1797308744,
-  "2026-12-15|DOGEUSDT|D|kirdi_dip": 1797308744,
   "2026-12-15|XRPUSDT|D|retest_dip": 1797316542,
   "2026-12-15|ETHUSDT|D|kirdi_dip": 1797317146,
   "2026-12-15|ETHUSDT|D|retest_dip": 1797318645,
@@ -531,12 +528,6 @@
   "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953
  },
  "breaks": {
-  "2026-12-15|BNBUSDT|D|-1": {
-   "level": 429.56,
-   "away": 2.504888723344816,
-   "retested": true,
-   "t": 1797308744914
-  },
   "2026-12-15|1000PEPEUSDT|D|-1": {
    "level": 0.0034501,
    "away": 1.0753311498217561,
