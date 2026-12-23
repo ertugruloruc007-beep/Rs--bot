@@ -366,8 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-15|ETHUSDT|D|yaklasiyor_dip": 1797307846,
-  "2026-12-15|SOLUSDT|D|yaklasiyor_dip": 1797307846,
   "2026-12-15|BTCUSDT|D|kirdi_dip": 1797308144,
   "2026-12-15|XRPUSDT|D|kirdi_dip": 1797308144,
   "2026-12-15|BNBUSDT|D|yaklasiyor_dip": 1797308144,
@@ -537,18 +535,6 @@
   "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953
  },
  "breaks": {
-  "2026-12-15|XRPUSDT|D|-1": {
-   "level": 0.7393,
-   "away": 0.7574732855403677,
-   "retested": true,
-   "t": 1797307846764
-  },
-  "2026-12-15|DOGEUSDT|D|-1": {
-   "level": 0.0451,
-   "away": 2.4611973392461195,
-   "retested": true,
-   "t": 1797307846764
-  },
   "2026-12-15|BNBUSDT|D|-1": {
    "level": 429.56,
    "away": 2.504888723344816,
