@@ -1,21 +1,14 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "HOMEUSDT",
-   "d": 1,
-   "entry": 0.00774,
-   "t0": 1798019443155
-  }
- ],
+ "signals": [],
  "sent": {
   "TRXUSDT|high": 1798009264725,
   "STRKUSDT|high": 1798011946585,
   "HOMEUSDT|high": 1798019443155
  },
  "stats": {
-  "n": 1379,
+  "n": 1380,
   "win": 676,
-  "sum": 114.97743081153733
+  "sum": 105.54590626373371
  }
 }

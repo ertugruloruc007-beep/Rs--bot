@@ -362,6 +362,24 @@
      0.01581,
      0.01106
     ]
+   },
+   "DIAUSDT": {
+    "D": [
+     0.106,
+     0.0981
+    ]
+   },
+   "TOWNSUSDT": {
+    "D": [
+     0.0008244,
+     0.0005231
+    ]
+   },
+   "PUMPUSDT": {
+    "D": [
+     0.002796,
+     0.002463
+    ]
    }
   }
  },
@@ -518,7 +536,9 @@
   "2026-12-23|BTWUSDT|D|yaklasiyor_dip": 1797996953,
   "2026-12-23|TQQQUSDT|D|yaklasiyor_dip": 1797996953,
   "2026-12-23|INTCUSDT|D|yaklasiyor_dip": 1797996953,
-  "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953
+  "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953,
+  "2026-12-23|BZUSDT|D|yaklasiyor_dip": 1798026949,
+  "2026-12-23|CLUSDT|D|yaklasiyor_dip": 1798026949
  },
  "breaks": {
   "2026-12-15|SKHYUSDT|D|-1": {
@@ -1494,7 +1514,28 @@
    "t": 1797996953295
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "BZUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 88.7,
+   "level": 88.26,
+   "t0": 1798026949261,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "CLUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 81.69,
+   "level": 81.27,
+   "t0": 1798026949261,
+   "base": "https://fapi.binance.com/fapi/v1"
+  }
+ ],
  "stats": {
   "all": {
    "n": 349,
