@@ -366,8 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-16|XRPUSDT|D|yaklasiyor_dip": 1797405650,
-  "2026-12-16|DOGEUSDT|D|kirdi_dip": 1797405650,
   "2026-12-16|ETHUSDT|D|yaklasiyor_dip": 1797412850,
   "2026-12-16|BTCUSDT|D|yaklasiyor_dip": 1797413466,
   "2026-12-16|NEARUSDT|D|yaklasiyor_dip": 1797419752,
@@ -524,7 +522,8 @@
   "2026-12-24|XRPUSDT|D|yaklasiyor_zirve": 1798085144,
   "2026-12-24|HYPEUSDT|D|yaklasiyor_zirve": 1798090268,
   "2026-12-24|ETHUSDT|D|yaklasiyor_zirve": 1798091165,
-  "2026-12-24|BTCUSDT|D|yaklasiyor_zirve": 1798091745
+  "2026-12-24|BTCUSDT|D|yaklasiyor_zirve": 1798091745,
+  "2026-12-24|ETHUSDT|D|kirdi_zirve": 1798097143
  },
  "breaks": {
   "2026-12-16|BTCUSDT|D|-1": {
@@ -1426,6 +1425,12 @@
    "away": 1.179184824403997,
    "retested": false,
    "t": 1798084881179
+  },
+  "2026-12-24|ETHUSDT|D|1": {
+   "level": 1549.8,
+   "away": 0.049038585623950894,
+   "retested": false,
+   "t": 1798097143352
   }
  },
  "signals": [
@@ -1467,6 +1472,16 @@
    "entry": 47812.97,
    "level": 48146.68,
    "t0": 1798091745125,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1550.56,
+   "level": 1549.8,
+   "t0": 1798097143352,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
