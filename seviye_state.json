@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-16|ANTUSDT|D|kirdi_zirve": 1797393049,
   "2026-12-16|EDENUSDT|D|kirdi_dip": 1797396941,
   "2026-12-16|DOGEUSDT|D|yaklasiyor_dip": 1797403546,
   "2026-12-16|XRPUSDT|D|yaklasiyor_dip": 1797405650,
@@ -525,24 +524,6 @@
   "2026-12-24|XAGUSDT|D|kirdi_zirve": 1798081548
  },
  "breaks": {
-  "2026-12-16|ANTUSDT|D|1": {
-   "level": 131.84,
-   "away": 1.516990291262136,
-   "retested": false,
-   "t": 1797393049828
-  },
-  "2026-12-16|AMDUSDT|D|1": {
-   "level": 426.83,
-   "away": 0.6419417566712765,
-   "retested": false,
-   "t": 1797393049828
-  },
-  "2026-12-16|TAOUSDT|D|1": {
-   "level": 150.33,
-   "away": 0.7982438635002918,
-   "retested": false,
-   "t": 1797393049828
-  },
   "2026-12-16|DOGEUSDT|D|-1": {
    "level": 0.04397,
    "away": 2.1150784625881287,
@@ -1427,9 +1408,21 @@
   },
   "2026-12-24|MINIMAXUSDT|D|1": {
    "level": 32.69,
-   "away": 0.5812174977057353,
+   "away": 0.8259406546344544,
    "retested": false,
    "t": 1798081548313
+  },
+  "2026-12-24|TAOUSDT|D|1": {
+   "level": 170.49,
+   "away": 0.1407707196902931,
+   "retested": false,
+   "t": 1798084250275
+  },
+  "2026-12-24|USARUSDT|D|-1": {
+   "level": 5.375,
+   "away": 0.01860465116279691,
+   "retested": false,
+   "t": 1798084250275
   }
  },
  "signals": [
