@@ -1536,16 +1536,6 @@
   },
   {
    "sym": "ZECUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 779.1,
-   "level": 784.5,
-   "t0": 1798133470339,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ZECUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1567,9 +1557,9 @@
  ],
  "stats": {
   "all": {
-   "n": 377,
-   "win": 197,
-   "sum": -4.1343511225669785
+   "n": 378,
+   "win": 198,
+   "sum": -1.0667089713668778
   },
   "kirdi_dip": {
    "n": 78,
@@ -1597,9 +1587,9 @@
    "sum": 14.947539700141864
   },
   "yaklasiyor_zirve": {
-   "n": 55,
-   "win": 24,
-   "sum": -19.60070296350374
+   "n": 56,
+   "win": 25,
+   "sum": -16.53306081230364
   }
  },
  "perps": {
