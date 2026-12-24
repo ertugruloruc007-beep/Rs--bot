@@ -526,15 +526,10 @@
   "2026-12-24|SOLUSDT|D|yaklasiyor_zirve": 1798100455,
   "2026-12-24|BNBUSDT|D|kirdi_zirve": 1798100744,
   "2026-12-24|HYPEUSDT|D|retest_zirve": 1798101667,
-  "2026-12-24|BNBUSDT|D|retest_zirve": 1798101955
+  "2026-12-24|BNBUSDT|D|retest_zirve": 1798101955,
+  "2026-12-24|HYPEUSDT|D|kirdi_zirve": 1798109157
  },
  "breaks": {
-  "2026-12-16|BTCUSDT|D|-1": {
-   "level": 43675.0,
-   "away": 2.5083915283342892,
-   "retested": true,
-   "t": 1797417951295
-  },
   "2026-12-16|NEARUSDT|D|-1": {
    "level": 2.228,
    "away": 4.71274685816876,
@@ -1472,16 +1467,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "HYPEUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 69.59,
-   "level": 69.58,
-   "t0": 1798101667612,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1490,13 +1475,23 @@
    "level": 462.4,
    "t0": 1798101955138,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 69.82,
+   "level": 69.58,
+   "t0": 1798109157440,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 368,
-   "win": 190,
-   "sum": -8.99698601942432
+   "n": 369,
+   "win": 191,
+   "sum": -8.781437808474475
   },
   "kirdi_dip": {
    "n": 78,
@@ -1509,9 +1504,9 @@
    "sum": -4.73114614183362
   },
   "retest_zirve": {
-   "n": 47,
-   "win": 22,
-   "sum": -16.04715369373431
+   "n": 48,
+   "win": 23,
+   "sum": -15.831605482784465
   },
   "retest_dip": {
    "n": 57,
