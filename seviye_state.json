@@ -522,7 +522,8 @@
   "2026-12-23|ENAUSDT|D|retest_zirve": 1798053656,
   "2026-12-24|XAGUSDT|D|kirdi_zirve": 1798081548,
   "2026-12-24|XRPUSDT|D|kirdi_zirve": 1798084881,
-  "2026-12-24|XRPUSDT|D|yaklasiyor_zirve": 1798085144
+  "2026-12-24|XRPUSDT|D|yaklasiyor_zirve": 1798085144,
+  "2026-12-24|HYPEUSDT|D|yaklasiyor_zirve": 1798090268
  },
  "breaks": {
   "2026-12-16|DOGEUSDT|D|-1": {
@@ -1461,6 +1462,16 @@
    "entry": 0.779,
    "level": 0.7802,
    "t0": 1798085144769,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HYPEUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 69.32,
+   "level": 69.58,
+   "t0": 1798090268381,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
