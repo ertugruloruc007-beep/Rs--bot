@@ -1113,18 +1113,7 @@
    "t": 1798051562734
   }
  },
- "signals": [
-  {
-   "sym": "SQQQUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 39.15,
-   "level": 38.98,
-   "t0": 1798051562734,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 359,
