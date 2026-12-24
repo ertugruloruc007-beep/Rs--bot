@@ -523,7 +523,8 @@
   "2026-12-24|ENAUSDT|D|yaklasiyor_zirve": 1798113353,
   "2026-12-24|SOLUSDT|D|retest_zirve": 1798117851,
   "2026-12-24|BTCUSDT|D|kirdi_zirve": 1798123551,
-  "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151
+  "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151,
+  "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485
  },
  "breaks": {
   "2026-12-16|BNBUSDT|D|-1": {
@@ -1404,13 +1405,13 @@
   },
   "2026-12-24|BNBUSDT|D|1": {
    "level": 462.4,
-   "away": 0.6920415224913594,
+   "away": 0.7352941176470663,
    "retested": true,
    "t": 1798100744762
   },
   "2026-12-24|BTCUSDT|D|1": {
    "level": 48146.68,
-   "away": 1.6917677397486157,
+   "away": 1.8769933877060663,
    "retested": true,
    "t": 1798101061924
   },
@@ -1468,6 +1469,16 @@
    "entry": 2.26,
    "level": 2.244,
    "t0": 1798124151612,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 61.08,
+   "level": 60.52,
+   "t0": 1798124485781,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
