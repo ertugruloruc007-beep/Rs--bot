@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-16|NEARUSDT|D|kirdi_dip": 1797421544,
   "2026-12-16|NEARUSDT|D|retest_dip": 1797422139,
   "2026-12-16|BTCUSDT|D|retest_dip": 1797431463,
   "2026-12-16|ETHUSDT|D|kirdi_dip": 1797431463,
@@ -530,12 +529,6 @@
   "2026-12-24|BTCUSDT|D|retest_zirve": 1798109744
  },
  "breaks": {
-  "2026-12-16|NEARUSDT|D|-1": {
-   "level": 2.228,
-   "away": 4.71274685816876,
-   "retested": true,
-   "t": 1797421544174
-  },
   "2026-12-16|XRPUSDT|D|-1": {
    "level": 0.732,
    "away": 2.1448087431693903,
