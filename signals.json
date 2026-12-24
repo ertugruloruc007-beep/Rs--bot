@@ -42,6 +42,12 @@
    "d": 1,
    "entry": 0.7928,
    "t0": 1798100143455
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 1,
+   "entry": 60.11,
+   "t0": 1798100443264
   }
  ],
  "sent": {
@@ -51,7 +57,7 @@
   "BTCUSDT|high": 1798099548382,
   "BNBUSDT|high": 1798097457136,
   "ETHUSDT|high": 1798099264991,
-  "SOLUSDT|high": 1798093857452,
+  "SOLUSDT|high": 1798100443264,
   "NEARUSDT|high": 1798098641274
  },
  "stats": {
