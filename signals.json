@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOXLBUSDT",
-   "d": 1,
-   "entry": 38.3,
-   "t0": 1798134934365
-  },
-  {
    "sym": "NEARUSDT",
    "d": 1,
    "entry": 2.189,
@@ -40,7 +34,6 @@
   "SOLUSDT|high": 1798124734679,
   "ZECUSDT|high": 1798134047481,
   "STRKUSDT|high": 1798130138900,
-  "TRXUSDT|low": 1798120258098,
   "NVDABUSDT|high": 1798129856622,
   "DOGEUSDT|high": 1798125043690,
   "TRXUSDT|high": 1798131044761,
@@ -50,7 +43,7 @@
   "DOGEUSDT|low": 1798140045498
  },
  "stats": {
-  "n": 1462,
+  "n": 1463,
   "win": 728,
   "sum": 136.55989403841545
  }
