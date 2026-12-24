@@ -1466,16 +1466,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BNBUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 459.6,
-   "level": 462.4,
-   "t0": 1798098072868,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SOLUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1518,9 +1508,9 @@
  ],
  "stats": {
   "all": {
-   "n": 365,
+   "n": 366,
    "win": 190,
-   "sum": -7.499008089936981
+   "sum": -8.238781806212009
   },
   "kirdi_dip": {
    "n": 78,
@@ -1548,9 +1538,9 @@
    "sum": 14.947539700141864
   },
   "yaklasiyor_zirve": {
-   "n": 52,
+   "n": 53,
    "win": 23,
-   "sum": -19.11608016374688
+   "sum": -19.855853880021908
   }
  },
  "perps": {
