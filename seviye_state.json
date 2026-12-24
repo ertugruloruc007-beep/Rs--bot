@@ -552,7 +552,8 @@
   "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260,
   "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470,
   "2026-12-24|ZECUSDT|D|retest_zirve": 1798134945,
-  "2026-12-24|NEARUSDT|D|retest_zirve": 1798135563
+  "2026-12-24|NEARUSDT|D|retest_zirve": 1798135563,
+  "2026-12-24|ETHUSDT|D|retest_zirve": 1798146077
  },
  "breaks": {
   "2026-12-16|ZECUSDT|D|1": {
@@ -1422,7 +1423,7 @@
   "2026-12-24|ETHUSDT|D|1": {
    "level": 1549.8,
    "away": 2.791327913279132,
-   "retested": false,
+   "retested": true,
    "t": 1798097143352
   },
   "2026-12-24|BNBUSDT|D|1": {
@@ -1532,6 +1533,16 @@
    "level": 128.36,
    "t0": 1798129260215,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1546.02,
+   "level": 1549.8,
+   "t0": 1798146077837,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
