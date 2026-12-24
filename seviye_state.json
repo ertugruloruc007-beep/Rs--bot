@@ -60,7 +60,6 @@
   }
  },
  "sent": {
-  "2026-12-16|KORUUSDT|D|kirdi_dip": 1797381960,
   "2026-12-16|ANTUSDT|D|kirdi_zirve": 1797393049,
   "2026-12-16|EDENUSDT|D|kirdi_dip": 1797396941,
   "2026-12-16|DOGEUSDT|D|yaklasiyor_dip": 1797403546,
@@ -219,24 +218,6 @@
   "2026-12-23|ENAUSDT|D|retest_zirve": 1798053656
  },
  "breaks": {
-  "2026-12-16|NVDAUSDT|D|-1": {
-   "level": 118.31,
-   "away": 0.1014284506804197,
-   "retested": false,
-   "t": 1797381960954
-  },
-  "2026-12-16|KORUUSDT|D|-1": {
-   "level": 5.433,
-   "away": 0.9755199705503395,
-   "retested": false,
-   "t": 1797381960954
-  },
-  "2026-12-16|EWYUSDT|D|-1": {
-   "level": 117.67,
-   "away": 0.3314353701028304,
-   "retested": false,
-   "t": 1797381960954
-  },
   "2026-12-16|EDENUSDT|D|-1": {
    "level": 0.05518,
    "away": 9.9855019934759,
