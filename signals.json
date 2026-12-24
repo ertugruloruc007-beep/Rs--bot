@@ -12,12 +12,19 @@
    "d": 1,
    "entry": 0.2856,
    "t0": 1798087241218
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 69.17,
+   "t0": 1798090530529
   }
  ],
  "sent": {
   "DIAUSDT|high": 1798075858879,
   "XRPUSDT|high": 1798086040688,
-  "TRXUSDT|high": 1798087241218
+  "TRXUSDT|high": 1798087241218,
+  "HYPEUSDT|high": 1798090530529
  },
  "stats": {
   "n": 1412,
