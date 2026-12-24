@@ -1532,23 +1532,13 @@
    "level": 128.36,
    "t0": 1798129260215,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "NEARUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.24,
-   "level": 2.244,
-   "t0": 1798135563500,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 379,
+   "n": 380,
    "win": 198,
-   "sum": -4.526430661651556
+   "sum": -6.981787804508707
   },
   "kirdi_dip": {
    "n": 78,
@@ -1561,9 +1551,9 @@
    "sum": -2.07539085162537
   },
   "retest_zirve": {
-   "n": 52,
+   "n": 53,
    "win": 25,
-   "sum": -18.27014503110124
+   "sum": -20.72550217395839
   },
   "retest_dip": {
    "n": 57,
