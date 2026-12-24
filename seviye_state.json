@@ -1499,16 +1499,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 48608.31,
-   "level": 48146.68,
-   "t0": 1798123551624,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1541,9 +1531,9 @@
  ],
  "stats": {
   "all": {
-   "n": 374,
-   "win": 194,
-   "sum": -7.563523771698163
+   "n": 375,
+   "win": 195,
+   "sum": -5.236575972031806
   },
   "kirdi_dip": {
    "n": 78,
@@ -1551,9 +1541,9 @@
    "sum": 0.6407271506709362
   },
   "kirdi_zirve": {
-   "n": 63,
-   "win": 30,
-   "sum": -5.5045635007565545
+   "n": 64,
+   "win": 31,
+   "sum": -3.1776157010901978
   },
   "retest_zirve": {
    "n": 51,
