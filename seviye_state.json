@@ -551,7 +551,8 @@
   "2026-12-24|BTCUSDT|D|kirdi_zirve": 1798123551,
   "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151,
   "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485,
-  "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260
+  "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260,
+  "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470
  },
  "breaks": {
   "2026-12-16|ZECUSDT|D|1": {
@@ -1525,6 +1526,16 @@
    "level": 128.36,
    "t0": 1798129260215,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 779.1,
+   "level": 784.5,
+   "t0": 1798133470339,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
