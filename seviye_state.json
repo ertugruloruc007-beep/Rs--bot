@@ -396,9 +396,6 @@
   }
  },
  "sent": {
-  "2026-12-16|ZECUSDT|D|yaklasiyor_dip": 1797438663,
-  "2026-12-16|BNBUSDT|D|kirdi_dip": 1797438663,
-  "2026-12-16|ENAUSDT|D|yaklasiyor_dip": 1797438663,
   "2026-12-16|XRPUSDT|D|retest_dip": 1797447942,
   "2026-12-16|ETHUSDT|D|retest_dip": 1797450045,
   "2026-12-17|ENAUSDT|D|yaklasiyor_zirve": 1797467138,
@@ -1435,7 +1432,7 @@
   },
   "2026-12-24|BTCUSDT|D|1": {
    "level": 48146.68,
-   "away": 3.345422778891502,
+   "away": 3.3942734992319368,
    "retested": true,
    "t": 1798101061924
   },
@@ -1459,7 +1456,7 @@
   },
   "2026-12-24|NEARUSDT|D|1": {
    "level": 2.244,
-   "away": 1.3368983957219163,
+   "away": 1.4260249554367015,
    "retested": false,
    "t": 1798124151612
   },
