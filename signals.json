@@ -18,13 +18,26 @@
    "d": 1,
    "entry": 69.17,
    "t0": 1798090530529
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 47557.35,
+   "t0": 1798091157580
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 1,
+   "entry": 0.7868,
+   "t0": 1798091157580
   }
  ],
  "sent": {
   "DIAUSDT|high": 1798075858879,
-  "XRPUSDT|high": 1798086040688,
+  "XRPUSDT|high": 1798091157580,
   "TRXUSDT|high": 1798087241218,
-  "HYPEUSDT|high": 1798090530529
+  "HYPEUSDT|high": 1798090530529,
+  "BTCUSDT|high": 1798091157580
  },
  "stats": {
   "n": 1412,
