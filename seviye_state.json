@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-16|NEARUSDT|D|retest_dip": 1797422139,
   "2026-12-16|BTCUSDT|D|retest_dip": 1797431463,
   "2026-12-16|ETHUSDT|D|kirdi_dip": 1797431463,
   "2026-12-16|SOLUSDT|D|retest_dip": 1797431463,
@@ -526,7 +525,8 @@
   "2026-12-24|HYPEUSDT|D|retest_zirve": 1798101667,
   "2026-12-24|BNBUSDT|D|retest_zirve": 1798101955,
   "2026-12-24|HYPEUSDT|D|kirdi_zirve": 1798109157,
-  "2026-12-24|BTCUSDT|D|retest_zirve": 1798109744
+  "2026-12-24|BTCUSDT|D|retest_zirve": 1798109744,
+  "2026-12-24|ENAUSDT|D|yaklasiyor_zirve": 1798113353
  },
  "breaks": {
   "2026-12-16|XRPUSDT|D|-1": {
@@ -1467,6 +1467,16 @@
    "entry": 48256.65,
    "level": 48146.68,
    "t0": 1798109744817,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.134,
+   "level": 0.1342,
+   "t0": 1798113353110,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
