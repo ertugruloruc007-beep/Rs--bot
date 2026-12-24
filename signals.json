@@ -54,6 +54,18 @@
    "d": 1,
    "entry": 0.05064,
    "t0": 1798101352180
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 741.9,
+   "t0": 1798105244183
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 2.259,
+   "t0": 1798105244183
   }
  ],
  "sent": {
@@ -64,9 +76,9 @@
   "BNBUSDT|high": 1798097457136,
   "ETHUSDT|high": 1798099264991,
   "SOLUSDT|high": 1798100443264,
-  "NEARUSDT|high": 1798098641274,
+  "NEARUSDT|high": 1798105244183,
   "ENAUSDT|high": 1798101054423,
-  "ZECUSDT|high": 1798101352180,
+  "ZECUSDT|high": 1798105244183,
   "DOGEUSDT|high": 1798101352180
  },
  "stats": {
