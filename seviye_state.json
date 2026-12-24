@@ -1568,16 +1568,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1546.02,
-   "level": 1549.8,
-   "t0": 1798146077837,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SKHYNIXUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1590,9 +1580,9 @@
  ],
  "stats": {
   "all": {
-   "n": 381,
-   "win": 199,
-   "sum": -6.18335336223865
+   "n": 382,
+   "win": 200,
+   "sum": -5.454384784859309
   },
   "kirdi_dip": {
    "n": 78,
@@ -1605,9 +1595,9 @@
    "sum": -2.07539085162537
   },
   "retest_zirve": {
-   "n": 53,
-   "win": 25,
-   "sum": -20.72550217395839
+   "n": 54,
+   "win": 26,
+   "sum": -19.99653359657905
   },
   "retest_dip": {
    "n": 57,
