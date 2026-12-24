@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": 1,
-   "entry": 59.75,
-   "t0": 1798093857452
-  },
-  {
    "sym": "BNBUSDT",
    "d": 1,
    "entry": 459.1,
@@ -48,22 +42,42 @@
    "d": 1,
    "entry": 0.131,
    "t0": 1798101054423
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 733.4,
+   "t0": 1798101352180
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 69.86,
+   "t0": 1798101352180
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.05064,
+   "t0": 1798101352180
   }
  ],
  "sent": {
   "XRPUSDT|high": 1798100143455,
   "TRXUSDT|high": 1798091733806,
-  "HYPEUSDT|high": 1798090530529,
+  "HYPEUSDT|high": 1798101352180,
   "BTCUSDT|high": 1798099548382,
   "BNBUSDT|high": 1798097457136,
   "ETHUSDT|high": 1798099264991,
   "SOLUSDT|high": 1798100443264,
   "NEARUSDT|high": 1798098641274,
-  "ENAUSDT|high": 1798101054423
+  "ENAUSDT|high": 1798101054423,
+  "ZECUSDT|high": 1798101352180,
+  "DOGEUSDT|high": 1798101352180
  },
  "stats": {
-  "n": 1420,
-  "win": 703,
-  "sum": 118.14438925533689
+  "n": 1421,
+  "win": 704,
+  "sum": 118.86405452730341
  }
 }
