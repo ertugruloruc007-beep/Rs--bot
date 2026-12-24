@@ -362,6 +362,36 @@
      0.1652,
      0.1511
     ]
+   },
+   "ZILUSDT": {
+    "D": [
+     0.0010319,
+     0.0008903
+    ]
+   },
+   "BIRBUSDT": {
+    "D": [
+     0.08735,
+     0.07975
+    ]
+   },
+   "VVVUSDT": {
+    "D": [
+     32.779,
+     28.49
+    ]
+   },
+   "CRCLUSDT": {
+    "D": [
+     47.76,
+     45.28
+    ]
+   },
+   "BMTUSDT": {
+    "D": [
+     0.01544,
+     0.01407
+    ]
    }
   }
  },
@@ -523,15 +553,10 @@
   "2026-12-24|SOLUSDT|D|retest_zirve": 1798117851,
   "2026-12-24|BTCUSDT|D|kirdi_zirve": 1798123551,
   "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151,
-  "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485
+  "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485,
+  "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260
  },
  "breaks": {
-  "2026-12-16|BNBUSDT|D|-1": {
-   "level": 417.57,
-   "away": 0.27061331034317493,
-   "retested": false,
-   "t": 1797437749757
-  },
   "2026-12-16|ZECUSDT|D|1": {
    "level": 644.25,
    "away": 2.0706247574699312,
@@ -1368,19 +1393,19 @@
   },
   "2026-12-24|XAGUSDT|D|1": {
    "level": 42.32,
-   "away": 0.09451795841209629,
+   "away": 0.9688090737239995,
    "retested": false,
    "t": 1798081548313
   },
   "2026-12-24|MINIMAXUSDT|D|1": {
    "level": 32.69,
-   "away": 0.8259406546344544,
+   "away": 2.202508412358516,
    "retested": false,
    "t": 1798081548313
   },
   "2026-12-24|TAOUSDT|D|1": {
    "level": 170.49,
-   "away": 0.1407707196902931,
+   "away": 0.2580796527655567,
    "retested": false,
    "t": 1798084250275
   },
@@ -1437,6 +1462,42 @@
    "away": 1.3368983957219163,
    "retested": false,
    "t": 1798124151612
+  },
+  "2026-12-24|NVDAUSDT|D|1": {
+   "level": 141.69,
+   "away": 0.9668995694826767,
+   "retested": false,
+   "t": 1798129260215
+  },
+  "2026-12-24|SAMSUNGUSDT|D|1": {
+   "level": 139.19,
+   "away": 0.18679502837846892,
+   "retested": false,
+   "t": 1798129260215
+  },
+  "2026-12-24|TQQQUSDT|D|1": {
+   "level": 54.42,
+   "away": 1.2311650128629212,
+   "retested": false,
+   "t": 1798129260215
+  },
+  "2026-12-24|UNIUSDT|D|1": {
+   "level": 4.44,
+   "away": 0.563063063063051,
+   "retested": false,
+   "t": 1798129260215
+  },
+  "2026-12-24|CRCLUSDT|D|1": {
+   "level": 47.76,
+   "away": 0.6490787269681789,
+   "retested": false,
+   "t": 1798129260215
+  },
+  "2026-12-24|ONDOUSDT|D|1": {
+   "level": 0.1652,
+   "away": 1.2711864406779605,
+   "retested": false,
+   "t": 1798129260215
   }
  },
  "signals": [
@@ -1469,6 +1530,16 @@
    "level": 60.52,
    "t0": 1798124485781,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "EWYUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 127.75,
+   "level": 128.36,
+   "t0": 1798129260215,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
