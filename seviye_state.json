@@ -521,7 +521,8 @@
   "2026-12-24|HYPEUSDT|D|kirdi_zirve": 1798109157,
   "2026-12-24|BTCUSDT|D|retest_zirve": 1798109744,
   "2026-12-24|ENAUSDT|D|yaklasiyor_zirve": 1798113353,
-  "2026-12-24|SOLUSDT|D|retest_zirve": 1798117851
+  "2026-12-24|SOLUSDT|D|retest_zirve": 1798117851,
+  "2026-12-24|BTCUSDT|D|kirdi_zirve": 1798123551
  },
  "breaks": {
   "2026-12-16|BNBUSDT|D|-1": {
@@ -1390,7 +1391,7 @@
   },
   "2026-12-24|XRPUSDT|D|1": {
    "level": 0.7802,
-   "away": 2.384004101512426,
+   "away": 2.4096385542168726,
    "retested": false,
    "t": 1798084881179
   },
@@ -1440,6 +1441,16 @@
    "entry": 60.55,
    "level": 60.52,
    "t0": 1798117851353,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 48608.31,
+   "level": 48146.68,
+   "t0": 1798123551624,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],

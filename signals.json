@@ -36,6 +36,12 @@
    "d": 1,
    "entry": 0.06142,
    "t0": 1798122654046
+  },
+  {
+   "sym": "NVDABUSDT",
+   "d": 1,
+   "entry": 142.45,
+   "t0": 1798123541440
   }
  ],
  "sent": {
@@ -48,7 +54,8 @@
   "ENAUSDT|high": 1798112134645,
   "ZECUSDT|high": 1798105244183,
   "STRKUSDT|high": 1798122654046,
-  "TRXUSDT|low": 1798120258098
+  "TRXUSDT|low": 1798120258098,
+  "NVDABUSDT|high": 1798123541440
  },
  "stats": {
   "n": 1441,
