@@ -523,7 +523,8 @@
   "2026-12-24|HYPEUSDT|D|yaklasiyor_zirve": 1798090268,
   "2026-12-24|ETHUSDT|D|yaklasiyor_zirve": 1798091165,
   "2026-12-24|BTCUSDT|D|yaklasiyor_zirve": 1798091745,
-  "2026-12-24|ETHUSDT|D|kirdi_zirve": 1798097143
+  "2026-12-24|ETHUSDT|D|kirdi_zirve": 1798097143,
+  "2026-12-24|BNBUSDT|D|yaklasiyor_zirve": 1798098072
  },
  "breaks": {
   "2026-12-16|BTCUSDT|D|-1": {
@@ -1422,13 +1423,13 @@
   },
   "2026-12-24|XRPUSDT|D|1": {
    "level": 0.7802,
-   "away": 1.179184824403997,
+   "away": 1.268905408869523,
    "retested": false,
    "t": 1798084881179
   },
   "2026-12-24|ETHUSDT|D|1": {
    "level": 1549.8,
-   "away": 0.18195896244676324,
+   "away": 0.24454768357207146,
    "retested": false,
    "t": 1798097143352
   }
@@ -1472,6 +1473,16 @@
    "entry": 1550.56,
    "level": 1549.8,
    "t0": 1798097143352,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 459.6,
+   "level": 462.4,
+   "t0": 1798098072868,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
