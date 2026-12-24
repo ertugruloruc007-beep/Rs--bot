@@ -1446,16 +1446,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1540.9,
-   "level": 1549.8,
-   "t0": 1798091165324,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1488,9 +1478,9 @@
  ],
  "stats": {
   "all": {
-   "n": 362,
+   "n": 363,
    "win": 188,
-   "sum": -7.999062909302651
+   "sum": -8.718123198743871
   },
   "kirdi_dip": {
    "n": 78,
@@ -1518,9 +1508,9 @@
    "sum": 14.947539700141864
   },
   "yaklasiyor_zirve": {
-   "n": 50,
+   "n": 51,
    "win": 22,
-   "sum": -18.415278518351414
+   "sum": -19.134338807792634
   }
  },
  "perps": {
