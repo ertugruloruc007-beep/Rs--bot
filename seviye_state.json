@@ -552,7 +552,8 @@
   "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151,
   "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485,
   "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260,
-  "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470
+  "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470,
+  "2026-12-24|ZECUSDT|D|retest_zirve": 1798134945
  },
  "breaks": {
   "2026-12-16|ZECUSDT|D|1": {
@@ -1518,7 +1519,7 @@
   "2026-12-24|ZECUSDT|D|1": {
    "level": 784.5,
    "away": 1.7335882727852163,
-   "retested": false,
+   "retested": true,
    "t": 1798133742354
   }
  },
@@ -1541,6 +1542,16 @@
    "entry": 779.1,
    "level": 784.5,
    "t0": 1798133470339,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 783.3,
+   "level": 784.5,
+   "t0": 1798134945662,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],

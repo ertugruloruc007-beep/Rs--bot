@@ -42,6 +42,12 @@
    "d": 1,
    "entry": 797.6,
    "t0": 1798134047481
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": 1,
+   "entry": 38.3,
+   "t0": 1798134934365
   }
  ],
  "sent": {
@@ -55,7 +61,8 @@
   "TRXUSDT|low": 1798120258098,
   "NVDABUSDT|high": 1798129856622,
   "DOGEUSDT|high": 1798125043690,
-  "TRXUSDT|high": 1798131044761
+  "TRXUSDT|high": 1798131044761,
+  "SOXLBUSDT|low": 1798134934365
  },
  "stats": {
   "n": 1455,
