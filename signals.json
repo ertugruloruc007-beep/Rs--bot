@@ -24,6 +24,18 @@
    "d": 1,
    "entry": 0.04949,
    "t0": 1798140045498
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 1,
+   "entry": 59.68,
+   "t0": 1798142468932
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 2.177,
+   "t0": 1798142468932
   }
  ],
  "sent": {
@@ -38,9 +50,10 @@
   "DOGEUSDT|high": 1798125043690,
   "TRXUSDT|high": 1798131044761,
   "SOXLBUSDT|low": 1798139742575,
-  "NEARUSDT|low": 1798137641169,
+  "NEARUSDT|low": 1798142468932,
   "ETHUSDT|low": 1798139136363,
-  "DOGEUSDT|low": 1798140045498
+  "DOGEUSDT|low": 1798140045498,
+  "SOLUSDT|low": 1798142468932
  },
  "stats": {
   "n": 1463,
