@@ -2,10 +2,10 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
+   "sym": "DIAUSDT",
    "d": 1,
-   "entry": 141.33,
-   "t0": 1798068353135
+   "entry": 0.2361,
+   "t0": 1798075858879
   }
  ],
  "sent": {
@@ -15,11 +15,12 @@
   "ZECUSDT|high": 1798058443105,
   "BNBUSDT|high": 1798058443105,
   "ETHUSDT|high": 1798063542176,
-  "DOGEUSDT|high": 1798064139974
+  "DOGEUSDT|high": 1798064139974,
+  "DIAUSDT|high": 1798075858879
  },
  "stats": {
-  "n": 1410,
+  "n": 1411,
   "win": 696,
-  "sum": 122.63105439811785
+  "sum": 121.4635740330149
  }
 }
