@@ -1443,7 +1443,7 @@
   },
   "2026-12-24|BTCUSDT|D|1": {
    "level": 48146.68,
-   "away": 0.3305731568614829,
+   "away": 0.4036415387312199,
    "retested": false,
    "t": 1798101061924
   },
@@ -1472,16 +1472,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BNBUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 462.9,
-   "level": 462.4,
-   "t0": 1798100744762,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1504,9 +1494,9 @@
  ],
  "stats": {
   "all": {
-   "n": 367,
+   "n": 368,
    "win": 190,
-   "sum": -8.953780143425188
+   "sum": -8.99698601942432
   },
   "kirdi_dip": {
    "n": 78,
@@ -1514,9 +1504,9 @@
    "sum": 0.6407271506709362
   },
   "kirdi_zirve": {
-   "n": 61,
+   "n": 62,
    "win": 30,
-   "sum": -4.68794026583449
+   "sum": -4.73114614183362
   },
   "retest_zirve": {
    "n": 47,
