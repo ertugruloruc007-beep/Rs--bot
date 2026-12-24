@@ -1,9 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "XRPUSDT",
+   "d": 1,
+   "entry": 0.7822,
+   "t0": 1798086040688
+  }
+ ],
  "sent": {
   "NVDABUSDT|high": 1798068353135,
-  "DIAUSDT|high": 1798075858879
+  "DIAUSDT|high": 1798075858879,
+  "XRPUSDT|high": 1798086040688
  },
  "stats": {
   "n": 1412,
