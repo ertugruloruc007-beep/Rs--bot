@@ -1448,16 +1448,6 @@
   },
   {
    "sym": "XRPUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7805,
-   "level": 0.7802,
-   "t0": 1798084881179,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "XRPUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
@@ -1499,9 +1489,9 @@
  ],
  "stats": {
   "all": {
-   "n": 359,
-   "win": 187,
-   "sum": -7.675442158693574
+   "n": 360,
+   "win": 188,
+   "sum": -7.034827168302788
   },
   "kirdi_dip": {
    "n": 78,
@@ -1509,9 +1499,9 @@
    "sum": 0.6407271506709362
   },
   "kirdi_zirve": {
-   "n": 59,
-   "win": 28,
-   "sum": -6.5294117209864115
+   "n": 60,
+   "win": 29,
+   "sum": -5.888796730595625
   },
   "retest_zirve": {
    "n": 47,
