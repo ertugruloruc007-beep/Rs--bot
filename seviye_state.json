@@ -1458,16 +1458,6 @@
  },
  "signals": [
   {
-   "sym": "XAGUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 42.36,
-   "level": 42.32,
-   "t0": 1798081548313,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
