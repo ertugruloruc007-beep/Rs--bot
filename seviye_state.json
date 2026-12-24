@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-16|ETHUSDT|D|yaklasiyor_dip": 1797412850,
   "2026-12-16|BTCUSDT|D|yaklasiyor_dip": 1797413466,
   "2026-12-16|NEARUSDT|D|yaklasiyor_dip": 1797419752,
   "2026-12-16|NEARUSDT|D|kirdi_dip": 1797421544,
@@ -1433,7 +1432,7 @@
   },
   "2026-12-24|ETHUSDT|D|1": {
    "level": 1549.8,
-   "away": 1.3317847464188992,
+   "away": 1.342108659181827,
    "retested": false,
    "t": 1798097143352
   },
