@@ -60,6 +60,12 @@
    "d": 1,
    "entry": 0.05111,
    "t0": 1798125043690
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": 1,
+   "entry": 0.0638,
+   "t0": 1798126534303
   }
  ],
  "sent": {
@@ -71,7 +77,7 @@
   "NEARUSDT|high": 1798109149520,
   "ENAUSDT|high": 1798112134645,
   "ZECUSDT|high": 1798123821264,
-  "STRKUSDT|high": 1798122654046,
+  "STRKUSDT|high": 1798126534303,
   "TRXUSDT|low": 1798120258098,
   "NVDABUSDT|high": 1798123541440,
   "DOGEUSDT|high": 1798125043690
