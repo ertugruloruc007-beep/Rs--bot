@@ -522,7 +522,8 @@
   "2026-12-24|SKHYNIXUSDT|D|yaklasiyor_dip": 1798146342,
   "2026-12-25|HYPEUSDT|D|yaklasiyor_zirve": 1798168549,
   "2026-12-25|ZECUSDT|D|yaklasiyor_zirve": 1798171552,
-  "2026-12-25|ENAUSDT|D|yaklasiyor_zirve": 1798174875
+  "2026-12-25|ENAUSDT|D|yaklasiyor_zirve": 1798174875,
+  "2026-12-25|ENAUSDT|D|retest_zirve": 1798176673
  },
  "breaks": {
   "2026-12-17|XRPUSDT|D|1": {
@@ -1422,7 +1423,7 @@
   "2026-12-25|ENAUSDT|D|1": {
    "level": 0.1347,
    "away": 0.9651076466221407,
-   "retested": false,
+   "retested": true,
    "t": 1798175146321
   }
  },
@@ -1445,6 +1446,16 @@
    "entry": 0.1344,
    "level": 0.1347,
    "t0": 1798174875889,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.135,
+   "level": 0.1347,
+   "t0": 1798176673766,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
