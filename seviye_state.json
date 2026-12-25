@@ -523,7 +523,8 @@
   "2026-12-25|HYPEUSDT|D|yaklasiyor_zirve": 1798168549,
   "2026-12-25|ZECUSDT|D|yaklasiyor_zirve": 1798171552,
   "2026-12-25|ENAUSDT|D|yaklasiyor_zirve": 1798174875,
-  "2026-12-25|ENAUSDT|D|retest_zirve": 1798176673
+  "2026-12-25|ENAUSDT|D|retest_zirve": 1798176673,
+  "2026-12-25|BNBUSDT|D|yaklasiyor_zirve": 1798180541
  },
  "breaks": {
   "2026-12-17|BTCUSDT|D|1": {
@@ -1440,6 +1441,16 @@
    "entry": 0.135,
    "level": 0.1347,
    "t0": 1798176673766,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 468.6,
+   "level": 471.9,
+   "t0": 1798180541991,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
