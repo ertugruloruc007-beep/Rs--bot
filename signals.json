@@ -1,9 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "PUMPUSDT",
+   "d": 1,
+   "entry": 0.003232,
+   "t0": 1798165242050
+  }
+ ],
  "sent": {
   "ZECUSDT|high": 1798151145674,
-  "HYPEUSDT|high": 1798151145674
+  "HYPEUSDT|high": 1798151145674,
+  "PUMPUSDT|high": 1798165242050
  },
  "stats": {
   "n": 1471,
