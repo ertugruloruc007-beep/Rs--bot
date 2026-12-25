@@ -6,12 +6,26 @@
    "d": 1,
    "entry": 70.17,
    "t0": 1798235441093
+  },
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 50035.53,
+   "t0": 1798236333352
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 826.6,
+   "t0": 1798236333352
   }
  ],
  "sent": {
   "ENAUSDT|low": 1798221041686,
   "STRKUSDT|low": 1798224040826,
-  "HYPEUSDT|high": 1798235441093
+  "HYPEUSDT|high": 1798235441093,
+  "BTCUSDT|high": 1798236333352,
+  "ZECUSDT|high": 1798236333352
  },
  "stats": {
   "n": 1486,

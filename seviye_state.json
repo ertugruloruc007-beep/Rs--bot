@@ -617,7 +617,8 @@
   "2026-12-25|BNBUSDT|D|retest_zirve": 1798199758,
   "2026-12-25|LITUSDT|D|yaklasiyor_zirve": 1798231850,
   "2026-12-25|ONDOUSDT|D|kirdi_dip": 1798231850,
-  "2026-12-25|BTCUSDT|D|retest_zirve": 1798234851
+  "2026-12-25|BTCUSDT|D|retest_zirve": 1798234851,
+  "2026-12-25|ZECUSDT|D|kirdi_zirve": 1798236343
  },
  "breaks": {
   "2026-12-17|DOGEUSDT|D|1": {
@@ -1396,7 +1397,7 @@
   },
   "2026-12-25|ZECUSDT|D|1": {
    "level": 820.9,
-   "away": 0.4872700694359849,
+   "away": 0.6334510902667859,
    "retested": true,
    "t": 1798170055064
   },
@@ -1508,6 +1509,16 @@
    "entry": 49938.55,
    "level": 49964.84,
    "t0": 1798234851659,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 826.1,
+   "level": 820.9,
+   "t0": 1798236343632,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
