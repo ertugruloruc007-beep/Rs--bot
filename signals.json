@@ -1,12 +1,19 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ENAUSDT",
+   "d": 1,
+   "entry": 0.1269,
+   "t0": 1798221041686
+  }
+ ],
  "sent": {
   "ETHUSDT|high": 1798200330759,
   "HYPEUSDT|low": 1798204545381,
   "NEARUSDT|low": 1798211443392,
   "SOLUSDT|low": 1798211739913,
-  "ENAUSDT|low": 1798212654735
+  "ENAUSDT|low": 1798221041686
  },
  "stats": {
   "n": 1484,
