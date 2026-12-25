@@ -1,8 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ENAUSDT",
+   "d": 1,
+   "entry": 0.1343,
+   "t0": 1798174241535
+  }
+ ],
  "sent": {
-  "PUMPUSDT|high": 1798165242050
+  "PUMPUSDT|high": 1798165242050,
+  "ENAUSDT|high": 1798174241535
  },
  "stats": {
   "n": 1472,
