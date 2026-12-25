@@ -366,8 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-17|EWYUSDT|D|yaklasiyor_zirve": 1797509142,
-  "2026-12-17|INTCUSDT|D|kirdi_zirve": 1797509142,
   "2026-12-17|BTCUSDT|D|retest_zirve": 1797517869,
   "2026-12-17|BNBUSDT|D|kirdi_zirve": 1797519678,
   "2026-12-17|ZECUSDT|D|kirdi_zirve": 1797521052,
@@ -531,84 +529,6 @@
   "2026-12-25|BNBUSDT|D|retest_zirve": 1798199758
  },
  "breaks": {
-  "2026-12-17|ANTUSDT|D|1": {
-   "level": 135.38,
-   "away": 1.9057467868222873,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|MUUSDT|D|1": {
-   "level": 818.28,
-   "away": 1.041208388326732,
-   "retested": true,
-   "t": 1797509142082
-  },
-  "2026-12-17|SKHYNIXUSDT|D|1": {
-   "level": 920.5,
-   "away": 2.83215643671918,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|XAGUSDT|D|1": {
-   "level": 42.94,
-   "away": 1.5137401024685742,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|SKHYUSDT|D|1": {
-   "level": 129.81,
-   "away": 3.1199445343193988,
-   "retested": true,
-   "t": 1797509142082
-  },
-  "2026-12-17|MSTRUSDT|D|1": {
-   "level": 57.36,
-   "away": 2.3361227336122794,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|ORCLUSDT|D|1": {
-   "level": 115.72,
-   "away": 2.540615278257862,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|WLDUSDT|D|1": {
-   "level": 0.2034,
-   "away": 13.421828908554566,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|MUUUSDT|D|1": {
-   "level": 15.85,
-   "away": 1.388012618296534,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|DRAMUSDT|D|1": {
-   "level": 41.98,
-   "away": 2.7632205812291657,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|INTCUSDT|D|1": {
-   "level": 54.59,
-   "away": 6.557977651584536,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|TSLAUSDT|D|1": {
-   "level": 374.68,
-   "away": 0.563147218960183,
-   "retested": false,
-   "t": 1797509142082
-  },
-  "2026-12-17|EWJUSDT|D|1": {
-   "level": 87.02,
-   "away": 0.47115605607907474,
-   "retested": false,
-   "t": 1797509142082
-  },
   "2026-12-17|BNBUSDT|D|1": {
    "level": 437.27,
    "away": 2.385253962082925,
