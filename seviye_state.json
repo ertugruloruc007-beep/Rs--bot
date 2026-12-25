@@ -404,6 +404,60 @@
      6.122,
      5.806
     ]
+   },
+   "ATUSDT": {
+    "D": [
+     0.0442,
+     0.04213
+    ]
+   },
+   "CAPUSDT": {
+    "D": [
+     0.11163,
+     0.08926
+    ]
+   },
+   "XMRUSDT": {
+    "D": [
+     394.35,
+     367.05
+    ]
+   },
+   "PLAYUSDT": {
+    "D": [
+     0.00642,
+     0.005701
+    ]
+   },
+   "LTCUSDT": {
+    "D": [
+     42.72,
+     41.55
+    ]
+   },
+   "LITUSDT": {
+    "D": [
+     2.5973,
+     2.2805
+    ]
+   },
+   "BCHUSDT": {
+    "D": [
+     187.32,
+     180.83
+    ]
+   },
+   "FIGHTUSDT": {
+    "D": [
+     0.026804,
+     0.021222
+    ]
+   },
+   "TRUMPUSDT": {
+    "D": [
+     0.7836,
+     0.743
+    ]
    }
   }
  },
@@ -564,7 +618,9 @@
   "2026-12-25|XRPUSDT|D|yaklasiyor_zirve": 1798191951,
   "2026-12-25|ETHUSDT|D|kirdi_zirve": 1798195861,
   "2026-12-25|SOLUSDT|D|retest_zirve": 1798196482,
-  "2026-12-25|BNBUSDT|D|retest_zirve": 1798199758
+  "2026-12-25|BNBUSDT|D|retest_zirve": 1798199758,
+  "2026-12-25|LITUSDT|D|yaklasiyor_zirve": 1798231850,
+  "2026-12-25|ONDOUSDT|D|kirdi_dip": 1798231850
  },
  "breaks": {
   "2026-12-17|SPCXUSDT|D|1": {
@@ -1337,7 +1393,7 @@
   },
   "2026-12-25|DIAUSDT|D|-1": {
    "level": 0.1652,
-   "away": 4.297820823244566,
+   "away": 4.479418886198558,
    "retested": false,
    "t": 1798160747795
   },
@@ -1412,9 +1468,48 @@
    "away": 0.07241129616219424,
    "retested": false,
    "t": 1798208449988
+  },
+  "2026-12-25|WLDUSDT|D|-1": {
+   "level": 0.2545,
+   "away": 0.3143418467583587,
+   "retested": false,
+   "t": 1798231850286
+  },
+  "2026-12-25|SKHYNIXUSDT|D|-1": {
+   "level": 872.27,
+   "away": 0.12381487383492809,
+   "retested": false,
+   "t": 1798231850286
+  },
+  "2026-12-25|ONDOUSDT|D|-1": {
+   "level": 0.1583,
+   "away": 0.8212255211623473,
+   "retested": false,
+   "t": 1798231850286
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "LITUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.5972,
+   "level": 2.5973,
+   "t0": 1798231850286,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ONDOUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.157,
+   "level": 0.1583,
+   "t0": 1798231850286,
+   "base": "https://fapi.binance.com/fapi/v1"
+  }
+ ],
  "stats": {
   "all": {
    "n": 398,
