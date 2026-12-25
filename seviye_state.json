@@ -524,12 +524,6 @@
   "2026-12-24|SKHYNIXUSDT|D|yaklasiyor_dip": 1798146342
  },
  "breaks": {
-  "2026-12-17|ZECUSDT|D|1": {
-   "level": 659.23,
-   "away": 4.303505605024044,
-   "retested": true,
-   "t": 1797474657735
-  },
   "2026-12-17|SOXLUSDT|D|1": {
    "level": 37.36,
    "away": 17.077087794432554,
