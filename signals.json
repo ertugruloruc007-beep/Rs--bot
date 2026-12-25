@@ -24,13 +24,20 @@
    "d": 1,
    "entry": 472.3,
    "t0": 1798194042924
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 1,
+   "entry": 0.8278,
+   "t0": 1798194653367
   }
  ],
  "sent": {
   "ENAUSDT|high": 1798174241535,
   "ETHUSDT|high": 1798188342366,
   "BNBUSDT|high": 1798194042924,
-  "BTCUSDT|high": 1798192241181
+  "BTCUSDT|high": 1798192241181,
+  "XRPUSDT|high": 1798194653367
  },
  "stats": {
   "n": 1473,
