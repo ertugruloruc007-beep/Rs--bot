@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-17|SOLUSDT|D|retest_zirve": 1797499536,
   "2026-12-17|ZECUSDT|D|retest_zirve": 1797501343,
   "2026-12-17|BTCUSDT|D|kirdi_zirve": 1797506156,
   "2026-12-17|EWYUSDT|D|yaklasiyor_zirve": 1797509142,
@@ -1413,7 +1412,7 @@
   },
   "2026-12-25|BTCUSDT|D|1": {
    "level": 49964.84,
-   "away": 0.2136502388479579,
+   "away": 0.22786023131467215,
    "retested": false,
    "t": 1798185356438
   },
