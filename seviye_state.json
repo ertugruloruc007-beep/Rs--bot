@@ -462,7 +462,6 @@
   }
  },
  "sent": {
-  "2026-12-17|ETHUSDT|D|kirdi_zirve": 1797550848,
   "2026-12-17|XAGUSDT|D|kirdi_zirve": 1797551156,
   "2026-12-17|SKHYUSDT|D|retest_zirve": 1797551156,
   "2026-12-18|HYPEUSDT|D|yaklasiyor_dip": 1797560449,
@@ -621,12 +620,6 @@
   "2026-12-25|ETHUSDT|D|retest_zirve": 1798236651
  },
  "breaks": {
-  "2026-12-17|DOGEUSDT|D|1": {
-   "level": 0.04515,
-   "away": 1.1517165005537089,
-   "retested": false,
-   "t": 1797550848862
-  },
   "2026-12-17|EWYUSDT|D|1": {
    "level": 124.85,
    "away": 0.04004805766921215,
@@ -1502,16 +1495,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BTCUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 49938.55,
-   "level": 49964.84,
-   "t0": 1798234851659,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1534,9 +1517,9 @@
  ],
  "stats": {
   "all": {
-   "n": 398,
+   "n": 399,
    "win": 208,
-   "sum": -9.46247954876258
+   "sum": -9.59596360066237
   },
   "kirdi_dip": {
    "n": 78,
@@ -1549,9 +1532,9 @@
    "sum": -2.031116839568015
   },
   "retest_zirve": {
-   "n": 58,
+   "n": 59,
    "win": 27,
-   "sum": -22.766481755606268
+   "sum": -22.899965807506057
   },
   "retest_dip": {
    "n": 57,
