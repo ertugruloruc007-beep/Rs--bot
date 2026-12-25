@@ -462,8 +462,6 @@
   }
  },
  "sent": {
-  "2026-12-17|MUUSDT|D|kirdi_zirve": 1797542461,
-  "2026-12-17|MUUUSDT|D|kirdi_zirve": 1797542461,
   "2026-12-17|MUUSDT|D|retest_zirve": 1797543075,
   "2026-12-17|BNBUSDT|D|retest_zirve": 1797550266,
   "2026-12-17|ETHUSDT|D|kirdi_zirve": 1797550848,
@@ -622,12 +620,6 @@
   "2026-12-25|ONDOUSDT|D|kirdi_dip": 1798231850
  },
  "breaks": {
-  "2026-12-17|SPCXUSDT|D|1": {
-   "level": 151.65,
-   "away": 0.32311242993734296,
-   "retested": false,
-   "t": 1797542461504
-  },
   "2026-12-17|DOGEUSDT|D|1": {
    "level": 0.04515,
    "away": 1.1517165005537089,
