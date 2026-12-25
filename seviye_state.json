@@ -521,7 +521,8 @@
   "2026-12-24|ZECUSDT|D|retest_zirve": 1798134945,
   "2026-12-24|NEARUSDT|D|retest_zirve": 1798135563,
   "2026-12-24|ETHUSDT|D|retest_zirve": 1798146077,
-  "2026-12-24|SKHYNIXUSDT|D|yaklasiyor_dip": 1798146342
+  "2026-12-24|SKHYNIXUSDT|D|yaklasiyor_dip": 1798146342,
+  "2026-12-25|HYPEUSDT|D|yaklasiyor_zirve": 1798168549
  },
  "breaks": {
   "2026-12-17|SOXLUSDT|D|1": {
@@ -1449,7 +1450,18 @@
    "t": 1798160747795
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "HYPEUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 70.69,
+   "level": 71.0,
+   "t0": 1798168549471,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 383,
