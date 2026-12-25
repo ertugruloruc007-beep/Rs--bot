@@ -1446,16 +1446,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 49960.53,
-   "level": 49964.84,
-   "t0": 1798189848780,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SOLUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1498,9 +1488,9 @@
  ],
  "stats": {
   "all": {
-   "n": 392,
+   "n": 393,
    "win": 207,
-   "sum": -6.611093203936701
+   "sum": -7.52921797162832
   },
   "kirdi_dip": {
    "n": 78,
@@ -1528,9 +1518,9 @@
    "sum": 15.48199981548477
   },
   "yaklasiyor_zirve": {
-   "n": 63,
+   "n": 64,
    "win": 30,
-   "sum": -16.12330217916527
+   "sum": -17.04142694685689
   }
  },
  "perps": {
