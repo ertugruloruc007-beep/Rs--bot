@@ -366,8 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-17|SOLUSDT|D|yaklasiyor_zirve": 1797492343,
-  "2026-12-17|XRPUSDT|D|kirdi_zirve": 1797492343,
   "2026-12-17|SOLUSDT|D|retest_zirve": 1797499536,
   "2026-12-17|ZECUSDT|D|retest_zirve": 1797501343,
   "2026-12-17|BTCUSDT|D|kirdi_zirve": 1797506156,
@@ -526,12 +524,6 @@
   "2026-12-25|BNBUSDT|D|yaklasiyor_zirve": 1798180541
  },
  "breaks": {
-  "2026-12-17|BTCUSDT|D|1": {
-   "level": 45239.99,
-   "away": 2.6861853859826303,
-   "retested": true,
-   "t": 1797492343226
-  },
   "2026-12-17|SOLUSDT|D|1": {
    "level": 56.22,
    "away": 4.00213447171825,
