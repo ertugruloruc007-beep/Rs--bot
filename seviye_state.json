@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-17|ZECUSDT|D|retest_zirve": 1797501343,
   "2026-12-17|BTCUSDT|D|kirdi_zirve": 1797506156,
   "2026-12-17|EWYUSDT|D|yaklasiyor_zirve": 1797509142,
   "2026-12-17|INTCUSDT|D|kirdi_zirve": 1797509142,
@@ -1414,7 +1413,7 @@
   },
   "2026-12-25|BTCUSDT|D|1": {
    "level": 49964.84,
-   "away": 0.8141525120464729,
+   "away": 0.8465552976853388,
    "retested": false,
    "t": 1798185356438
   },
@@ -1432,16 +1431,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 50014.96,
-   "level": 49964.84,
-   "t0": 1798185356438,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "NEARUSDT",
    "kind": "yaklasiyor_zirve",
@@ -1505,9 +1494,9 @@
  ],
  "stats": {
   "all": {
-   "n": 388,
-   "win": 204,
-   "sum": -6.035059396036245
+   "n": 389,
+   "win": 205,
+   "sum": -5.571118207239932
   },
   "kirdi_dip": {
    "n": 78,
@@ -1515,9 +1504,9 @@
    "sum": 0.6407271506709362
   },
   "kirdi_zirve": {
-   "n": 66,
-   "win": 33,
-   "sum": -2.07539085162537
+   "n": 67,
+   "win": 34,
+   "sum": -1.6114496628290569
   },
   "retest_zirve": {
    "n": 55,
