@@ -225,12 +225,6 @@
   "2026-12-24|SKHYNIXUSDT|D|yaklasiyor_dip": 1798146342
  },
  "breaks": {
-  "2026-12-17|HYPEUSDT|D|1": {
-   "level": 64.62,
-   "away": 3.4818941504178267,
-   "retested": true,
-   "t": 1797468353267
-  },
   "2026-12-17|PEPEUSDT|D|1": {
    "level": 3.67e-06,
    "away": 6.811989100817431,
