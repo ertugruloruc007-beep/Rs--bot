@@ -462,8 +462,6 @@
   }
  },
  "sent": {
-  "2026-12-17|XAGUSDT|D|kirdi_zirve": 1797551156,
-  "2026-12-17|SKHYUSDT|D|retest_zirve": 1797551156,
   "2026-12-18|HYPEUSDT|D|yaklasiyor_dip": 1797560449,
   "2026-12-18|ZECUSDT|D|yaklasiyor_dip": 1797561061,
   "2026-12-18|NEARUSDT|D|yaklasiyor_dip": 1797561061,
@@ -620,12 +618,6 @@
   "2026-12-25|ETHUSDT|D|retest_zirve": 1798236651
  },
  "breaks": {
-  "2026-12-17|EWYUSDT|D|1": {
-   "level": 124.85,
-   "away": 0.04004805766921215,
-   "retested": false,
-   "t": 1797551156003
-  },
   "2026-12-18|HYPEUSDT|D|-1": {
    "level": 62.35,
    "away": 0.16038492381716346,
