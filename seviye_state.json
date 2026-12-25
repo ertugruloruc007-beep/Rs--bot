@@ -1360,16 +1360,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 62.37,
-   "level": 62.25,
-   "t0": 1798196482948,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BNBUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1382,9 +1372,9 @@
  ],
  "stats": {
   "all": {
-   "n": 396,
+   "n": 397,
    "win": 208,
-   "sum": -8.458965303820275
+   "sum": -8.635332146853779
   },
   "kirdi_dip": {
    "n": 78,
@@ -1397,9 +1387,9 @@
    "sum": -2.031116839568015
   },
   "retest_zirve": {
-   "n": 56,
+   "n": 57,
    "win": 27,
-   "sum": -21.762967510663966
+   "sum": -21.93933435369747
   },
   "retest_dip": {
    "n": 57,
