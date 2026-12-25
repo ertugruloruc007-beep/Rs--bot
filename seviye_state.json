@@ -524,12 +524,6 @@
   "2026-12-25|BNBUSDT|D|yaklasiyor_zirve": 1798180541
  },
  "breaks": {
-  "2026-12-17|SOLUSDT|D|1": {
-   "level": 56.22,
-   "away": 4.00213447171825,
-   "retested": true,
-   "t": 1797492945765
-  },
   "2026-12-17|ETHUSDT|D|1": {
    "level": 1414.79,
    "away": 6.220004382275815,
