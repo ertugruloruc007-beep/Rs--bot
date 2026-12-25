@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-17|DOGEUSDT|D|yaklasiyor_zirve": 1797483943,
   "2026-12-17|ETHUSDT|D|yaklasiyor_zirve": 1797489949,
   "2026-12-17|SOLUSDT|D|yaklasiyor_zirve": 1797492343,
   "2026-12-17|XRPUSDT|D|kirdi_zirve": 1797492343,
@@ -526,42 +525,6 @@
   "2026-12-25|ENAUSDT|D|yaklasiyor_zirve": 1798174875
  },
  "breaks": {
-  "2026-12-17|SOXLUSDT|D|1": {
-   "level": 37.36,
-   "away": 17.077087794432554,
-   "retested": false,
-   "t": 1797483943648
-  },
-  "2026-12-17|SOXSUSDT|D|-1": {
-   "level": 42.02,
-   "away": 19.871489766777728,
-   "retested": false,
-   "t": 1797483943648
-  },
-  "2026-12-17|NBISUSDT|D|1": {
-   "level": 94.63,
-   "away": 6.974532389305726,
-   "retested": false,
-   "t": 1797483943648
-  },
-  "2026-12-17|SUIUSDT|D|1": {
-   "level": 0.5395,
-   "away": 7.025023169601491,
-   "retested": false,
-   "t": 1797483943648
-  },
-  "2026-12-17|ADAUSDT|D|1": {
-   "level": 0.1225,
-   "away": 6.2040816326530575,
-   "retested": false,
-   "t": 1797483943648
-  },
-  "2026-12-17|METAUSDT|D|1": {
-   "level": 683.01,
-   "away": 0.4802272294695499,
-   "retested": false,
-   "t": 1797483943648
-  },
   "2026-12-17|XRPUSDT|D|1": {
    "level": 0.7502,
    "away": 5.545187949880028,
@@ -1455,6 +1418,12 @@
    "away": 0.012181751735902392,
    "retested": false,
    "t": 1798170055064
+  },
+  "2026-12-25|ENAUSDT|D|1": {
+   "level": 0.1347,
+   "away": 0.8166295471418098,
+   "retested": false,
+   "t": 1798175146321
   }
  },
  "signals": [
