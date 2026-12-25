@@ -66,7 +66,6 @@
   }
  },
  "sent": {
-  "2026-12-17|HYPEUSDT|D|kirdi_zirve": 1797468657,
   "2026-12-17|BTCUSDT|D|yaklasiyor_zirve": 1797479450,
   "2026-12-17|DOGEUSDT|D|yaklasiyor_zirve": 1797483943,
   "2026-12-17|ETHUSDT|D|yaklasiyor_zirve": 1797489949,
@@ -225,12 +224,6 @@
   "2026-12-24|SKHYNIXUSDT|D|yaklasiyor_dip": 1798146342
  },
  "breaks": {
-  "2026-12-17|PEPEUSDT|D|1": {
-   "level": 3.67e-06,
-   "away": 6.811989100817431,
-   "retested": false,
-   "t": 1797468657203
-  },
   "2026-12-17|QQQUSDT|D|1": {
    "level": 643.39,
    "away": 3.5499463777802007,
