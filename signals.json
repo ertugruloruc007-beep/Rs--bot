@@ -1,8 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1589.59,
+   "t0": 1798188342366
+  }
+ ],
  "sent": {
-  "ENAUSDT|high": 1798174241535
+  "ENAUSDT|high": 1798174241535,
+  "ETHUSDT|high": 1798188342366
  },
  "stats": {
   "n": 1473,
