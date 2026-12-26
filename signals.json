@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "HYPEUSDT",
-   "d": 0,
-   "entry": 68.72,
-   "t0": 1798258243404
-  },
-  {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04909,
-   "t0": 1798258540422
-  },
-  {
    "sym": "ETHUSDT",
    "d": 0,
    "entry": 1554.32,
