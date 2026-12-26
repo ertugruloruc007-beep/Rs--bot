@@ -525,7 +525,8 @@
   "2026-12-26|BNBUSDT|D|kirdi_dip": 1798257674,
   "2026-12-26|ETHUSDT|D|kirdi_dip": 1798259141,
   "2026-12-26|BTCUSDT|D|retest_dip": 1798261276,
-  "2026-12-26|BNBUSDT|D|retest_dip": 1798263353
+  "2026-12-26|BNBUSDT|D|retest_dip": 1798263353,
+  "2026-12-26|XRPUSDT|D|retest_dip": 1798267250
  },
  "breaks": {
   "2026-12-18|ANTUSDT|D|1": {
@@ -1383,7 +1384,7 @@
   "2026-12-26|XRPUSDT|D|-1": {
    "level": 0.8056,
    "away": 0.6454816285997992,
-   "retested": false,
+   "retested": true,
    "t": 1798257674000
   },
   "2026-12-26|BNBUSDT|D|-1": {
@@ -1418,6 +1419,16 @@
    "entry": 462.2,
    "level": 462.1,
    "t0": 1798263353985,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.8046,
+   "level": 0.8056,
+   "t0": 1798267250788,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
