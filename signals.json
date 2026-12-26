@@ -1,9 +1,7 @@
 {
  "version": 2,
  "signals": [],
- "sent": {
-  "XRPUSDT|low": 1798279841684
- },
+ "sent": {},
  "stats": {
   "n": 1493,
   "win": 741,
