@@ -444,7 +444,6 @@
   }
  },
  "sent": {
-  "2026-12-18|MINIMAXUSDT|D|kirdi_zirve": 1797633952,
   "2026-12-18|HYPEUSDT|D|yaklasiyor_zirve": 1797634544,
   "2026-12-19|HYPEUSDT|D|yaklasiyor_zirve": 1797639352,
   "2026-12-19|ETHUSDT|D|retest_zirve": 1797640849,
@@ -605,66 +604,6 @@
   "2026-12-26|AAVEUSDT|D|yaklasiyor_dip": 1798322138
  },
  "breaks": {
-  "2026-12-18|QQQUSDT|D|1": {
-   "level": 668.99,
-   "away": 1.4529365162409045,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|BZUSDT|D|1": {
-   "level": 87.96,
-   "away": 0.2046384720327499,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|SPCXUSDT|D|1": {
-   "level": 152.85,
-   "away": 1.0598626104023583,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|DOGEUSDT|D|1": {
-   "level": 0.04802,
-   "away": 0.124947938359012,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|SPYUSDT|D|1": {
-   "level": 720.99,
-   "away": 1.0069487787625335,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|MSTRUSDT|D|1": {
-   "level": 59.5,
-   "away": 0.7226890756302516,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|GOOGLUSDT|D|1": {
-   "level": 281.24,
-   "away": 0.7751386715972147,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|AMDUSDT|D|1": {
-   "level": 509.85,
-   "away": 0.7472786113562706,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|NBISUSDT|D|1": {
-   "level": 105.42,
-   "away": 0.7304116865869816,
-   "retested": false,
-   "t": 1797633952521
-  },
-  "2026-12-18|MINIMAXUSDT|D|1": {
-   "level": 28.59,
-   "away": 0.6995452955578849,
-   "retested": false,
-   "t": 1797633952521
-  },
   "2026-12-19|SOLUSDT|D|1": {
    "level": 58.51,
    "away": 3.64040334985473,
