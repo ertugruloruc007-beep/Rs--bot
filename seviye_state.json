@@ -428,6 +428,18 @@
      0.009844,
      0.008102
     ]
+   },
+   "DYMUSDT": {
+    "D": [
+     0.008013,
+     0.007734
+    ]
+   },
+   "TRUTHUSDT": {
+    "D": [
+     0.006944,
+     0.006651
+    ]
    }
   }
  },
@@ -589,7 +601,11 @@
   "2026-12-26|INITUSDT|D|kirdi_dip": 1798300248,
   "2026-12-26|ADAUSDT|D|kirdi_dip": 1798300248,
   "2026-12-26|PLAYUSDT|D|yaklasiyor_zirve": 1798302943,
-  "2026-12-26|PUMPUSDT|D|yaklasiyor_dip": 1798302943
+  "2026-12-26|PUMPUSDT|D|yaklasiyor_dip": 1798302943,
+  "2026-12-26|DOGEUSDT|D|kirdi_dip": 1798322138,
+  "2026-12-26|1000PEPEUSDT|D|kirdi_dip": 1798322138,
+  "2026-12-26|SOXLUSDT|D|yaklasiyor_dip": 1798322138,
+  "2026-12-26|AAVEUSDT|D|yaklasiyor_dip": 1798322138
  },
  "breaks": {
   "2026-12-18|ETHUSDT|D|1": {
@@ -1422,7 +1438,7 @@
   },
   "2026-12-26|TAOUSDT|D|1": {
    "level": 174.04,
-   "away": 2.499425419443803,
+   "away": 6.073316478970364,
    "retested": false,
    "t": 1798253452707
   },
@@ -1458,31 +1474,31 @@
   },
   "2026-12-26|SKYAIUSDT|D|1": {
    "level": 0.10186,
-   "away": 11.339092872570184,
+   "away": 11.721971333202426,
    "retested": false,
    "t": 1798283748727
   },
   "2026-12-26|DOGEUSDT|D|-1": {
    "level": 0.04958,
-   "away": 0.6050826946349368,
+   "away": 1.3513513513513453,
    "retested": false,
    "t": 1798283748727
   },
   "2026-12-26|ADAUSDT|D|-1": {
    "level": 0.1283,
-   "away": 0.857365549493367,
+   "away": 1.1691348402182395,
    "retested": false,
    "t": 1798283748727
   },
   "2026-12-26|SUIUSDT|D|-1": {
    "level": 0.5776,
-   "away": 1.558171745152356,
+   "away": 1.6101108033240954,
    "retested": false,
    "t": 1798283748727
   },
   "2026-12-26|ONDOUSDT|D|-1": {
    "level": 0.1561,
-   "away": 0.9609224855861637,
+   "away": 1.9859064702113978,
    "retested": false,
    "t": 1798283748727
   },
@@ -1503,60 +1519,72 @@
    "away": 0.5811057612485409,
    "retested": false,
    "t": 1798302943176
+  },
+  "2026-12-26|HOMEUSDT|D|-1": {
+   "level": 0.007815,
+   "away": 0.7933461292386489,
+   "retested": false,
+   "t": 1798322138890
+  },
+  "2026-12-26|1000PEPEUSDT|D|-1": {
+   "level": 0.0038638,
+   "away": 0.33904446399917865,
+   "retested": false,
+   "t": 1798322138890
   }
  },
  "signals": [
   {
-   "sym": "INITUSDT",
+   "sym": "DOGEUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
-   "entry": 0.16258,
-   "level": 0.16478,
-   "t0": 1798300248574,
+   "entry": 0.04891,
+   "level": 0.04958,
+   "t0": 1798322138890,
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ADAUSDT",
+   "sym": "1000PEPEUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
-   "entry": 0.1272,
-   "level": 0.1283,
-   "t0": 1798300248574,
+   "entry": 0.0038507,
+   "level": 0.0038638,
+   "t0": 1798322138890,
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "PLAYUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.008756,
-   "level": 0.008768,
-   "t0": 1798302943176,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "PUMPUSDT",
+   "sym": "SOXLUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
-   "entry": 0.003046,
-   "level": 0.003044,
-   "t0": 1798302943176,
+   "entry": 37.91,
+   "level": 37.73,
+   "t0": 1798322138890,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "AAVEUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 93.96,
+   "level": 93.54,
+   "t0": 1798322138890,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 413,
-   "win": 211,
-   "sum": -16.29818078848174
+   "n": 417,
+   "win": 214,
+   "sum": -26.176003607464125
   },
   "kirdi_dip": {
-   "n": 84,
-   "win": 38,
-   "sum": 0.19050710361618606
+   "n": 86,
+   "win": 39,
+   "sum": -12.201273314500186
   },
   "kirdi_zirve": {
    "n": 70,
@@ -1574,14 +1602,14 @@
    "sum": 16.625244202733512
   },
   "yaklasiyor_dip": {
-   "n": 73,
-   "win": 49,
-   "sum": 14.152937819412358
+   "n": 74,
+   "win": 50,
+   "sum": 14.382747405755113
   },
   "yaklasiyor_zirve": {
-   "n": 66,
-   "win": 30,
-   "sum": -19.846286095071335
+   "n": 67,
+   "win": 31,
+   "sum": -17.562138082280104
   }
  },
  "perps": {
