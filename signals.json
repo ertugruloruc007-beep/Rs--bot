@@ -24,15 +24,21 @@
    "d": 0,
    "entry": 0.8033,
    "t0": 1798257949212
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 0,
+   "entry": 68.72,
+   "t0": 1798258243404
   }
  ],
  "sent": {
-  "ETHUSDT|high": 1798236642985,
   "ENAUSDT|high": 1798245333875,
   "SOLUSDT|low": 1798257666198,
   "BNBUSDT|low": 1798257666198,
   "BTCUSDT|low": 1798257949212,
-  "XRPUSDT|low": 1798257949212
+  "XRPUSDT|low": 1798257949212,
+  "HYPEUSDT|low": 1798258243404
  },
  "stats": {
   "n": 1491,
