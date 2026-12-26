@@ -1071,23 +1071,13 @@
    "level": 0.1583,
    "t0": 1798231850286,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ETHUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1600.4,
-   "level": 1603.64,
-   "t0": 1798236651603,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 400,
+   "n": 401,
    "win": 208,
-   "sum": -11.387514260388809
+   "sum": -12.085464772760723
   },
   "kirdi_dip": {
    "n": 78,
@@ -1100,9 +1090,9 @@
    "sum": -3.8226674992944525
   },
   "retest_zirve": {
-   "n": 59,
+   "n": 60,
    "win": 27,
-   "sum": -22.899965807506057
+   "sum": -23.59791631987797
   },
   "retest_dip": {
    "n": 57,
