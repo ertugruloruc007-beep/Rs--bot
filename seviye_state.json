@@ -422,11 +422,16 @@
      127.68,
      125.98
     ]
+   },
+   "BLESSUSDT": {
+    "D": [
+     0.009844,
+     0.008102
+    ]
    }
   }
  },
  "sent": {
-  "2026-12-18|ETHUSDT|D|yaklasiyor_zirve": 1797611470,
   "2026-12-18|BNBUSDT|D|yaklasiyor_zirve": 1797618669,
   "2026-12-18|ETHUSDT|D|kirdi_zirve": 1797631267,
   "2026-12-18|NEARUSDT|D|yaklasiyor_zirve": 1797631267,
@@ -583,7 +588,9 @@
   "2026-12-26|BNBUSDT|D|retest_dip": 1798263353,
   "2026-12-26|XRPUSDT|D|retest_dip": 1798267250,
   "2026-12-26|INITUSDT|D|kirdi_dip": 1798300248,
-  "2026-12-26|ADAUSDT|D|kirdi_dip": 1798300248
+  "2026-12-26|ADAUSDT|D|kirdi_dip": 1798300248,
+  "2026-12-26|PLAYUSDT|D|yaklasiyor_zirve": 1798302943,
+  "2026-12-26|PUMPUSDT|D|yaklasiyor_dip": 1798302943
  },
  "breaks": {
   "2026-12-18|ETHUSDT|D|1": {
@@ -1452,7 +1459,7 @@
   },
   "2026-12-26|SKYAIUSDT|D|1": {
    "level": 0.10186,
-   "away": 8.747300215982708,
+   "away": 11.339092872570184,
    "retested": false,
    "t": 1798283748727
   },
@@ -1470,7 +1477,7 @@
   },
   "2026-12-26|SUIUSDT|D|-1": {
    "level": 0.5776,
-   "away": 1.350415512465379,
+   "away": 1.558171745152356,
    "retested": false,
    "t": 1798283748727
   },
@@ -1491,6 +1498,12 @@
    "away": 0.022722108611676662,
    "retested": false,
    "t": 1798300248574
+  },
+  "2026-12-26|STRKUSDT|D|-1": {
+   "level": 0.06023,
+   "away": 0.5811057612485409,
+   "retested": false,
+   "t": 1798302943176
   }
  },
  "signals": [
@@ -1512,6 +1525,26 @@
    "entry": 0.1272,
    "level": 0.1283,
    "t0": 1798300248574,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "PLAYUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.008756,
+   "level": 0.008768,
+   "t0": 1798302943176,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "PUMPUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.003046,
+   "level": 0.003044,
+   "t0": 1798302943176,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
