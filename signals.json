@@ -1,10 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "XRPUSDT",
+   "d": 0,
+   "entry": 0.7991,
+   "t0": 1798279841684
+  }
+ ],
  "sent": {
   "SOLUSDT|low": 1798261764868,
-  "BTCUSDT|low": 1798257949212,
-  "XRPUSDT|low": 1798261764868,
+  "XRPUSDT|low": 1798279841684,
   "HYPEUSDT|low": 1798258243404,
   "DOGEUSDT|low": 1798258540422,
   "ETHUSDT|low": 1798259132818
