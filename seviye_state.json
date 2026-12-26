@@ -1402,16 +1402,6 @@
  },
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 462.2,
-   "level": 462.1,
-   "t0": 1798263353985,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1424,9 +1414,9 @@
  ],
  "stats": {
   "all": {
-   "n": 411,
+   "n": 412,
    "win": 211,
-   "sum": -15.90551757211863
+   "sum": -16.273323716644814
   },
   "kirdi_dip": {
    "n": 84,
@@ -1444,9 +1434,9 @@
    "sum": -23.59791631987797
   },
   "retest_dip": {
-   "n": 58,
+   "n": 59,
    "win": 32,
-   "sum": 17.017907419096623
+   "sum": 16.65010127457044
   },
   "yaklasiyor_dip": {
    "n": 73,
