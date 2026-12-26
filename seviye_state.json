@@ -1399,23 +1399,12 @@
    "t": 1798259141725
   }
  },
- "signals": [
-  {
-   "sym": "XRPUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.8046,
-   "level": 0.8056,
-   "t0": 1798267250788,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 412,
+   "n": 413,
    "win": 211,
-   "sum": -16.273323716644814
+   "sum": -16.29818078848174
   },
   "kirdi_dip": {
    "n": 84,
@@ -1433,9 +1422,9 @@
    "sum": -23.59791631987797
   },
   "retest_dip": {
-   "n": 59,
+   "n": 60,
    "win": 32,
-   "sum": 16.65010127457044
+   "sum": 16.625244202733512
   },
   "yaklasiyor_dip": {
    "n": 73,
