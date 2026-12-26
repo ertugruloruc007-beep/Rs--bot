@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "d": 0,
-   "entry": 48997.05,
-   "t0": 1798257949212
-  },
-  {
-   "sym": "XRPUSDT",
-   "d": 0,
-   "entry": 0.8033,
-   "t0": 1798257949212
-  },
-  {
    "sym": "HYPEUSDT",
    "d": 0,
    "entry": 68.72,
