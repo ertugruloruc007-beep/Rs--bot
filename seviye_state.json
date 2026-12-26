@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-18|ANTUSDT|D|kirdi_zirve": 1797590755,
   "2026-12-18|ZECUSDT|D|retest_dip": 1797595554,
   "2026-12-18|BTCUSDT|D|yaklasiyor_dip": 1797599766,
   "2026-12-18|BNBUSDT|D|yaklasiyor_dip": 1797603348,
@@ -528,12 +527,6 @@
   "2026-12-26|XRPUSDT|D|retest_dip": 1798267250
  },
  "breaks": {
-  "2026-12-18|ANTUSDT|D|1": {
-   "level": 139.93,
-   "away": 10.876867004931036,
-   "retested": false,
-   "t": 1797590755168
-  },
   "2026-12-18|ETHUSDT|D|1": {
    "level": 1508.54,
    "away": 1.352963792806295,
