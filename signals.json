@@ -1,7 +1,16 @@
 {
  "version": 2,
- "signals": [],
- "sent": {},
+ "signals": [
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1588.81,
+   "t0": 1798308334179
+  }
+ ],
+ "sent": {
+  "ETHUSDT|high": 1798308334179
+ },
  "stats": {
   "n": 1493,
   "win": 741,
