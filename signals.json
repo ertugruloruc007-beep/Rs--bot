@@ -1,7 +1,16 @@
 {
  "version": 2,
- "signals": [],
- "sent": {},
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 827.3,
+   "t0": 1798394478836
+  }
+ ],
+ "sent": {
+  "ZECUSDT|high": 1798394478836
+ },
  "stats": {
   "n": 1500,
   "win": 743,
