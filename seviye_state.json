@@ -996,48 +996,7 @@
    "t": 1798338056718
   }
  },
- "signals": [
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04891,
-   "level": 0.04958,
-   "t0": 1798322138890,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "1000PEPEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.0038507,
-   "level": 0.0038638,
-   "t0": 1798322138890,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SOXLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 37.91,
-   "level": 37.73,
-   "t0": 1798322138890,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "AAVEUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 93.96,
-   "level": 93.54,
-   "t0": 1798322138890,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 419,
