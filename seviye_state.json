@@ -466,7 +466,9 @@
   "2026-12-27|SOLUSDT|D|kirdi_dip": 1798338056,
   "2026-12-27|SOLUSDT|D|yaklasiyor_dip": 1798338938,
   "2026-12-27|UNIUSDT|D|kirdi_zirve": 1798353946,
-  "2026-12-27|AAVEUSDT|D|yaklasiyor_zirve": 1798353946
+  "2026-12-27|AAVEUSDT|D|yaklasiyor_zirve": 1798353946,
+  "2026-12-27|1000PEPEUSDT|D|retest_dip": 1798359046,
+  "2026-12-27|PIEVERSEUSDT|D|yaklasiyor_zirve": 1798359046
  },
  "breaks": {
   "2026-12-19|MMTUSDT|D|1": {
@@ -1282,7 +1284,7 @@
   "2026-12-27|1000PEPEUSDT|D|-1": {
    "level": 0.0038066,
    "away": 0.4150685651237283,
-   "retested": false,
+   "retested": true,
    "t": 1798353946680
   },
   "2026-12-27|UNIUSDT|D|1": {
@@ -1293,9 +1295,15 @@
   },
   "2026-12-27|DIAUSDT|D|-1": {
    "level": 0.1431,
-   "away": 0.27952480782670264,
+   "away": 0.7686932215234225,
    "retested": false,
    "t": 1798353946680
+  },
+  "2026-12-27|SAHARAUSDT|D|1": {
+   "level": 0.004327,
+   "away": 0.577767506355439,
+   "retested": false,
+   "t": 1798359046815
   }
  },
  "signals": [
@@ -1317,6 +1325,26 @@
    "entry": 95.4,
    "level": 95.84,
    "t0": 1798353946680,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "1000PEPEUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.0038034,
+   "level": 0.0038066,
+   "t0": 1798359046815,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "PIEVERSEUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 4.6361,
+   "level": 4.66,
+   "t0": 1798359046815,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
