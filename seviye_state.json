@@ -1340,23 +1340,13 @@
    "level": 4.66,
    "t0": 1798359046815,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ZECUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 815.1,
-   "level": 820.3,
-   "t0": 1798362069641,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 419,
-   "win": 215,
-   "sum": -26.461968630445142
+   "n": 420,
+   "win": 216,
+   "sum": -25.19831999837545
   },
   "kirdi_dip": {
    "n": 87,
@@ -1384,9 +1374,9 @@
    "sum": 14.852703766950135
   },
   "yaklasiyor_zirve": {
-   "n": 67,
-   "win": 31,
-   "sum": -17.562138082280104
+   "n": 68,
+   "win": 32,
+   "sum": -16.29848945021041
   }
  },
  "perps": {
