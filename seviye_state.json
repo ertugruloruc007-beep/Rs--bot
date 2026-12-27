@@ -194,12 +194,6 @@
   "2026-12-26|AAVEUSDT|D|yaklasiyor_dip": 1798322138
  },
  "breaks": {
-  "2026-12-19|SOLUSDT|D|1": {
-   "level": 58.51,
-   "away": 3.64040334985473,
-   "retested": false,
-   "t": 1797640266418
-  },
   "2026-12-19|ETHUSDT|D|1": {
    "level": 1539.77,
    "away": 2.8725069328536095,
