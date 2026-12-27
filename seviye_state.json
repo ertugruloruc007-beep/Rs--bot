@@ -185,12 +185,6 @@
   "2026-12-26|AAVEUSDT|D|yaklasiyor_dip": 1798322138
  },
  "breaks": {
-  "2026-12-19|NEARUSDT|D|1": {
-   "level": 2.388,
-   "away": 3.015075376884425,
-   "retested": true,
-   "t": 1797645051956
-  },
   "2026-12-19|MMTUSDT|D|1": {
    "level": 0.1988,
    "away": 10.36217303822938,
