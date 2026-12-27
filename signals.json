@@ -1,7 +1,23 @@
 {
  "version": 2,
- "signals": [],
- "sent": {},
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 49582.53,
+   "t0": 1798356932223
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": 1,
+   "entry": 1589.99,
+   "t0": 1798356932223
+  }
+ ],
+ "sent": {
+  "BTCUSDT|high": 1798356932223,
+  "ETHUSDT|high": 1798356932223
+ },
  "stats": {
   "n": 1495,
   "win": 741,
