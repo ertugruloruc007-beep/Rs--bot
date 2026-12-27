@@ -463,7 +463,8 @@
   "2026-12-27|AAVEUSDT|D|yaklasiyor_zirve": 1798353946,
   "2026-12-27|1000PEPEUSDT|D|retest_dip": 1798359046,
   "2026-12-27|PIEVERSEUSDT|D|yaklasiyor_zirve": 1798359046,
-  "2026-12-27|ZECUSDT|D|yaklasiyor_zirve": 1798362069
+  "2026-12-27|ZECUSDT|D|yaklasiyor_zirve": 1798362069,
+  "2026-12-27|ZECUSDT|D|retest_zirve": 1798394139
  },
  "breaks": {
   "2026-12-19|INITUSDT|D|1": {
@@ -1225,11 +1226,22 @@
   "2026-12-27|ZECUSDT|D|1": {
    "level": 820.3,
    "away": 0.40229184444716176,
-   "retested": false,
+   "retested": true,
    "t": 1798393862057
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 819.6,
+   "level": 820.3,
+   "t0": 1798394139796,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 420,
