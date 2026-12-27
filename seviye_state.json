@@ -36,7 +36,6 @@
   }
  },
  "sent": {
-  "2026-12-19|ETHUSDT|D|retest_zirve": 1797640849,
   "2026-12-19|BTCUSDT|D|yaklasiyor_zirve": 1797641150,
   "2026-12-19|ETHUSDT|D|kirdi_zirve": 1797641150,
   "2026-12-19|SOLUSDT|D|kirdi_zirve": 1797641150,
@@ -194,30 +193,6 @@
   "2026-12-26|AAVEUSDT|D|yaklasiyor_dip": 1798322138
  },
  "breaks": {
-  "2026-12-19|ETHUSDT|D|1": {
-   "level": 1539.77,
-   "away": 2.8725069328536095,
-   "retested": true,
-   "t": 1797640553268
-  },
-  "2026-12-19|ZECUSDT|D|1": {
-   "level": 684.5,
-   "away": 1.1687363038714391,
-   "retested": true,
-   "t": 1797640553268
-  },
-  "2026-12-19|BNBUSDT|D|1": {
-   "level": 448.3,
-   "away": 1.9852777158152972,
-   "retested": false,
-   "t": 1797640553268
-  },
-  "2026-12-19|HYPEUSDT|D|1": {
-   "level": 66.89,
-   "away": 0.17939901330543362,
-   "retested": false,
-   "t": 1797640553268
-  },
   "2026-12-19|BTCUSDT|D|1": {
    "level": 46222.0,
    "away": 2.5688416771234532,
