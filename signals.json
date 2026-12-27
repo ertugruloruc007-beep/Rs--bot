@@ -1,9 +1,7 @@
 {
  "version": 2,
  "signals": [],
- "sent": {
-  "BTCUSDT|high": 1798372240894
- },
+ "sent": {},
  "stats": {
   "n": 1500,
   "win": 743,
