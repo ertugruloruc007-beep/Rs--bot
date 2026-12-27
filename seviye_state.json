@@ -314,6 +314,66 @@
      95.84,
      92.83
     ]
+   },
+   "AIOTUSDT": {
+    "D": [
+     0.04318,
+     0.03695
+    ]
+   },
+   "PIPPINUSDT": {
+    "D": [
+     0.01004,
+     0.00963
+    ]
+   },
+   "THEUSDT": {
+    "D": [
+     0.02077,
+     0.02019
+    ]
+   },
+   "MUUSDT": {
+    "D": [
+     758.69,
+     754.66
+    ]
+   },
+   "PIXELUSDT": {
+    "D": [
+     0.002649,
+     0.002391
+    ]
+   },
+   "LTCUSDT": {
+    "D": [
+     42.41,
+     41.45
+    ]
+   },
+   "SNDKUSDT": {
+    "D": [
+     87.95,
+     87.36
+    ]
+   },
+   "BEATUSDT": {
+    "D": [
+     0.04542,
+     0.04351
+    ]
+   },
+   "BELUSDT": {
+    "D": [
+     0.07999,
+     0.07364
+    ]
+   },
+   "SKHYNIXUSDT": {
+    "D": [
+     874.92,
+     866.97
+    ]
    }
   }
  },
@@ -466,7 +526,8 @@
   "2026-12-27|ZECUSDT|D|yaklasiyor_zirve": 1798362069,
   "2026-12-27|ZECUSDT|D|retest_zirve": 1798394139,
   "2026-12-27|ZECUSDT|D|kirdi_zirve": 1798394485,
-  "2026-12-27|SOLUSDT|D|yaklasiyor_zirve": 1798395049
+  "2026-12-27|SOLUSDT|D|yaklasiyor_zirve": 1798395049,
+  "2026-12-27|HOMEUSDT|D|yaklasiyor_zirve": 1798398652
  },
  "breaks": {
   "2026-12-19|INITUSDT|D|1": {
@@ -1209,7 +1270,7 @@
   },
   "2026-12-27|UNIUSDT|D|1": {
    "level": 4.564,
-   "away": 0.460122699386501,
+   "away": 1.3584574934268245,
    "retested": false,
    "t": 1798353946680
   },
@@ -1221,7 +1282,7 @@
   },
   "2026-12-27|SAHARAUSDT|D|1": {
    "level": 0.004327,
-   "away": 0.577767506355439,
+   "away": 1.640859718049454,
    "retested": false,
    "t": 1798359046815
   },
@@ -1230,6 +1291,12 @@
    "away": 1.4019261245885652,
    "retested": true,
    "t": 1798393862057
+  },
+  "2026-12-27|BELUSDT|D|1": {
+   "level": 0.07999,
+   "away": 0.612576572071497,
+   "retested": false,
+   "t": 1798398652849
   }
  },
  "signals": [
@@ -1262,6 +1329,16 @@
    "level": 61.56,
    "t0": 1798395049249,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "HOMEUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.009226,
+   "level": 0.009266,
+   "t0": 1798398652849,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
