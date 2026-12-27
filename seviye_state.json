@@ -530,12 +530,6 @@
   "2026-12-27|HOMEUSDT|D|yaklasiyor_zirve": 1798398652
  },
  "breaks": {
-  "2026-12-19|INITUSDT|D|1": {
-   "level": 0.2867,
-   "away": 13.958841995116847,
-   "retested": true,
-   "t": 1797711350013
-  },
   "2026-12-20|HYPEUSDT|D|1": {
    "level": 67.25,
    "away": 0.13382899628253295,
@@ -1301,16 +1295,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 61.15,
-   "level": 61.56,
-   "t0": 1798395049249,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HOMEUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1323,9 +1307,9 @@
  ],
  "stats": {
   "all": {
-   "n": 422,
-   "win": 217,
-   "sum": -24.55025754777621
+   "n": 423,
+   "win": 218,
+   "sum": -24.46849139896182
   },
   "kirdi_dip": {
    "n": 87,
@@ -1353,9 +1337,9 @@
    "sum": 14.852703766950135
   },
   "yaklasiyor_zirve": {
-   "n": 68,
-   "win": 32,
-   "sum": -16.29848945021041
+   "n": 69,
+   "win": 33,
+   "sum": -16.216723301396023
   }
  },
  "perps": {
