@@ -1,8 +1,15 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "d": 1,
+   "entry": 49998.0,
+   "t0": 1798372240894
+  }
+ ],
  "sent": {
-  "BTCUSDT|high": 1798356932223,
+  "BTCUSDT|high": 1798372240894,
   "ETHUSDT|high": 1798356932223,
   "SOLUSDT|high": 1798360258427,
   "TAOUSDT|high": 1798361141569
