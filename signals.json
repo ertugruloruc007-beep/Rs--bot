@@ -1,8 +1,23 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "XRPUSDT",
+   "d": 1,
+   "entry": 0.7875,
+   "t0": 1798413934789
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": 1,
+   "entry": 463.2,
+   "t0": 1798413934789
+  }
+ ],
  "sent": {
-  "ZECUSDT|high": 1798394478836
+  "ZECUSDT|high": 1798394478836,
+  "XRPUSDT|low": 1798413934789,
+  "BNBUSDT|low": 1798413934789
  },
  "stats": {
   "n": 1501,
