@@ -1036,23 +1036,13 @@
    "level": 93.54,
    "t0": 1798322138890,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 59.58,
-   "level": 59.56,
-   "t0": 1798338938764,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 418,
-   "win": 214,
-   "sum": -26.931924991640166
+   "n": 419,
+   "win": 215,
+   "sum": -26.461968630445142
   },
   "kirdi_dip": {
    "n": 87,
@@ -1075,9 +1065,9 @@
    "sum": 16.625244202733512
   },
   "yaklasiyor_dip": {
-   "n": 74,
-   "win": 50,
-   "sum": 14.382747405755113
+   "n": 75,
+   "win": 51,
+   "sum": 14.852703766950135
   },
   "yaklasiyor_zirve": {
    "n": 67,
