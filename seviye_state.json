@@ -1299,26 +1299,6 @@
  },
  "signals": [
   {
-   "sym": "UNIUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 4.585,
-   "level": 4.564,
-   "t0": 1798353946680,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "AAVEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 95.4,
-   "level": 95.84,
-   "t0": 1798353946680,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
    "sym": "1000PEPEUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
