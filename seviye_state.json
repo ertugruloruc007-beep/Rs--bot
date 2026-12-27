@@ -525,7 +525,8 @@
   "2026-12-27|ZECUSDT|D|retest_zirve": 1798394139,
   "2026-12-27|ZECUSDT|D|kirdi_zirve": 1798394485,
   "2026-12-27|SOLUSDT|D|yaklasiyor_zirve": 1798395049,
-  "2026-12-27|HOMEUSDT|D|yaklasiyor_zirve": 1798398652
+  "2026-12-27|HOMEUSDT|D|yaklasiyor_zirve": 1798398652,
+  "2026-12-27|ZECUSDT|D|kirdi_dip": 1798414540
  },
  "breaks": {
   "2026-12-20|HYPEUSDT|D|1": {
@@ -1250,7 +1251,7 @@
   },
   "2026-12-27|SOLUSDT|D|-1": {
    "level": 59.56,
-   "away": 0.3022162525184683,
+   "away": 0.31900604432505847,
    "retested": false,
    "t": 1798338056718
   },
@@ -1289,6 +1290,12 @@
    "away": 0.612576572071497,
    "retested": false,
    "t": 1798398652849
+  },
+  "2026-12-27|ZECUSDT|D|-1": {
+   "level": 789.4,
+   "away": 0.16468203699011333,
+   "retested": false,
+   "t": 1798414540884
   }
  },
  "signals": [
@@ -1301,6 +1308,16 @@
    "level": 0.009266,
    "t0": 1798398652849,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 788.1,
+   "level": 789.4,
+   "t0": 1798414540884,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
