@@ -362,6 +362,96 @@
      96.66,
      93.43
     ]
+   },
+   "SNXXUSDT": {
+    "D": [
+     15.34,
+     14.82
+    ]
+   },
+   "BANKUSDT": {
+    "D": [
+     0.01347,
+     0.01266
+    ]
+   },
+   "MINIMAXUSDT": {
+    "D": [
+     32.79,
+     31.79
+    ]
+   },
+   "TQQQUSDT": {
+    "D": [
+     54.54,
+     53.51
+    ]
+   },
+   "SPYUSDT": {
+    "D": [
+     740.9,
+     738.26
+    ]
+   },
+   "EWYUSDT": {
+    "D": [
+     127.22,
+     125.3
+    ]
+   },
+   "TRUSTUSDT": {
+    "D": [
+     0.08446,
+     0.08072
+    ]
+   },
+   "VVVUSDT": {
+    "D": [
+     33.449,
+     31.665
+    ]
+   },
+   "ZHIPUUSDT": {
+    "D": [
+     59.38,
+     58.03
+    ]
+   },
+   "NATGASUSDT": {
+    "D": [
+     3.087,
+     2.976
+    ]
+   },
+   "INTCUSDT": {
+    "D": [
+     57.11,
+     56.45
+    ]
+   },
+   "GOOGLUSDT": {
+    "D": [
+     291.97,
+     290.56
+    ]
+   },
+   "DRAMUSDT": {
+    "D": [
+     40.6,
+     39.87
+    ]
+   },
+   "CRCLUSDT": {
+    "D": [
+     48.69,
+     47.4
+    ]
+   },
+   "AMDUSDT": {
+    "D": [
+     483.13,
+     477.03
+    ]
    }
   }
  },
@@ -512,7 +602,13 @@
   "2026-12-28|SOLUSDT|D|retest_dip": 1798464944,
   "2026-12-28|BTCUSDT|D|retest_dip": 1798465251,
   "2026-12-28|NEARUSDT|D|retest_dip": 1798471872,
-  "2026-12-28|XRPUSDT|D|kirdi_dip": 1798501556
+  "2026-12-28|XRPUSDT|D|kirdi_dip": 1798501556,
+  "2026-12-28|DOGEUSDT|D|kirdi_dip": 1798502145,
+  "2026-12-28|MSTRUSDT|D|kirdi_dip": 1798502145,
+  "2026-12-28|ENAUSDT|D|kirdi_dip": 1798502145,
+  "2026-12-28|TAOUSDT|D|kirdi_dip": 1798502145,
+  "2026-12-28|SUIUSDT|D|kirdi_dip": 1798502145,
+  "2026-12-28|LINKUSDT|D|kirdi_dip": 1798502145
  },
  "breaks": {
   "2026-12-21|ETHUSDT|D|-1": {
@@ -1171,7 +1267,7 @@
   },
   "2026-12-28|STRKUSDT|D|-1": {
    "level": 0.05825,
-   "away": 1.0643776824034379,
+   "away": 6.4377682403433525,
    "retested": false,
    "t": 1798419675572
   },
@@ -1216,6 +1312,66 @@
    "away": 3.7088548910523906,
    "retested": true,
    "t": 1798437942841
+  },
+  "2026-12-28|SOXLUSDT|D|1": {
+   "level": 39.3,
+   "away": 0.48346055979645,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|SOXSUSDT|D|-1": {
+   "level": 36.44,
+   "away": 0.850713501646529,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|DOGEUSDT|D|-1": {
+   "level": 0.04763,
+   "away": 0.23094688221708795,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|MSTRUSDT|D|-1": {
+   "level": 65.04,
+   "away": 1.0455104551045615,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|AIOTUSDT|D|1": {
+   "level": 0.05819,
+   "away": 0.5842928338202441,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|PUMPUSDT|D|1": {
+   "level": 0.003499,
+   "away": 0.2572163475278621,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|ENAUSDT|D|-1": {
+   "level": 0.12456,
+   "away": 0.3452151573538855,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|TAOUSDT|D|-1": {
+   "level": 179.19,
+   "away": 1.060327027177859,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|SUIUSDT|D|-1": {
+   "level": 0.5584,
+   "away": 0.5372492836676223,
+   "retested": false,
+   "t": 1798502145789
+  },
+  "2026-12-28|LINKUSDT|D|-1": {
+   "level": 7.624,
+   "away": 0.6033578174186697,
+   "retested": false,
+   "t": 1798502145789
   }
  },
  "signals": [
@@ -1228,6 +1384,56 @@
    "level": 0.7855,
    "t0": 1798501556139,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.04752,
+   "level": 0.04763,
+   "t0": 1798502145789,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "MSTRUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 64.36,
+   "level": 65.04,
+   "t0": 1798502145789,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.12413,
+   "level": 0.12456,
+   "t0": 1798502145789,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "TAOUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 177.29,
+   "level": 179.19,
+   "t0": 1798502145789,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "SUIUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.5554,
+   "level": 0.5584,
+   "t0": 1798502145789,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
