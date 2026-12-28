@@ -1241,16 +1241,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 59.16,
-   "level": 59.22,
-   "t0": 1798464944614,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1273,9 +1263,9 @@
  ],
  "stats": {
   "all": {
-   "n": 437,
+   "n": 438,
    "win": 224,
-   "sum": -23.11845178837954
+   "sum": -23.253678292774424
   },
   "kirdi_dip": {
    "n": 93,
@@ -1293,9 +1283,9 @@
    "sum": -22.78044438234747
   },
   "retest_dip": {
-   "n": 62,
+   "n": 63,
    "win": 34,
-   "sum": 17.382995575014768
+   "sum": 17.24776907061989
   },
   "yaklasiyor_dip": {
    "n": 80,
