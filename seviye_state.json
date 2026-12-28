@@ -1295,28 +1295,7 @@
    "t": 1798437942841
   }
  },
- "signals": [
-  {
-   "sym": "SOXLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 37.93,
-   "level": 37.87,
-   "t0": 1798419675572,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "IDUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.0195,
-   "level": 0.0194,
-   "t0": 1798419675572,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 436,
