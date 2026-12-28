@@ -514,7 +514,8 @@
   "2026-12-28|ZECUSDT|D|kirdi_dip": 1798440373,
   "2026-12-28|ZECUSDT|D|retest_dip": 1798449948,
   "2026-12-28|SOLUSDT|D|retest_dip": 1798464944,
-  "2026-12-28|BTCUSDT|D|retest_dip": 1798465251
+  "2026-12-28|BTCUSDT|D|retest_dip": 1798465251,
+  "2026-12-28|NEARUSDT|D|retest_dip": 1798471872
  },
  "breaks": {
   "2026-12-20|NEARUSDT|D|-1": {
@@ -1234,7 +1235,7 @@
   "2026-12-28|NEARUSDT|D|-1": {
    "level": 2.157,
    "away": 3.7088548910523906,
-   "retested": false,
+   "retested": true,
    "t": 1798437942841
   }
  },
@@ -1257,6 +1258,16 @@
    "entry": 48862.74,
    "level": 48915.44,
    "t0": 1798465251687,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.153,
+   "level": 2.157,
+   "t0": 1798471872572,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
