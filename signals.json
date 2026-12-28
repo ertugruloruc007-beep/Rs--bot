@@ -42,16 +42,29 @@
    "d": -1,
    "entry": 457.9,
    "t0": 1798440366975
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 58.65,
+   "t0": 1798441842647
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": -1,
+   "entry": 0.7734,
+   "t0": 1798441842647
   }
  ],
  "sent": {
-  "XRPUSDT|low": 1798426534358,
+  "XRPUSDT|low": 1798441842647,
   "BNBUSDT|low": 1798440366975,
   "STRKUSDT|low": 1798428670247,
   "BTCUSDT|low": 1798440047045,
   "ETHUSDT|low": 1798440366975,
   "NEARUSDT|low": 1798439455554,
-  "ZECUSDT|low": 1798440047045
+  "ZECUSDT|low": 1798440047045,
+  "SOLUSDT|low": 1798441842647
  },
  "stats": {
   "n": 1508,
