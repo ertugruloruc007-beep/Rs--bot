@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-20|SOLUSDT|D|retest_zirve": 1797776451,
   "2026-12-20|ETHUSDT|D|yaklasiyor_dip": 1797778426,
   "2026-12-20|NEARUSDT|D|retest_dip": 1797786947,
   "2026-12-20|XRPUSDT|D|yaklasiyor_dip": 1797806144,
@@ -1211,7 +1210,7 @@
   },
   "2026-12-28|XRPUSDT|D|-1": {
    "level": 0.7855,
-   "away": 2.77530235518777,
+   "away": 2.9026098026734477,
    "retested": false,
    "t": 1798421742987
   },
