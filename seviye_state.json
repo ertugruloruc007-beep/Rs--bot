@@ -366,10 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-20|SOXLUSDT|D|kirdi_dip": 1797762668,
-  "2026-12-20|SOXSUSDT|D|kirdi_zirve": 1797762668,
-  "2026-12-20|FILUSDT|D|retest_dip": 1797762668,
-  "2026-12-20|TRUMPUSDT|D|kirdi_dip": 1797762668,
   "2026-12-20|MMTUSDT|D|kirdi_dip": 1797766541,
   "2026-12-20|SOLUSDT|D|kirdi_zirve": 1797772548,
   "2026-12-20|BTCUSDT|D|yaklasiyor_zirve": 1797773145,
@@ -527,36 +523,6 @@
   "2026-12-28|ZECUSDT|D|retest_dip": 1798449948
  },
  "breaks": {
-  "2026-12-20|SOXLUSDT|D|-1": {
-   "level": 44.36,
-   "away": 0.9693417493237145,
-   "retested": false,
-   "t": 1797762668988
-  },
-  "2026-12-20|USELESSUSDT|D|1": {
-   "level": 0.11777,
-   "away": 9.060032266281736,
-   "retested": false,
-   "t": 1797762668988
-  },
-  "2026-12-20|SOXSUSDT|D|1": {
-   "level": 33.2,
-   "away": 0.9638554216867478,
-   "retested": false,
-   "t": 1797762668988
-  },
-  "2026-12-20|WOOUSDT|D|-1": {
-   "level": 0.00884,
-   "away": 0.5656108597285229,
-   "retested": false,
-   "t": 1797762668988
-  },
-  "2026-12-20|ARBUSDT|D|1": {
-   "level": 0.11256,
-   "away": 0.6041222459132908,
-   "retested": false,
-   "t": 1797762668988
-  },
   "2026-12-20|MMTUSDT|D|-1": {
    "level": 0.1478,
    "away": 10.28416779431664,
