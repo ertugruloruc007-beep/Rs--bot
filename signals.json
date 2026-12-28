@@ -18,10 +18,16 @@
    "d": -1,
    "entry": 811.2,
    "t0": 1798488336155
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 39.17,
+   "t0": 1798491040555
   }
  ],
  "sent": {
-  "SOXLBUSDT|high": 1798486844453,
+  "SOXLBUSDT|high": 1798491040555,
   "NVDABUSDT|high": 1798487448653,
   "ZECUSDT|high": 1798488336155
  },
