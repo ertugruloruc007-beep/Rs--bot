@@ -1,11 +1,18 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "HOMEUSDT",
+   "d": -1,
+   "entry": 0.01197,
+   "t0": 1798464936895
+  }
+ ],
  "sent": {
   "BNBUSDT|low": 1798445744121,
   "NEARUSDT|low": 1798446043790,
   "ENAUSDT|low": 1798445744121,
-  "HOMEUSDT|high": 1798456546528
+  "HOMEUSDT|high": 1798464936895
  },
  "stats": {
   "n": 1523,
