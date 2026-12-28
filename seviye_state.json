@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-20|SUIUSDT|D|yaklasiyor_dip": 1797744662,
   "2026-12-20|SOXLUSDT|D|kirdi_dip": 1797762668,
   "2026-12-20|SOXSUSDT|D|kirdi_zirve": 1797762668,
   "2026-12-20|FILUSDT|D|retest_dip": 1797762668,
@@ -524,48 +523,6 @@
   "2026-12-28|ETHUSDT|D|retest_dip": 1798429548
  },
  "breaks": {
-  "2026-12-20|BTWUSDT|D|-1": {
-   "level": 2.874,
-   "away": 33.503827418232426,
-   "retested": false,
-   "t": 1797744662503
-  },
-  "2026-12-20|EVAAUSDT|D|-1": {
-   "level": 0.506,
-   "away": 5.158102766798421,
-   "retested": false,
-   "t": 1797744662503
-  },
-  "2026-12-20|ADAUSDT|D|-1": {
-   "level": 0.1311,
-   "away": 0.3051106025934277,
-   "retested": false,
-   "t": 1797744662503
-  },
-  "2026-12-20|LINKUSDT|D|-1": {
-   "level": 7.826,
-   "away": 0.0766675185279752,
-   "retested": false,
-   "t": 1797744662503
-  },
-  "2026-12-20|FILUSDT|D|-1": {
-   "level": 0.4552,
-   "away": 1.0325131810193282,
-   "retested": true,
-   "t": 1797744662503
-  },
-  "2026-12-20|TRUMPUSDT|D|-1": {
-   "level": 0.7624,
-   "away": 1.862539349422874,
-   "retested": false,
-   "t": 1797744662503
-  },
-  "2026-12-20|PIEVERSEUSDT|D|-1": {
-   "level": 3.5625,
-   "away": 0.5754385964912332,
-   "retested": false,
-   "t": 1797744662503
-  },
   "2026-12-20|SOXLUSDT|D|-1": {
    "level": 44.36,
    "away": 0.9693417493237145,
