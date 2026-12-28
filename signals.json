@@ -12,13 +12,20 @@
    "d": -1,
    "entry": 1562.3,
    "t0": 1798492566212
+  },
+  {
+   "sym": "PUMPUSDT",
+   "d": -1,
+   "entry": 0.003466,
+   "t0": 1798498242854
   }
  ],
  "sent": {
   "SOXLBUSDT|high": 1798491040555,
   "NVDABUSDT|high": 1798487448653,
   "ZECUSDT|high": 1798488336155,
-  "ETHUSDT|high": 1798492566212
+  "ETHUSDT|high": 1798492566212,
+  "PUMPUSDT|high": 1798498242854
  },
  "stats": {
   "n": 1529,
