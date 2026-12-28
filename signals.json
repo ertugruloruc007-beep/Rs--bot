@@ -1,9 +1,16 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 38.82,
+   "t0": 1798486844453
+  }
+ ],
  "sent": {
   "HOMEUSDT|high": 1798469143258,
-  "SOXLBUSDT|high": 1798470343671
+  "SOXLBUSDT|high": 1798486844453
  },
  "stats": {
   "n": 1526,
