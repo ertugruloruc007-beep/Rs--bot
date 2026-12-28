@@ -511,7 +511,8 @@
   "2026-12-28|ZECUSDT|D|retest_dip": 1798449948,
   "2026-12-28|SOLUSDT|D|retest_dip": 1798464944,
   "2026-12-28|BTCUSDT|D|retest_dip": 1798465251,
-  "2026-12-28|NEARUSDT|D|retest_dip": 1798471872
+  "2026-12-28|NEARUSDT|D|retest_dip": 1798471872,
+  "2026-12-28|XRPUSDT|D|kirdi_dip": 1798501556
  },
  "breaks": {
   "2026-12-21|ETHUSDT|D|-1": {
@@ -1217,7 +1218,18 @@
    "t": 1798437942841
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "XRPUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.774,
+   "level": 0.7855,
+   "t0": 1798501556139,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 440,
