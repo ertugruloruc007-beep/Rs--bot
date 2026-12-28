@@ -1306,23 +1306,13 @@
    "level": 0.0194,
    "t0": 1798419675572,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ETHUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1563.51,
-   "level": 1566.92,
-   "t0": 1798429548077,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 432,
-   "win": 220,
-   "sum": -26.65048994334334
+   "n": 433,
+   "win": 221,
+   "sum": -26.28784435745006
   },
   "kirdi_dip": {
    "n": 90,
@@ -1340,9 +1330,9 @@
    "sum": -22.78044438234747
   },
   "retest_dip": {
-   "n": 60,
-   "win": 32,
-   "sum": 16.625244202733512
+   "n": 61,
+   "win": 33,
+   "sum": 16.987889788626795
   },
   "yaklasiyor_dip": {
    "n": 80,
