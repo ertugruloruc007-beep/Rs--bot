@@ -1301,7 +1301,7 @@
   },
   "2026-12-28|BTCUSDT|D|-1": {
    "level": 48915.44,
-   "away": 0.4599161328202326,
+   "away": 0.4900497675171666,
    "retested": false,
    "t": 1798421742987
   },
@@ -1319,36 +1319,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 49106.86,
-   "level": 48915.44,
-   "t0": 1798416949218,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 59.6,
-   "level": 59.22,
-   "t0": 1798416949218,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "ZECUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 790.3,
-   "level": 785.7,
-   "t0": 1798416949218,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "SOXLUSDT",
    "kind": "yaklasiyor_dip",
@@ -1392,9 +1362,9 @@
  ],
  "stats": {
   "all": {
-   "n": 427,
+   "n": 430,
    "win": 218,
-   "sum": -26.195155882091377
+   "sum": -27.190503052119148
   },
   "kirdi_dip": {
    "n": 88,
@@ -1417,9 +1387,9 @@
    "sum": 16.625244202733512
   },
   "yaklasiyor_dip": {
-   "n": 77,
+   "n": 80,
    "win": 51,
-   "sum": 14.117901405435438
+   "sum": 13.122554235407664
   },
   "yaklasiyor_zirve": {
    "n": 70,
