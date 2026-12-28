@@ -1300,7 +1300,7 @@
   },
   "2026-12-28|BTCUSDT|D|-1": {
    "level": 48915.44,
-   "away": 0.8901892735708855,
+   "away": 0.9392739797495522,
    "retested": false,
    "t": 1798421742987
   },
@@ -1351,16 +1351,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 48744.6,
-   "level": 48915.44,
-   "t0": 1798423540439,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1373,14 +1363,14 @@
  ],
  "stats": {
   "all": {
-   "n": 431,
-   "win": 219,
-   "sum": -26.953620956829965
+   "n": 432,
+   "win": 220,
+   "sum": -26.65048994334334
   },
   "kirdi_dip": {
-   "n": 89,
-   "win": 40,
-   "sum": -13.278617387043948
+   "n": 90,
+   "win": 41,
+   "sum": -12.975486373557324
   },
   "kirdi_zirve": {
    "n": 71,
