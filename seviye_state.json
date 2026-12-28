@@ -520,7 +520,8 @@
   "2026-12-28|IDUSDT|D|yaklasiyor_dip": 1798419675,
   "2026-12-28|ETHUSDT|D|kirdi_dip": 1798422351,
   "2026-12-28|BTCUSDT|D|kirdi_dip": 1798423540,
-  "2026-12-28|ETHUSDT|D|retest_dip": 1798429548
+  "2026-12-28|ETHUSDT|D|retest_dip": 1798429548,
+  "2026-12-28|NEARUSDT|D|kirdi_dip": 1798437942
  },
  "breaks": {
   "2026-12-20|SOXLUSDT|D|-1": {
@@ -1281,9 +1282,15 @@
   },
   "2026-12-28|ZECUSDT|D|-1": {
    "level": 785.7,
-   "away": 0.1527300496372719,
+   "away": 0.2800050910016603,
    "retested": false,
    "t": 1798426251149
+  },
+  "2026-12-28|NEARUSDT|D|-1": {
+   "level": 2.157,
+   "away": 0.6954102920723284,
+   "retested": false,
+   "t": 1798437942841
   }
  },
  "signals": [
@@ -1306,6 +1313,16 @@
    "level": 0.0194,
    "t0": 1798419675572,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.142,
+   "level": 2.157,
+   "t0": 1798437942841,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
