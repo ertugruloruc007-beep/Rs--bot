@@ -1351,16 +1351,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1566.18,
-   "level": 1566.92,
-   "t0": 1798422351917,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1383,14 +1373,14 @@
  ],
  "stats": {
   "all": {
-   "n": 430,
-   "win": 218,
-   "sum": -27.190503052119148
+   "n": 431,
+   "win": 219,
+   "sum": -26.953620956829965
   },
   "kirdi_dip": {
-   "n": 88,
-   "win": 39,
-   "sum": -13.51549948233313
+   "n": 89,
+   "win": 40,
+   "sum": -13.278617387043948
   },
   "kirdi_zirve": {
    "n": 71,
