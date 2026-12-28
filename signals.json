@@ -30,14 +30,26 @@
    "d": -1,
    "entry": 779.8,
    "t0": 1798440047045
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1548.49,
+   "t0": 1798440366975
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": -1,
+   "entry": 457.9,
+   "t0": 1798440366975
   }
  ],
  "sent": {
   "XRPUSDT|low": 1798426534358,
-  "BNBUSDT|low": 1798435240989,
+  "BNBUSDT|low": 1798440366975,
   "STRKUSDT|low": 1798428670247,
   "BTCUSDT|low": 1798440047045,
-  "ETHUSDT|low": 1798436131938,
+  "ETHUSDT|low": 1798440366975,
   "NEARUSDT|low": 1798439455554,
   "ZECUSDT|low": 1798440047045
  },
