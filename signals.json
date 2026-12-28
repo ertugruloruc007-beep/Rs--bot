@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "d": 0,
-   "entry": 0.05705,
-   "t0": 1798428670247
-  },
-  {
    "sym": "BTCUSDT",
    "d": -1,
    "entry": 48456.0,
@@ -24,16 +18,21 @@
    "d": -1,
    "entry": 458.4,
    "t0": 1798435240989
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1552.21,
+   "t0": 1798436131938
   }
  ],
  "sent": {
   "XRPUSDT|low": 1798426534358,
   "BNBUSDT|low": 1798435240989,
-  "SOLUSDT|low": 1798414260142,
   "STRKUSDT|low": 1798428670247,
   "ZECUSDT|low": 1798414532352,
   "BTCUSDT|low": 1798431044799,
-  "ETHUSDT|low": 1798425950099
+  "ETHUSDT|low": 1798436131938
  },
  "stats": {
   "n": 1506,
