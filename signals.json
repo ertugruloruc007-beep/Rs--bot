@@ -1,24 +1,15 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "HOMEUSDT",
-   "d": -1,
-   "entry": 0.01081,
-   "t0": 1798456546528
-  }
- ],
+ "signals": [],
  "sent": {
   "BNBUSDT|low": 1798445744121,
   "NEARUSDT|low": 1798446043790,
-  "DOGEUSDT|low": 1798442159716,
-  "SOXLBUSDT|low": 1798442442335,
   "ENAUSDT|low": 1798445744121,
   "HOMEUSDT|high": 1798456546528
  },
  "stats": {
-  "n": 1522,
+  "n": 1523,
   "win": 758,
-  "sum": 139.2798282499375
+  "sum": 128.4565165015564
  }
 }
