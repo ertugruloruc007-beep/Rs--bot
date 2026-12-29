@@ -550,7 +550,8 @@
   "2026-12-29|MAGMAUSDT|D|kirdi_zirve": 1798541155,
   "2026-12-29|DOGEUSDT|D|kirdi_dip": 1798541155,
   "2026-12-29|NEARUSDT|D|retest_zirve": 1798541155,
-  "2026-12-29|XRPUSDT|D|kirdi_dip": 1798541455
+  "2026-12-29|XRPUSDT|D|kirdi_dip": 1798541455,
+  "2026-12-29|XRPUSDT|D|retest_dip": 1798552546
  },
  "breaks": {
   "2026-12-21|HYPEUSDT|D|-1": {
@@ -1336,7 +1337,7 @@
   "2026-12-29|XRPUSDT|D|-1": {
    "level": 0.7551,
    "away": 0.5297311614355719,
-   "retested": false,
+   "retested": true,
    "t": 1798541455452
   },
   "2026-12-29|VVVUSDT|D|1": {
@@ -1376,6 +1377,16 @@
    "level": 2.217,
    "t0": 1798541155324,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.7535,
+   "level": 0.7551,
+   "t0": 1798552546103,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
