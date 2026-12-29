@@ -535,7 +535,8 @@
   "2026-12-29|ZECUSDT|D|yaklasiyor_zirve": 1798514155,
   "2026-12-29|BNBUSDT|D|yaklasiyor_zirve": 1798515949,
   "2026-12-29|ZECUSDT|D|retest_zirve": 1798518052,
-  "2026-12-29|SPCXUSDT|D|yaklasiyor_zirve": 1798524346
+  "2026-12-29|SPCXUSDT|D|yaklasiyor_zirve": 1798524346,
+  "2026-12-29|XRPUSDT|D|yaklasiyor_dip": 1798530944
  },
  "breaks": {
   "2026-12-21|SOLUSDT|D|-1": {
@@ -1323,6 +1324,16 @@
    "level": 156.85,
    "t0": 1798524346800,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "XRPUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.7598,
+   "level": 0.7551,
+   "t0": 1798530944318,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
