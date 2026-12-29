@@ -1312,23 +1312,13 @@
    "level": 156.85,
    "t0": 1798524346800,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.7598,
-   "level": 0.7551,
-   "t0": 1798530944318,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 453,
-   "win": 233,
-   "sum": -21.566813521482008
+   "n": 454,
+   "win": 234,
+   "sum": -21.527329446725496
   },
   "kirdi_dip": {
    "n": 99,
@@ -1351,9 +1341,9 @@
    "sum": 18.801214537467768
   },
   "yaklasiyor_dip": {
-   "n": 80,
-   "win": 51,
-   "sum": 13.122554235407664
+   "n": 81,
+   "win": 52,
+   "sum": 13.162038310164178
   },
   "yaklasiyor_zirve": {
    "n": 76,
