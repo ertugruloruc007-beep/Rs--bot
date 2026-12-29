@@ -516,7 +516,8 @@
   "2026-12-29|SOLUSDT|D|yaklasiyor_zirve": 1798502485,
   "2026-12-29|SKHYNIXUSDT|D|yaklasiyor_zirve": 1798502485,
   "2026-12-29|BTCUSDT|D|yaklasiyor_zirve": 1798506955,
-  "2026-12-29|ZECUSDT|D|yaklasiyor_zirve": 1798514155
+  "2026-12-29|ZECUSDT|D|yaklasiyor_zirve": 1798514155,
+  "2026-12-29|BNBUSDT|D|yaklasiyor_zirve": 1798515949
  },
  "breaks": {
   "2026-12-21|STRKUSDT|D|1": {
@@ -1265,15 +1266,21 @@
   },
   "2026-12-29|SOLUSDT|D|1": {
    "level": 60.2,
-   "away": 0.11627906976744233,
+   "away": 0.2657807308970043,
    "retested": false,
    "t": 1798511761954
   },
   "2026-12-29|ZECUSDT|D|1": {
    "level": 824.98,
-   "away": 0.281218938640929,
+   "away": 0.35394797449634646,
    "retested": false,
    "t": 1798514454536
+  },
+  "2026-12-29|ETHUSDT|D|1": {
+   "level": 1582.92,
+   "away": 0.0795997270866494,
+   "retested": false,
+   "t": 1798515949707
   }
  },
  "signals": [
@@ -1365,6 +1372,16 @@
    "entry": 823.5,
    "level": 824.98,
    "t0": 1798514155640,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BNBUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 464.2,
+   "level": 466.74,
+   "t0": 1798515949707,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
