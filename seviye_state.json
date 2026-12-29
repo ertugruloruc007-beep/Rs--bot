@@ -362,6 +362,24 @@
      0.01277,
      0.010618
     ]
+   },
+   "AAVEUSDT": {
+    "D": [
+     97.23,
+     90.61
+    ]
+   },
+   "WLDUSDT": {
+    "D": [
+     0.2473,
+     0.2371
+    ]
+   },
+   "MUUUSDT": {
+    "D": [
+     13.46,
+     11.81
+    ]
    }
   }
  },
@@ -516,7 +534,8 @@
   "2026-12-29|BTCUSDT|D|yaklasiyor_zirve": 1798506955,
   "2026-12-29|ZECUSDT|D|yaklasiyor_zirve": 1798514155,
   "2026-12-29|BNBUSDT|D|yaklasiyor_zirve": 1798515949,
-  "2026-12-29|ZECUSDT|D|retest_zirve": 1798518052
+  "2026-12-29|ZECUSDT|D|retest_zirve": 1798518052,
+  "2026-12-29|SPCXUSDT|D|yaklasiyor_zirve": 1798524346
  },
  "breaks": {
   "2026-12-21|ZECUSDT|D|-1": {
@@ -1274,89 +1293,33 @@
    "away": 0.1863644404012722,
    "retested": false,
    "t": 1798515949707
+  },
+  "2026-12-29|NEARUSDT|D|1": {
+   "level": 2.217,
+   "away": 1.0825439783491213,
+   "retested": false,
+   "t": 1798524346800
+  },
+  "2026-12-29|EWYUSDT|D|1": {
+   "level": 126.41,
+   "away": 0.9413812198402007,
+   "retested": false,
+   "t": 1798524346800
+  },
+  "2026-12-29|DRAMUSDT|D|1": {
+   "level": 40.31,
+   "away": 0.2232696601339526,
+   "retested": false,
+   "t": 1798524346800
+  },
+  "2026-12-29|WLDUSDT|D|1": {
+   "level": 0.2473,
+   "away": 1.0109179134654276,
+   "retested": false,
+   "t": 1798524346800
   }
  },
  "signals": [
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04752,
-   "level": 0.04763,
-   "t0": 1798502145789,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "MSTRUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 64.36,
-   "level": 65.04,
-   "t0": 1798502145789,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ENAUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.12413,
-   "level": 0.12456,
-   "t0": 1798502145789,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "TAOUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 177.29,
-   "level": 179.19,
-   "t0": 1798502145789,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SUIUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.5554,
-   "level": 0.5584,
-   "t0": 1798502145789,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1576.81,
-   "level": 1582.92,
-   "t0": 1798502485058,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 60.12,
-   "level": 60.2,
-   "t0": 1798502485058,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SKHYNIXUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 870.43,
-   "level": 874.67,
-   "t0": 1798502485058,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "ZECUSDT",
    "kind": "retest_zirve",
@@ -1366,18 +1329,28 @@
    "level": 824.98,
    "t0": 1798518052985,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SPCXUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 155.76,
+   "level": 156.85,
+   "t0": 1798524346800,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 444,
-   "win": 229,
-   "sum": -21.254392023172684
+   "n": 452,
+   "win": 233,
+   "sum": -21.55472162305395
   },
   "kirdi_dip": {
-   "n": 94,
-   "win": 44,
-   "sum": -9.8265225882908
+   "n": 99,
+   "win": 46,
+   "sum": -10.143979098143888
   },
   "kirdi_zirve": {
    "n": 71,
@@ -1400,9 +1373,9 @@
    "sum": 13.122554235407664
   },
   "yaklasiyor_zirve": {
-   "n": 73,
-   "win": 35,
-   "sum": -16.5791168391841
+   "n": 76,
+   "win": 37,
+   "sum": -16.561989929212277
   }
  },
  "perps": {
