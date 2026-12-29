@@ -24,13 +24,19 @@
    "d": -1,
    "entry": 1546.81,
    "t0": 1798542092403
+  },
+  {
+   "sym": "SOXLBUSDT",
+   "d": -1,
+   "entry": 38.46,
+   "t0": 1798543243563
   }
  ],
  "sent": {
   "ETHUSDT|low": 1798542092403,
   "XRPUSDT|low": 1798541144025,
   "BTCUSDT|low": 1798542092403,
-  "SOXLBUSDT|low": 1798539359634
+  "SOXLBUSDT|low": 1798543243563
  },
  "stats": {
   "n": 1546,
