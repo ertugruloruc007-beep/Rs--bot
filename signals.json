@@ -1,13 +1,6 @@
 {
  "version": 2,
- "signals": [
-  {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.201,
-   "t0": 1798505444641
-  }
- ],
+ "signals": [],
  "sent": {
   "SOXLBUSDT|high": 1798500348605,
   "ZECUSDT|high": 1798501548394,
