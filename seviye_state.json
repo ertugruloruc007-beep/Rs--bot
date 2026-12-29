@@ -551,7 +551,8 @@
   "2026-12-29|XRPUSDT|D|kirdi_dip": 1798541455,
   "2026-12-29|XRPUSDT|D|retest_dip": 1798552546,
   "2026-12-29|ZECUSDT|D|kirdi_zirve": 1798553752,
-  "2026-12-29|BTCUSDT|D|yaklasiyor_dip": 1798569071
+  "2026-12-29|BTCUSDT|D|yaklasiyor_dip": 1798569071,
+  "2026-12-29|ETHUSDT|D|yaklasiyor_dip": 1798572672
  },
  "breaks": {
   "2026-12-21|SOXLUSDT|D|-1": {
@@ -1350,6 +1351,16 @@
    "entry": 47855.66,
    "level": 47616.2,
    "t0": 1798569071251,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1528.59,
+   "level": 1519.27,
+   "t0": 1798572672656,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
