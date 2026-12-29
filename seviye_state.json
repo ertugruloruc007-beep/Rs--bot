@@ -396,7 +396,6 @@
   }
  },
  "sent": {
-  "2026-12-21|SOLUSDT|D|kirdi_dip": 1797862550,
   "2026-12-21|HYPEUSDT|D|retest_dip": 1797877548,
   "2026-12-22|ZECUSDT|D|yaklasiyor_dip": 1797897693,
   "2026-12-22|ZECUSDT|D|retest_dip": 1797902453,
@@ -551,7 +550,8 @@
   "2026-12-29|DOGEUSDT|D|kirdi_dip": 1798541155,
   "2026-12-29|NEARUSDT|D|retest_zirve": 1798541155,
   "2026-12-29|XRPUSDT|D|kirdi_dip": 1798541455,
-  "2026-12-29|XRPUSDT|D|retest_dip": 1798552546
+  "2026-12-29|XRPUSDT|D|retest_dip": 1798552546,
+  "2026-12-29|ZECUSDT|D|kirdi_zirve": 1798553752
  },
  "breaks": {
   "2026-12-21|HYPEUSDT|D|-1": {
@@ -1386,6 +1386,16 @@
    "entry": 0.7535,
    "level": 0.7551,
    "t0": 1798552546103,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ZECUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 825.6,
+   "level": 824.98,
+   "t0": 1798553752513,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
