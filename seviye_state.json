@@ -1282,7 +1282,7 @@
   },
   "2026-12-29|ZECUSDT|D|1": {
    "level": 824.98,
-   "away": 3.335838444568351,
+   "away": 6.111663313050008,
    "retested": true,
    "t": 1798514454536
   },
@@ -1377,23 +1377,13 @@
    "level": 2.217,
    "t0": 1798541155324,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "ZECUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 825.6,
-   "level": 824.98,
-   "t0": 1798553752513,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 457,
-   "win": 237,
-   "sum": -20.83343080299984
+   "n": 458,
+   "win": 238,
+   "sum": -18.762209872767286
   },
   "kirdi_dip": {
    "n": 100,
@@ -1401,9 +1391,9 @@
    "sum": -10.104212396129045
   },
   "kirdi_zirve": {
-   "n": 71,
-   "win": 35,
-   "sum": -3.9920769862257126
+   "n": 72,
+   "win": 36,
+   "sum": -1.9208560559931591
   },
   "retest_zirve": {
    "n": 62,
