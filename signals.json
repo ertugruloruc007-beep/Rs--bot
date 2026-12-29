@@ -12,11 +12,17 @@
    "d": -1,
    "entry": 2.241,
    "t0": 1798514736375
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 829.9,
+   "t0": 1798519544843
   }
  ],
  "sent": {
   "SOXLBUSDT|high": 1798500348605,
-  "ZECUSDT|high": 1798514736375,
+  "ZECUSDT|high": 1798519544843,
   "ETHUSDT|high": 1798504539055,
   "PUMPUSDT|high": 1798501845660,
   "SOLUSDT|high": 1798500658209,
