@@ -1330,7 +1330,7 @@
   },
   "2026-12-29|XRPUSDT|D|-1": {
    "level": 0.7551,
-   "away": 1.3110846245530419,
+   "away": 1.3508144616607054,
    "retested": true,
    "t": 1798541455452
   },
@@ -1342,36 +1342,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "MAGMAUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1.33958,
-   "level": 1.33333,
-   "t0": 1798541155324,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.04637,
-   "level": 0.04667,
-   "t0": 1798541155324,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "NEARUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.218,
-   "level": 2.217,
-   "t0": 1798541155324,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "BTCUSDT",
    "kind": "yaklasiyor_dip",
