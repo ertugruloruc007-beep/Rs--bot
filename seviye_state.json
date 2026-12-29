@@ -380,6 +380,12 @@
      13.46,
      11.81
     ]
+   },
+   "INITUSDT": {
+    "D": [
+     0.19317,
+     0.165
+    ]
    }
   }
  },
@@ -536,7 +542,10 @@
   "2026-12-29|BNBUSDT|D|yaklasiyor_zirve": 1798515949,
   "2026-12-29|ZECUSDT|D|retest_zirve": 1798518052,
   "2026-12-29|SPCXUSDT|D|yaklasiyor_zirve": 1798524346,
-  "2026-12-29|XRPUSDT|D|yaklasiyor_dip": 1798530944
+  "2026-12-29|XRPUSDT|D|yaklasiyor_dip": 1798530944,
+  "2026-12-29|MAGMAUSDT|D|kirdi_zirve": 1798541155,
+  "2026-12-29|DOGEUSDT|D|kirdi_dip": 1798541155,
+  "2026-12-29|NEARUSDT|D|retest_zirve": 1798541155
  },
  "breaks": {
   "2026-12-21|HYPEUSDT|D|-1": {
@@ -1280,7 +1289,7 @@
   "2026-12-29|NEARUSDT|D|1": {
    "level": 2.217,
    "away": 1.0825439783491213,
-   "retested": false,
+   "retested": true,
    "t": 1798524346800
   },
   "2026-12-29|EWYUSDT|D|1": {
@@ -1300,25 +1309,63 @@
    "away": 1.0109179134654276,
    "retested": false,
    "t": 1798524346800
+  },
+  "2026-12-29|MAGMAUSDT|D|1": {
+   "level": 1.33333,
+   "away": 0.4687511718779364,
+   "retested": false,
+   "t": 1798541155324
+  },
+  "2026-12-29|BANKUSDT|D|1": {
+   "level": 0.02096,
+   "away": 1.1450381679389343,
+   "retested": false,
+   "t": 1798541155324
+  },
+  "2026-12-29|DOGEUSDT|D|-1": {
+   "level": 0.04667,
+   "away": 0.6428112277694485,
+   "retested": false,
+   "t": 1798541155324
   }
  },
  "signals": [
   {
-   "sym": "SPCXUSDT",
-   "kind": "yaklasiyor_zirve",
+   "sym": "MAGMAUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1.33958,
+   "level": 1.33333,
+   "t0": 1798541155324,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": -1,
-   "entry": 155.76,
-   "level": 156.85,
-   "t0": 1798524346800,
+   "entry": 0.04637,
+   "level": 0.04667,
+   "t0": 1798541155324,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 2.218,
+   "level": 2.217,
+   "t0": 1798541155324,
    "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
   "all": {
-   "n": 454,
-   "win": 234,
-   "sum": -21.527329446725496
+   "n": 455,
+   "win": 235,
+   "sum": -21.443867710721385
   },
   "kirdi_dip": {
    "n": 99,
@@ -1346,9 +1393,9 @@
    "sum": 13.162038310164178
   },
   "yaklasiyor_zirve": {
-   "n": 76,
-   "win": 37,
-   "sum": -16.561989929212277
+   "n": 77,
+   "win": 38,
+   "sum": -16.47852819320817
   }
  },
  "perps": {
