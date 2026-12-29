@@ -538,12 +538,6 @@
   "2026-12-29|SPCXUSDT|D|yaklasiyor_zirve": 1798524346
  },
  "breaks": {
-  "2026-12-21|ZECUSDT|D|-1": {
-   "level": 652.3,
-   "away": 6.515407021309214,
-   "retested": true,
-   "t": 1797833451330
-  },
   "2026-12-21|SOLUSDT|D|-1": {
    "level": 58.37,
    "away": 2.706869967449029,
