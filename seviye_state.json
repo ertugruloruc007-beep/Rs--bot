@@ -392,6 +392,30 @@
      0.04374,
      0.04125
     ]
+   },
+   "FIGHTUSDT": {
+    "D": [
+     0.021743,
+     0.018716
+    ]
+   },
+   "BANANAUSDT": {
+    "D": [
+     3.397,
+     2.185
+    ]
+   },
+   "EDENUSDT": {
+    "D": [
+     0.04939,
+     0.04363
+    ]
+   },
+   "PLAYUSDT": {
+    "D": [
+     0.008197,
+     0.007087
+    ]
    }
   }
  },
@@ -552,7 +576,8 @@
   "2026-12-29|XRPUSDT|D|retest_dip": 1798552546,
   "2026-12-29|ZECUSDT|D|kirdi_zirve": 1798553752,
   "2026-12-29|BTCUSDT|D|yaklasiyor_dip": 1798569071,
-  "2026-12-29|ETHUSDT|D|yaklasiyor_dip": 1798572672
+  "2026-12-29|ETHUSDT|D|yaklasiyor_dip": 1798572672,
+  "2026-12-29|SAMSUNGUSDT|D|yaklasiyor_dip": 1798575656
  },
  "breaks": {
   "2026-12-22|ZECUSDT|D|-1": {
@@ -1283,7 +1308,7 @@
   },
   "2026-12-29|MAGMAUSDT|D|1": {
    "level": 1.33333,
-   "away": 6.417016042540114,
+   "away": 154.85288713221786,
    "retested": false,
    "t": 1798541155324
   },
@@ -1310,6 +1335,42 @@
    "away": 0.8938547486033479,
    "retested": false,
    "t": 1798542655301
+  },
+  "2026-12-29|ANTUSDT|D|-1": {
+   "level": 152.2,
+   "away": 1.1760840998685886,
+   "retested": false,
+   "t": 1798575656174
+  },
+  "2026-12-29|XAGUSDT|D|-1": {
+   "level": 41.56,
+   "away": 0.866217516843117,
+   "retested": false,
+   "t": 1798575656174
+  },
+  "2026-12-29|MUUSDT|D|-1": {
+   "level": 714.44,
+   "away": 0.19455797547731088,
+   "retested": false,
+   "t": 1798575656174
+  },
+  "2026-12-29|CLUSDT|D|-1": {
+   "level": 79.47,
+   "away": 0.6920850635459886,
+   "retested": false,
+   "t": 1798575656174
+  },
+  "2026-12-29|SKHYUSDT|D|-1": {
+   "level": 117.93,
+   "away": 0.6614093106079887,
+   "retested": false,
+   "t": 1798575656174
+  },
+  "2026-12-29|STRKUSDT|D|1": {
+   "level": 0.05869,
+   "away": 0.7326631453399213,
+   "retested": false,
+   "t": 1798575656174
   }
  },
  "signals": [
@@ -1332,6 +1393,16 @@
    "level": 1519.27,
    "t0": 1798572672656,
    "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SAMSUNGUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 131.71,
+   "level": 131.43,
+   "t0": 1798575656174,
+   "base": "https://fapi.binance.com/fapi/v1"
   }
  ],
  "stats": {
