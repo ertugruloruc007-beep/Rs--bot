@@ -1376,28 +1376,18 @@
    "level": 2.217,
    "t0": 1798541155324,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7544,
-   "level": 0.7551,
-   "t0": 1798541455452,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 455,
-   "win": 235,
-   "sum": -21.443867710721385
+   "n": 456,
+   "win": 236,
+   "sum": -21.40410100870654
   },
   "kirdi_dip": {
-   "n": 99,
-   "win": 46,
-   "sum": -10.143979098143888
+   "n": 100,
+   "win": 47,
+   "sum": -10.104212396129045
   },
   "kirdi_zirve": {
    "n": 71,
