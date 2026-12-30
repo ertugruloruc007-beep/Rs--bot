@@ -6,13 +6,19 @@
    "d": -1,
    "entry": 0.01628,
    "t0": 1798599938946
+  },
+  {
+   "sym": "HOMEUSDT",
+   "d": -1,
+   "entry": 0.01665,
+   "t0": 1798604443501
   }
  ],
  "sent": {
   "ZECUSDT|high": 1798583134485,
   "NEARUSDT|high": 1798590334409,
   "STRKUSDT|high": 1798594846330,
-  "HOMEUSDT|high": 1798599938946
+  "HOMEUSDT|high": 1798604443501
  },
  "stats": {
   "n": 1569,
