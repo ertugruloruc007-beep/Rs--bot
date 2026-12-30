@@ -557,7 +557,8 @@
   "2026-12-30|SOLUSDT|D|kirdi_dip": 1798654554,
   "2026-12-30|XRPUSDT|D|retest_dip": 1798659960,
   "2026-12-30|BTCUSDT|D|kirdi_zirve": 1798668674,
-  "2026-12-30|ENAUSDT|D|kirdi_zirve": 1798668956
+  "2026-12-30|ENAUSDT|D|kirdi_zirve": 1798668956,
+  "2026-12-30|ENAUSDT|D|retest_zirve": 1798669887
  },
  "breaks": {
   "2026-12-23|NVDAUSDT|D|-1": {
@@ -1313,7 +1314,7 @@
   "2026-12-30|ENAUSDT|D|1": {
    "level": 0.12706,
    "away": 1.2907287895482469,
-   "retested": false,
+   "retested": true,
    "t": 1798668674554
   }
  },
@@ -1336,6 +1337,16 @@
    "entry": 0.128,
    "level": 0.12706,
    "t0": 1798668956360,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.1272,
+   "level": 0.12706,
+   "t0": 1798669887176,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
