@@ -555,7 +555,8 @@
   "2026-12-30|SOLUSDT|D|retest_zirve": 1798621547,
   "2026-12-30|ETHUSDT|D|kirdi_zirve": 1798641073,
   "2026-12-30|BTCUSDT|D|yaklasiyor_zirve": 1798642884,
-  "2026-12-30|XRPUSDT|D|yaklasiyor_dip": 1798647357
+  "2026-12-30|XRPUSDT|D|yaklasiyor_dip": 1798647357,
+  "2026-12-30|SOLUSDT|D|yaklasiyor_dip": 1798653357
  },
  "breaks": {
   "2026-12-22|BTCUSDT|D|1": {
@@ -1336,6 +1337,16 @@
    "entry": 0.748,
    "level": 0.7442,
    "t0": 1798647357474,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "SOLUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 58.93,
+   "level": 58.68,
+   "t0": 1798653357504,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
