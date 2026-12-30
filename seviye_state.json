@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-22|XRPUSDT|D|yaklasiyor_dip": 1797918054,
   "2026-12-22|SOLUSDT|D|yaklasiyor_dip": 1797918649,
   "2026-12-22|BNBUSDT|D|yaklasiyor_dip": 1797919277,
   "2026-12-22|XRPUSDT|D|retest_dip": 1797919864,
@@ -1248,7 +1247,7 @@
   },
   "2026-12-30|ZECUSDT|D|1": {
    "level": 891.9,
-   "away": 5.280861083081065,
+   "away": 5.370557237358446,
    "retested": false,
    "t": 1798607456390
   }
@@ -1286,16 +1285,6 @@
   },
   {
    "sym": "HOMEUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.01666,
-   "level": 0.01675,
-   "t0": 1798602350927,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "HOMEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1317,9 +1306,9 @@
  ],
  "stats": {
   "all": {
-   "n": 464,
-   "win": 242,
-   "sum": -19.61438984275366
+   "n": 465,
+   "win": 243,
+   "sum": -14.332276997615594
   },
   "kirdi_dip": {
    "n": 100,
@@ -1347,9 +1336,9 @@
    "sum": 14.031967836940648
   },
   "yaklasiyor_zirve": {
-   "n": 78,
-   "win": 39,
-   "sum": -16.348263321301953
+   "n": 79,
+   "win": 40,
+   "sum": -11.066150476163887
   }
  },
  "perps": {
