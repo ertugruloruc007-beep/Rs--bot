@@ -1323,16 +1323,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1590.84,
-   "level": 1587.85,
-   "t0": 1798641073078,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1355,9 +1345,9 @@
  ],
  "stats": {
   "all": {
-   "n": 475,
+   "n": 476,
    "win": 248,
-   "sum": -22.071194045142594
+   "sum": -22.98140500287562
   },
   "kirdi_dip": {
    "n": 102,
@@ -1365,9 +1355,9 @@
    "sum": -9.532606917125088
   },
   "kirdi_zirve": {
-   "n": 76,
+   "n": 77,
    "win": 37,
-   "sum": -6.660170359293927
+   "sum": -7.570381317026953
   },
   "retest_zirve": {
    "n": 64,
