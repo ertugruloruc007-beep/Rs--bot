@@ -531,12 +531,6 @@
   "2026-12-30|PENGUUSDT|D|kirdi_zirve": 1798612272
  },
  "breaks": {
-  "2026-12-22|ETHUSDT|D|-1": {
-   "level": 1458.39,
-   "away": 0.6925445182701565,
-   "retested": true,
-   "t": 1797921650533
-  },
   "2026-12-22|BTCUSDT|D|1": {
    "level": 46472.66,
    "away": 5.662856397718556,
@@ -1290,16 +1284,6 @@
  },
  "signals": [
   {
-   "sym": "HOMEUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.01692,
-   "level": 0.01675,
-   "t0": 1798605345943,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SOLUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1342,9 +1326,9 @@
  ],
  "stats": {
   "all": {
-   "n": 468,
+   "n": 469,
    "win": 244,
-   "sum": -19.15814104149868
+   "sum": -25.541119764902945
   },
   "kirdi_dip": {
    "n": 101,
@@ -1352,9 +1336,9 @@
    "sum": -9.801424121426175
   },
   "kirdi_zirve": {
-   "n": 73,
+   "n": 74,
    "win": 36,
-   "sum": -2.9535582935146802
+   "sum": -9.336537016918944
   },
   "retest_zirve": {
    "n": 63,
