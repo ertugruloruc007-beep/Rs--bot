@@ -558,7 +558,8 @@
   "2026-12-30|XRPUSDT|D|retest_dip": 1798659960,
   "2026-12-30|BTCUSDT|D|kirdi_zirve": 1798668674,
   "2026-12-30|ENAUSDT|D|kirdi_zirve": 1798668956,
-  "2026-12-30|ENAUSDT|D|retest_zirve": 1798669887
+  "2026-12-30|ENAUSDT|D|retest_zirve": 1798669887,
+  "2026-12-30|BANANAUSDT|D|retest_zirve": 1798673473
  },
  "breaks": {
   "2026-12-23|NVDAUSDT|D|-1": {
@@ -1302,7 +1303,7 @@
   "2026-12-30|BANANAUSDT|D|1": {
    "level": 4.039,
    "away": 4.704134686803674,
-   "retested": false,
+   "retested": true,
    "t": 1798666853494
   },
   "2026-12-30|BTCUSDT|D|1": {
@@ -1347,6 +1348,16 @@
    "entry": 0.1272,
    "level": 0.12706,
    "t0": 1798669887176,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BANANAUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 4.029,
+   "level": 4.039,
+   "t0": 1798673473184,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
