@@ -36,6 +36,12 @@
    "d": -1,
    "entry": 136.74,
    "t0": 1798656047269
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": -1,
+   "entry": 58.68,
+   "t0": 1798657537486
   }
  ],
  "sent": {
@@ -43,7 +49,7 @@
   "ZECUSDT|high": 1798640145564,
   "SOXLBUSDT|low": 1798645244276,
   "NVDABUSDT|low": 1798656047269,
-  "SOLUSDT|low": 1798652450347,
+  "SOLUSDT|low": 1798657537486,
   "XRPUSDT|low": 1798653044189,
   "BNBUSDT|low": 1798653665627,
   "ETHUSDT|low": 1798654545145,
