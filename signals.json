@@ -12,13 +12,26 @@
    "d": -1,
    "entry": 898.6,
    "t0": 1798607444691
+  },
+  {
+   "sym": "ETHUSDT",
+   "d": -1,
+   "entry": 1564.84,
+   "t0": 1798607741320
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.06478,
+   "t0": 1798607741320
   }
  ],
  "sent": {
   "NEARUSDT|high": 1798590334409,
-  "STRKUSDT|high": 1798594846330,
+  "STRKUSDT|high": 1798607741320,
   "HOMEUSDT|high": 1798604443501,
-  "ZECUSDT|high": 1798607444691
+  "ZECUSDT|high": 1798607444691,
+  "ETHUSDT|high": 1798607741320
  },
  "stats": {
   "n": 1570,
