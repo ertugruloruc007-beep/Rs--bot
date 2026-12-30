@@ -366,14 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-22|SOXLUSDT|D|kirdi_dip": 1797914453,
-  "2026-12-22|NVDAUSDT|D|kirdi_dip": 1797914453,
-  "2026-12-22|TQQQUSDT|D|yaklasiyor_dip": 1797914453,
-  "2026-12-22|NBISUSDT|D|kirdi_dip": 1797914453,
-  "2026-12-22|EWYUSDT|D|yaklasiyor_dip": 1797914453,
-  "2026-12-22|TSLAUSDT|D|kirdi_dip": 1797914453,
-  "2026-12-22|SQQQUSDT|D|yaklasiyor_zirve": 1797914453,
-  "2026-12-22|CRWVUSDT|D|yaklasiyor_dip": 1797914453,
   "2026-12-22|ETHUSDT|D|yaklasiyor_dip": 1797917467,
   "2026-12-22|XRPUSDT|D|kirdi_dip": 1797917467,
   "2026-12-22|XRPUSDT|D|yaklasiyor_dip": 1797918054,
@@ -529,66 +521,6 @@
   "2026-12-30|HOMEUSDT|D|kirdi_zirve": 1798605345
  },
  "breaks": {
-  "2026-12-22|SOXLUSDT|D|-1": {
-   "level": 41.17,
-   "away": 0.38863249939277067,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|NVDAUSDT|D|-1": {
-   "level": 139.07,
-   "away": 0.6399654850075404,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|SOXSUSDT|D|1": {
-   "level": 35.49,
-   "away": 0.6762468300929695,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|MUUSDT|D|-1": {
-   "level": 783.1,
-   "away": 0.17366875239433197,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|XAGUSDT|D|-1": {
-   "level": 42.0,
-   "away": 0.8571428571428558,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|NEARUSDT|D|-1": {
-   "level": 2.145,
-   "away": 0.5594405594405599,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|NBISUSDT|D|-1": {
-   "level": 98.56,
-   "away": 1.2175324675324704,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|AMDUSDT|D|-1": {
-   "level": 494.85,
-   "away": 0.7194099221986464,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|MUUUSDT|D|-1": {
-   "level": 14.33,
-   "away": 0.2791346824843051,
-   "retested": false,
-   "t": 1797914453044
-  },
-  "2026-12-22|TSLAUSDT|D|-1": {
-   "level": 391.74,
-   "away": 0.543727982845764,
-   "retested": false,
-   "t": 1797914453044
-  },
   "2026-12-22|XRPUSDT|D|-1": {
    "level": 0.7436,
    "away": 0.968262506724043,
