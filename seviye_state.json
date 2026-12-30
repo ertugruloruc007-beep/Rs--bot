@@ -1308,23 +1308,13 @@
    "level": 0.00356,
    "t0": 1798612272478,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 60.62,
-   "level": 60.47,
-   "t0": 1798621547155,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 472,
+   "n": 473,
    "win": 246,
-   "sum": -25.16533959963664
+   "sum": -25.445775099471668
   },
   "kirdi_dip": {
    "n": 101,
@@ -1337,9 +1327,9 @@
    "sum": -9.765934209321914
   },
   "retest_zirve": {
-   "n": 63,
+   "n": 64,
    "win": 28,
-   "sum": -23.612208411923067
+   "sum": -23.892643911758096
   },
   "retest_dip": {
    "n": 66,
