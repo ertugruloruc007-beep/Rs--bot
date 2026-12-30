@@ -6,18 +6,23 @@
    "d": 0,
    "entry": 59.24,
    "t0": 1798652450347
+  },
+  {
+   "sym": "XRPUSDT",
+   "d": 0,
+   "entry": 0.7437,
+   "t0": 1798653044189
   }
  ],
  "sent": {
-  "TAOUSDT|low": 1798631146217,
   "NEARUSDT|high": 1798632643219,
-  "ENAUSDT|high": 1798631146217,
   "HOMEUSDT|low": 1798634137436,
   "STRKUSDT|high": 1798639265717,
   "ZECUSDT|high": 1798640145564,
   "SOXLBUSDT|low": 1798645244276,
   "NVDABUSDT|low": 1798644938883,
-  "SOLUSDT|low": 1798652450347
+  "SOLUSDT|low": 1798652450347,
+  "XRPUSDT|low": 1798653044189
  },
  "stats": {
   "n": 1575,
