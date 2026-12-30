@@ -362,11 +362,16 @@
      2.5689,
      2.1486
     ]
+   },
+   "PENGUUSDT": {
+    "D": [
+     0.00356,
+     0.003132
+    ]
    }
   }
  },
  "sent": {
-  "2026-12-22|SOLUSDT|D|yaklasiyor_dip": 1797918649,
   "2026-12-22|BNBUSDT|D|yaklasiyor_dip": 1797919277,
   "2026-12-22|XRPUSDT|D|retest_dip": 1797919864,
   "2026-12-22|ETHUSDT|D|kirdi_dip": 1797921949,
@@ -1250,39 +1255,27 @@
    "away": 5.370557237358446,
    "retested": false,
    "t": 1798607456390
+  },
+  "2026-12-30|CLUSDT|D|-1": {
+   "level": 78.65,
+   "away": 0.48315321042595,
+   "retested": false,
+   "t": 1798609852868
+  },
+  "2026-12-30|BANKUSDT|D|-1": {
+   "level": 0.01763,
+   "away": 1.4180374361883166,
+   "retested": false,
+   "t": 1798609852868
+  },
+  "2026-12-30|DRAMUSDT|D|-1": {
+   "level": 38.71,
+   "away": 0.30999741668818764,
+   "retested": false,
+   "t": 1798609852868
   }
  },
  "signals": [
-  {
-   "sym": "SKHYNIXUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 838.87,
-   "level": 839.04,
-   "t0": 1798589145535,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "CLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 78.74,
-   "level": 78.65,
-   "t0": 1798589145535,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "MINIMAXUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 28.72,
-   "level": 28.57,
-   "t0": 1798589145535,
-   "base": "https://fapi.binance.com/fapi/v1"
-  },
   {
    "sym": "HOMEUSDT",
    "kind": "kirdi_zirve",
@@ -1306,14 +1299,14 @@
  ],
  "stats": {
   "all": {
-   "n": 465,
-   "win": 243,
-   "sum": -14.332276997615594
+   "n": 468,
+   "win": 244,
+   "sum": -19.15814104149868
   },
   "kirdi_dip": {
-   "n": 100,
-   "win": 47,
-   "sum": -10.104212396129045
+   "n": 101,
+   "win": 48,
+   "sum": -9.801424121426175
   },
   "kirdi_zirve": {
    "n": 73,
@@ -1331,9 +1324,9 @@
    "sum": 19.37188474317447
   },
   "yaklasiyor_dip": {
-   "n": 84,
+   "n": 86,
    "win": 55,
-   "sum": 14.031967836940648
+   "sum": 8.903315518354692
   },
   "yaklasiyor_zirve": {
    "n": 79,
