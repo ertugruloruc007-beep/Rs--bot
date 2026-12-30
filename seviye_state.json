@@ -552,7 +552,8 @@
   "2026-12-30|CLUSDT|D|kirdi_dip": 1798612272,
   "2026-12-30|PENGUUSDT|D|kirdi_zirve": 1798612272,
   "2026-12-30|SOLUSDT|D|kirdi_zirve": 1798620356,
-  "2026-12-30|SOLUSDT|D|retest_zirve": 1798621547
+  "2026-12-30|SOLUSDT|D|retest_zirve": 1798621547,
+  "2026-12-30|ETHUSDT|D|kirdi_zirve": 1798641073
  },
  "breaks": {
   "2026-12-22|BTCUSDT|D|1": {
@@ -1265,7 +1266,7 @@
   },
   "2026-12-30|NEARUSDT|D|1": {
    "level": 2.314,
-   "away": 7.044079515989619,
+   "away": 7.562662057044071,
    "retested": true,
    "t": 1798590051155
   },
@@ -1277,7 +1278,7 @@
   },
   "2026-12-30|ZECUSDT|D|1": {
    "level": 891.9,
-   "away": 8.666890907052368,
+   "away": 8.756587061329748,
    "retested": false,
    "t": 1798607456390
   },
@@ -1318,7 +1319,18 @@
    "t": 1798640469457
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1590.84,
+   "level": 1587.85,
+   "t0": 1798641073078,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 475,
