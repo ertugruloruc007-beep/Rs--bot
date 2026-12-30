@@ -2,16 +2,10 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NVDABUSDT",
+   "sym": "SOLUSDT",
    "d": 0,
-   "entry": 137.61,
-   "t0": 1798644938883
-  },
-  {
-   "sym": "SOXLBUSDT",
-   "d": 0,
-   "entry": 36.33,
-   "t0": 1798645244276
+   "entry": 59.24,
+   "t0": 1798652450347
   }
  ],
  "sent": {
@@ -22,7 +16,8 @@
   "STRKUSDT|high": 1798639265717,
   "ZECUSDT|high": 1798640145564,
   "SOXLBUSDT|low": 1798645244276,
-  "NVDABUSDT|low": 1798644938883
+  "NVDABUSDT|low": 1798644938883,
+  "SOLUSDT|low": 1798652450347
  },
  "stats": {
   "n": 1575,
