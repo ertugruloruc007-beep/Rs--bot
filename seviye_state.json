@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-22|SKHYUSDT|D|kirdi_dip": 1797907252,
   "2026-12-22|SOXLUSDT|D|kirdi_dip": 1797914453,
   "2026-12-22|NVDAUSDT|D|kirdi_dip": 1797914453,
   "2026-12-22|TQQQUSDT|D|yaklasiyor_dip": 1797914453,
@@ -528,24 +527,6 @@
   "2026-12-30|NEARUSDT|D|retest_zirve": 1798592744
  },
  "breaks": {
-  "2026-12-22|SKHYNIXUSDT|D|-1": {
-   "level": 898.16,
-   "away": 1.6155250734835653,
-   "retested": false,
-   "t": 1797907252810
-  },
-  "2026-12-22|SKHYUSDT|D|-1": {
-   "level": 127.77,
-   "away": 1.36182202394928,
-   "retested": false,
-   "t": 1797907252810
-  },
-  "2026-12-22|RIVERUSDT|D|-1": {
-   "level": 1.0333,
-   "away": 1.432304267879623,
-   "retested": false,
-   "t": 1797907252810
-  },
   "2026-12-22|SOXLUSDT|D|-1": {
    "level": 41.17,
    "away": 0.38863249939277067,
