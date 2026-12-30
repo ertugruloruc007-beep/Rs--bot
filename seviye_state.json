@@ -555,7 +555,8 @@
   "2026-12-30|SOLUSDT|D|yaklasiyor_dip": 1798653357,
   "2026-12-30|XRPUSDT|D|kirdi_dip": 1798653678,
   "2026-12-30|SOLUSDT|D|kirdi_dip": 1798654554,
-  "2026-12-30|XRPUSDT|D|retest_dip": 1798659960
+  "2026-12-30|XRPUSDT|D|retest_dip": 1798659960,
+  "2026-12-30|BTCUSDT|D|kirdi_zirve": 1798668674
  },
  "breaks": {
   "2026-12-23|NVDAUSDT|D|-1": {
@@ -1232,7 +1233,7 @@
   },
   "2026-12-30|NEARUSDT|D|1": {
    "level": 2.314,
-   "away": 9.766637856525495,
+   "away": 11.538461538461533,
    "retested": true,
    "t": 1798590051155
   },
@@ -1244,7 +1245,7 @@
   },
   "2026-12-30|ZECUSDT|D|1": {
    "level": 891.9,
-   "away": 8.756587061329748,
+   "away": 10.012333221213149,
    "retested": false,
    "t": 1798607456390
   },
@@ -1298,12 +1299,35 @@
   },
   "2026-12-30|BANANAUSDT|D|1": {
    "level": 4.039,
-   "away": 4.20896261450854,
+   "away": 4.704134686803674,
    "retested": false,
    "t": 1798666853494
+  },
+  "2026-12-30|BTCUSDT|D|1": {
+   "level": 49299.99,
+   "away": 0.9469170277722202,
+   "retested": false,
+   "t": 1798668674554
+  },
+  "2026-12-30|ENAUSDT|D|1": {
+   "level": 0.12706,
+   "away": 1.2907287895482469,
+   "retested": false,
+   "t": 1798668674554
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "BTCUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 49766.82,
+   "level": 49299.99,
+   "t0": 1798668674554,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 482,
