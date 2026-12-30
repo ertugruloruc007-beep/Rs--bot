@@ -24,12 +24,18 @@
    "d": 0,
    "entry": 0.1255,
    "t0": 1798631146217
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 2.465,
+   "t0": 1798632643219
   }
  ],
  "sent": {
   "TAOUSDT|low": 1798631146217,
   "SOLUSDT|high": 1798621270778,
-  "NEARUSDT|high": 1798628485325,
+  "NEARUSDT|high": 1798632643219,
   "ENAUSDT|high": 1798631146217
  },
  "stats": {
