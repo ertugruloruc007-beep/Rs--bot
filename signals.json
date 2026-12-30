@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.428,
-   "t0": 1798628485325
-  },
-  {
    "sym": "TAOUSDT",
    "d": 0,
    "entry": 156.3,
