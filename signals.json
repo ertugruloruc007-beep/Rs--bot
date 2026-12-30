@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "TAOUSDT",
-   "d": 0,
-   "entry": 156.3,
-   "t0": 1798631146217
-  },
-  {
-   "sym": "ENAUSDT",
-   "d": 0,
-   "entry": 0.1255,
-   "t0": 1798631146217
-  },
-  {
    "sym": "NEARUSDT",
    "d": 0,
    "entry": 2.465,
