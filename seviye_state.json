@@ -553,7 +553,8 @@
   "2026-12-30|PENGUUSDT|D|kirdi_zirve": 1798612272,
   "2026-12-30|SOLUSDT|D|kirdi_zirve": 1798620356,
   "2026-12-30|SOLUSDT|D|retest_zirve": 1798621547,
-  "2026-12-30|ETHUSDT|D|kirdi_zirve": 1798641073
+  "2026-12-30|ETHUSDT|D|kirdi_zirve": 1798641073,
+  "2026-12-30|BTCUSDT|D|yaklasiyor_zirve": 1798642884
  },
  "breaks": {
   "2026-12-22|BTCUSDT|D|1": {
@@ -1328,6 +1329,16 @@
    "entry": 1590.84,
    "level": 1587.85,
    "t0": 1798641073078,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 49102.0,
+   "level": 49299.99,
+   "t0": 1798642884623,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
