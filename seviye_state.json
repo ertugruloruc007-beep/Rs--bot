@@ -1282,16 +1282,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1577.23,
-   "level": 1587.85,
-   "t0": 1798610745952,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "CLUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1314,9 +1304,9 @@
  ],
  "stats": {
   "all": {
-   "n": 470,
-   "win": 245,
-   "sum": -24.877329522619508
+   "n": 471,
+   "win": 246,
+   "sum": -24.73594240723367
   },
   "kirdi_dip": {
    "n": 101,
@@ -1344,9 +1334,9 @@
    "sum": 8.903315518354692
   },
   "yaklasiyor_zirve": {
-   "n": 80,
-   "win": 41,
-   "sum": -10.402360233880453
+   "n": 81,
+   "win": 42,
+   "sum": -10.260973118494615
   }
  },
  "perps": {
