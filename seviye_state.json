@@ -1298,28 +1298,17 @@
   },
   "2026-12-30|BANANAUSDT|D|1": {
    "level": 4.039,
-   "away": 1.411240406041109,
+   "away": 1.9559296855657498,
    "retested": false,
    "t": 1798666853494
   }
  },
- "signals": [
-  {
-   "sym": "XRPUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.7446,
-   "level": 0.7442,
-   "t0": 1798659960162,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 481,
+   "n": 482,
    "win": 249,
-   "sum": -23.99978459445516
+   "sum": -24.550415805843834
   },
   "kirdi_dip": {
    "n": 104,
@@ -1337,9 +1326,9 @@
    "sum": -23.892643911758096
   },
   "retest_dip": {
-   "n": 66,
+   "n": 67,
    "win": 37,
-   "sum": 19.37188474317447
+   "sum": 18.821253531785793
   },
   "yaklasiyor_dip": {
    "n": 88,
