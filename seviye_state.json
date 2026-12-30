@@ -1282,16 +1282,6 @@
  },
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 60.26,
-   "level": 60.47,
-   "t0": 1798608669897,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1324,9 +1314,9 @@
  ],
  "stats": {
   "all": {
-   "n": 469,
-   "win": 244,
-   "sum": -25.541119764902945
+   "n": 470,
+   "win": 245,
+   "sum": -24.877329522619508
   },
   "kirdi_dip": {
    "n": 101,
@@ -1354,9 +1344,9 @@
    "sum": 8.903315518354692
   },
   "yaklasiyor_zirve": {
-   "n": 79,
-   "win": 40,
-   "sum": -11.066150476163887
+   "n": 80,
+   "win": 41,
+   "sum": -10.402360233880453
   }
  },
  "perps": {
