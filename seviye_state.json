@@ -362,6 +362,54 @@
      0.07626,
      0.05712
     ]
+   },
+   "COPPERUSDT": {
+    "D": [
+     5.571,
+     5.419
+    ]
+   },
+   "PROVEUSDT": {
+    "D": [
+     0.1018,
+     0.0932
+    ]
+   },
+   "MINAUSDT": {
+    "D": [
+     0.03681,
+     0.03443
+    ]
+   },
+   "COLLECTUSDT": {
+    "D": [
+     0.04586,
+     0.02966
+    ]
+   },
+   "INTCUSDT": {
+    "D": [
+     58.4,
+     56.31
+    ]
+   },
+   "STARUSDT": {
+    "D": [
+     0.03465,
+     0.0313
+    ]
+   },
+   "AVAXUSDT": {
+    "D": [
+     5.68,
+     5.46
+    ]
+   },
+   "DASHUSDT": {
+    "D": [
+     34.78,
+     28.78
+    ]
    }
   }
  },
@@ -529,7 +577,9 @@
   "2026-12-31|ENAUSDT|D|retest_zirve": 1798692358,
   "2026-12-31|ENAUSDT|D|kirdi_zirve": 1798695348,
   "2026-12-31|SOLUSDT|D|retest_zirve": 1798700481,
-  "2026-12-31|SOLUSDT|D|kirdi_zirve": 1798704077
+  "2026-12-31|SOLUSDT|D|kirdi_zirve": 1798704077,
+  "2026-12-31|UNIUSDT|D|kirdi_zirve": 1798714551,
+  "2026-12-31|ADAUSDT|D|kirdi_zirve": 1798714551
  },
  "breaks": {
   "2026-12-23|1000PEPEUSDT|D|-1": {
@@ -1314,19 +1364,19 @@
   },
   "2026-12-31|DOGEUSDT|D|1": {
    "level": 0.04725,
-   "away": 0.9100529100529097,
+   "away": 1.375661375661371,
    "retested": false,
    "t": 1798678258197
   },
   "2026-12-31|MSTRUSDT|D|1": {
    "level": 65.53,
-   "away": 1.0376926598504388,
+   "away": 1.9990843888295473,
    "retested": false,
    "t": 1798678258197
   },
   "2026-12-31|UNIUSDT|D|1": {
    "level": 4.97,
-   "away": 0.3420523138833068,
+   "away": 0.48289738430583545,
    "retested": false,
    "t": 1798678258197
   },
@@ -1356,12 +1406,75 @@
   },
   "2026-12-31|HOMEUSDT|D|-1": {
    "level": 0.01317,
-   "away": 1.7463933181472995,
+   "away": 21.047835990888387,
    "retested": false,
    "t": 1798679775849
+  },
+  "2026-12-31|SOXLUSDT|D|-1": {
+   "level": 34.62,
+   "away": 0.11554015020219281,
+   "retested": false,
+   "t": 1798714551455
+  },
+  "2026-12-31|XAGUSDT|D|1": {
+   "level": 41.78,
+   "away": 0.5265677357587335,
+   "retested": false,
+   "t": 1798714551455
+  },
+  "2026-12-31|MUUSDT|D|-1": {
+   "level": 695.36,
+   "away": 0.83266221813161,
+   "retested": false,
+   "t": 1798714551455
+  },
+  "2026-12-31|SOXSUSDT|D|1": {
+   "level": 40.84,
+   "away": 0.3183153770812817,
+   "retested": false,
+   "t": 1798714551455
+  },
+  "2026-12-31|PUMPUSDT|D|1": {
+   "level": 0.003599,
+   "away": 0.3056404556821263,
+   "retested": false,
+   "t": 1798714551455
+  },
+  "2026-12-31|LINKUSDT|D|1": {
+   "level": 7.655,
+   "away": 0.07838014369692148,
+   "retested": false,
+   "t": 1798714551455
+  },
+  "2026-12-31|INTCUSDT|D|-1": {
+   "level": 56.31,
+   "away": 0.21310602024507996,
+   "retested": false,
+   "t": 1798714551455
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "UNIUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 4.994,
+   "level": 4.97,
+   "t0": 1798714551455,
+   "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "ADAUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.1287,
+   "level": 0.1271,
+   "t0": 1798714551455,
+   "base": "https://fapi.binance.com/fapi/v1"
+  }
+ ],
  "stats": {
   "all": {
    "n": 497,
