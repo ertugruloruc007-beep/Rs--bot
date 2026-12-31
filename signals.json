@@ -30,6 +30,12 @@
    "d": 1,
    "entry": 0.5759,
    "t0": 1798689663089
+  },
+  {
+   "sym": "REDUSDT",
+   "d": 1,
+   "entry": 0.13496,
+   "t0": 1798690842255
   }
  ],
  "sent": {
@@ -48,7 +54,8 @@
   "BANANAUSDT|low": 1798678243020,
   "TAOUSDT|high": 1798679138759,
   "STRKUSDT|high": 1798684842852,
-  "SUIUSDT|high": 1798689663089
+  "SUIUSDT|high": 1798689663089,
+  "REDUSDT|high": 1798690842255
  },
  "stats": {
   "n": 1598,
