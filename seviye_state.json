@@ -1308,7 +1308,7 @@
   },
   "2026-12-31|STRKUSDT|D|1": {
    "level": 0.07482,
-   "away": 4.811547714514844,
+   "away": 4.918470997059614,
    "retested": false,
    "t": 1798676748405
   },
@@ -1375,16 +1375,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 1619.49,
-   "level": 1603.3,
-   "t0": 1798677073907,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ZECUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1397,9 +1387,9 @@
  ],
  "stats": {
   "all": {
-   "n": 490,
-   "win": 253,
-   "sum": -32.38837968431458
+   "n": 491,
+   "win": 254,
+   "sum": -30.715630855979743
   },
   "kirdi_dip": {
    "n": 104,
@@ -1407,9 +1397,9 @@
    "sum": -10.224801185357837
   },
   "kirdi_zirve": {
-   "n": 80,
-   "win": 40,
-   "sum": -5.232511463629564
+   "n": 81,
+   "win": 41,
+   "sum": -3.559762635294728
   },
   "retest_zirve": {
    "n": 66,
