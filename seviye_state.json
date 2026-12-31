@@ -420,7 +420,6 @@
   }
  },
  "sent": {
-  "2026-12-23|SQQQUSDT|D|yaklasiyor_dip": 1798051562,
   "2026-12-23|ENAUSDT|D|retest_zirve": 1798053656,
   "2026-12-24|XAGUSDT|D|kirdi_zirve": 1798081548,
   "2026-12-24|XRPUSDT|D|kirdi_zirve": 1798084881,
@@ -584,18 +583,6 @@
   "2026-12-31|STRKUSDT|D|retest_zirve": 1798740343
  },
  "breaks": {
-  "2026-12-23|RIVERUSDT|D|1": {
-   "level": 1.1765,
-   "away": 0.24649383765405036,
-   "retested": false,
-   "t": 1798051562734
-  },
-  "2026-12-23|ZHIPUUSDT|D|-1": {
-   "level": 60.0,
-   "away": 0.766666666666668,
-   "retested": false,
-   "t": 1798051562734
-  },
   "2026-12-24|XAGUSDT|D|1": {
    "level": 42.32,
    "away": 0.9688090737239995,
