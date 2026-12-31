@@ -12,12 +12,18 @@
    "d": 1,
    "entry": 62.33,
    "t0": 1798720840831
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 71.7,
+   "t0": 1798721139997
   }
  ],
  "sent": {
   "HOMEUSDT|low": 1798707350929,
   "SOXLBUSDT|low": 1798699837805,
-  "HYPEUSDT|high": 1798714870501,
+  "HYPEUSDT|high": 1798721139997,
   "REDUSDT|low": 1798710345075,
   "SOLUSDT|high": 1798720840831
  },
