@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 0,
-   "entry": 1008.2,
-   "t0": 1798734048380
-  },
-  {
    "sym": "STRKUSDT",
    "d": 0,
    "entry": 0.0746,
