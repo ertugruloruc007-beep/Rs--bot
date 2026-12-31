@@ -1375,16 +1375,6 @@
  },
  "signals": [
   {
-   "sym": "BANANAUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 4.029,
-   "level": 4.039,
-   "t0": 1798673473184,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "yaklasiyor_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1447,9 +1437,9 @@
  ],
  "stats": {
   "all": {
-   "n": 485,
+   "n": 486,
    "win": 252,
-   "sum": -21.333778024665833
+   "sum": -27.73735211252883
   },
   "kirdi_dip": {
    "n": 104,
@@ -1462,9 +1452,9 @@
    "sum": -6.555001397484162
   },
   "retest_zirve": {
-   "n": 65,
+   "n": 66,
    "win": 29,
-   "sum": -21.691386050122887
+   "sum": -28.094960137985883
   },
   "retest_dip": {
    "n": 67,
