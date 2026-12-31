@@ -42,11 +42,17 @@
    "d": 0,
    "entry": 0.04597,
    "t0": 1798745460128
+  },
+  {
+   "sym": "PEPEUSDT",
+   "d": 0,
+   "entry": 3.72e-06,
+   "t0": 1798749058454
   }
  ],
  "sent": {
   "SOLUSDT|high": 1798727459475,
-  "PEPEUSDT|low": 1798743675147,
+  "PEPEUSDT|low": 1798749058454,
   "BNBUSDT|low": 1798742746738,
   "DOGEUSDT|low": 1798745460128,
   "SUIUSDT|low": 1798730442253,
