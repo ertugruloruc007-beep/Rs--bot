@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "REDUSDT",
-   "d": 1,
-   "entry": 0.13496,
-   "t0": 1798690842255
-  },
-  {
    "sym": "BNBUSDT",
    "d": 1,
    "entry": 475.8,
@@ -39,7 +33,6 @@
   "ZECUSDT|high": 1798692940421,
   "HOMEUSDT|low": 1798692940421,
   "ETHUSDT|high": 1798681849354,
-  "HYPEUSDT|high": 1798676738798,
   "SOLUSDT|high": 1798677059688,
   "DOGEUSDT|high": 1798677059688,
   "XRPUSDT|high": 1798677336684,
@@ -50,8 +43,8 @@
   "REDUSDT|high": 1798690842255
  },
  "stats": {
-  "n": 1603,
+  "n": 1604,
   "win": 800,
-  "sum": 122.97682695976012
+  "sum": 108.69852227689113
  }
 }
