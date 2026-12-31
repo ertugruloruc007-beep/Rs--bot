@@ -24,6 +24,12 @@
    "d": 1,
    "entry": 34.68,
    "t0": 1798699837805
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": 1,
+   "entry": 70.19,
+   "t0": 1798701936188
   }
  ],
  "sent": {
@@ -35,7 +41,8 @@
   "STRKUSDT|high": 1798684842852,
   "SUIUSDT|high": 1798689663089,
   "REDUSDT|high": 1798690842255,
-  "SOXLBUSDT|low": 1798699837805
+  "SOXLBUSDT|low": 1798699837805,
+  "HYPEUSDT|high": 1798701936188
  },
  "stats": {
   "n": 1607,
