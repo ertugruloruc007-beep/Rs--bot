@@ -1290,7 +1290,7 @@
   },
   "2026-12-31|HYPEUSDT|D|1": {
    "level": 66.44,
-   "away": 3.5069235400361207,
+   "away": 3.5671282360024157,
    "retested": false,
    "t": 1798676152025
   },
@@ -1375,16 +1375,6 @@
  },
  "signals": [
   {
-   "sym": "BTCUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 50230.25,
-   "level": 50150.0,
-   "t0": 1798676466443,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "ETHUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1407,9 +1397,9 @@
  ],
  "stats": {
   "all": {
-   "n": 489,
-   "win": 252,
-   "sum": -33.71086961816918
+   "n": 490,
+   "win": 253,
+   "sum": -32.38837968431458
   },
   "kirdi_dip": {
    "n": 104,
@@ -1417,9 +1407,9 @@
    "sum": -10.224801185357837
   },
   "kirdi_zirve": {
-   "n": 79,
-   "win": 39,
-   "sum": -6.555001397484162
+   "n": 80,
+   "win": 40,
+   "sum": -5.232511463629564
   },
   "retest_zirve": {
    "n": 66,
