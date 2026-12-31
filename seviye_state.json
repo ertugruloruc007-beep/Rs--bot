@@ -241,7 +241,10 @@
   "2026-12-30|BTCUSDT|D|kirdi_zirve": 1798668674,
   "2026-12-30|ENAUSDT|D|kirdi_zirve": 1798668956,
   "2026-12-30|ENAUSDT|D|retest_zirve": 1798669887,
-  "2026-12-30|BANANAUSDT|D|retest_zirve": 1798673473
+  "2026-12-30|BANANAUSDT|D|retest_zirve": 1798673473,
+  "2026-12-31|BTCUSDT|D|yaklasiyor_zirve": 1798675546,
+  "2026-12-31|ETHUSDT|D|yaklasiyor_zirve": 1798675546,
+  "2026-12-31|ENAUSDT|D|yaklasiyor_zirve": 1798675546
  },
  "breaks": {
   "2026-12-23|NVDAUSDT|D|-1": {
@@ -1040,6 +1043,36 @@
    "entry": 4.029,
    "level": 4.039,
    "t0": 1798673473184,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 50008.93,
+   "level": 50150.0,
+   "t0": 1798675546267,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1597.82,
+   "level": 1603.3,
+   "t0": 1798675546267,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "yaklasiyor_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.1291,
+   "level": 0.1295,
+   "t0": 1798675546267,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
