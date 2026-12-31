@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ZECUSDT",
-   "d": 1,
-   "entry": 1058.1,
-   "t0": 1798698939123
-  },
-  {
    "sym": "SOXLBUSDT",
    "d": 1,
    "entry": 34.68,
@@ -25,15 +19,14 @@
   "BNBUSDT|high": 1798696534128,
   "ZECUSDT|high": 1798698939123,
   "HOMEUSDT|low": 1798698659147,
-  "STRKUSDT|high": 1798684842852,
   "SUIUSDT|high": 1798689663089,
   "REDUSDT|high": 1798690842255,
   "SOXLBUSDT|low": 1798699837805,
   "HYPEUSDT|high": 1798701936188
  },
  "stats": {
-  "n": 1609,
+  "n": 1610,
   "win": 802,
-  "sum": 97.45224460090479
+  "sum": 96.75287781137641
  }
 }
