@@ -60,6 +60,12 @@
    "d": 1,
    "entry": 3.746,
    "t0": 1798678243020
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 1008.0,
+   "t0": 1798678867070
   }
  ],
  "sent": {
@@ -70,7 +76,7 @@
   "BTCUSDT|high": 1798672546025,
   "BNBUSDT|high": 1798676738798,
   "ENAUSDT|high": 1798675276233,
-  "ZECUSDT|high": 1798668942586,
+  "ZECUSDT|high": 1798678867070,
   "HOMEUSDT|low": 1798670749714,
   "ETHUSDT|high": 1798676738798,
   "HYPEUSDT|high": 1798676738798,
