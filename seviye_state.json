@@ -582,7 +582,8 @@
   "2026-12-31|UNIUSDT|D|kirdi_zirve": 1798714551,
   "2026-12-31|ADAUSDT|D|kirdi_zirve": 1798714551,
   "2026-12-31|NVDAUSDT|D|kirdi_dip": 1798722353,
-  "2026-12-31|NEARUSDT|D|retest_zirve": 1798728945
+  "2026-12-31|NEARUSDT|D|retest_zirve": 1798728945,
+  "2026-12-31|NEARUSDT|D|kirdi_zirve": 1798729545
  },
  "breaks": {
   "2026-12-23|ANTUSDT|D|1": {
@@ -1505,6 +1506,16 @@
    "entry": 2.599,
    "level": 2.596,
    "t0": 1798728945795,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 2.607,
+   "level": 2.596,
+   "t0": 1798729545274,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
