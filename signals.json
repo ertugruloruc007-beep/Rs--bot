@@ -36,13 +36,19 @@
    "d": 1,
    "entry": 0.13496,
    "t0": 1798690842255
+  },
+  {
+   "sym": "BNBUSDT",
+   "d": 1,
+   "entry": 475.8,
+   "t0": 1798691457238
   }
  ],
  "sent": {
   "NEARUSDT|high": 1798685144779,
   "UNIUSDT|high": 1798677336684,
   "BTCUSDT|high": 1798672546025,
-  "BNBUSDT|high": 1798685444428,
+  "BNBUSDT|high": 1798691457238,
   "ENAUSDT|high": 1798675276233,
   "ZECUSDT|high": 1798678867070,
   "HOMEUSDT|low": 1798689337411,
