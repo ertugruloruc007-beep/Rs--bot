@@ -36,6 +36,18 @@
    "d": 1,
    "entry": 466.3,
    "t0": 1798676738798
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 1,
+   "entry": 61.05,
+   "t0": 1798677059688
+  },
+  {
+   "sym": "DOGEUSDT",
+   "d": 1,
+   "entry": 0.04754,
+   "t0": 1798677059688
   }
  ],
  "sent": {
@@ -50,7 +62,9 @@
   "ZECUSDT|high": 1798668942586,
   "HOMEUSDT|low": 1798670749714,
   "ETHUSDT|high": 1798676738798,
-  "HYPEUSDT|high": 1798676738798
+  "HYPEUSDT|high": 1798676738798,
+  "SOLUSDT|high": 1798677059688,
+  "DOGEUSDT|high": 1798677059688
  },
  "stats": {
   "n": 1583,

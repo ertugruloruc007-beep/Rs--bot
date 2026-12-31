@@ -245,7 +245,8 @@
   "2026-12-31|BTCUSDT|D|yaklasiyor_zirve": 1798675546,
   "2026-12-31|ETHUSDT|D|yaklasiyor_zirve": 1798675546,
   "2026-12-31|ENAUSDT|D|yaklasiyor_zirve": 1798675546,
-  "2026-12-31|BTCUSDT|D|kirdi_zirve": 1798676466
+  "2026-12-31|BTCUSDT|D|kirdi_zirve": 1798676466,
+  "2026-12-31|ETHUSDT|D|kirdi_zirve": 1798677073
  },
  "breaks": {
   "2026-12-23|NVDAUSDT|D|-1": {
@@ -1006,27 +1007,39 @@
   },
   "2026-12-31|HYPEUSDT|D|1": {
    "level": 66.44,
-   "away": 0.632149307645999,
+   "away": 0.812763395544862,
    "retested": false,
    "t": 1798676152025
   },
   "2026-12-31|BTCUSDT|D|1": {
    "level": 50150.0,
-   "away": 0.854675972083754,
+   "away": 1.1939980059820556,
    "retested": false,
    "t": 1798676466443
   },
   "2026-12-31|ETHUSDT|D|1": {
    "level": 1603.3,
-   "away": 0.38233643111084076,
+   "away": 1.009792303374294,
    "retested": false,
    "t": 1798676748405
   },
   "2026-12-31|STRKUSDT|D|1": {
    "level": 0.07482,
-   "away": 0.7484629778134254,
+   "away": 2.27211975407646,
    "retested": false,
    "t": 1798676748405
+  },
+  "2026-12-31|SOLUSDT|D|1": {
+   "level": 60.92,
+   "away": 0.18056467498358408,
+   "retested": false,
+   "t": 1798677073907
+  },
+  "2026-12-31|ENAUSDT|D|1": {
+   "level": 0.1295,
+   "away": 0.7722007722007729,
+   "retested": false,
+   "t": 1798677073907
   }
  },
  "signals": [
@@ -1088,6 +1101,16 @@
    "entry": 50230.25,
    "level": 50150.0,
    "t0": 1798676466443,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 1619.49,
+   "level": 1603.3,
+   "t0": 1798677073907,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
