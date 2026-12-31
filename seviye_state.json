@@ -526,7 +526,8 @@
   "2026-12-31|ETHUSDT|D|kirdi_zirve": 1798677073,
   "2026-12-31|ZECUSDT|D|kirdi_zirve": 1798679151,
   "2026-12-31|ZECUSDT|D|retest_zirve": 1798689948,
-  "2026-12-31|ENAUSDT|D|retest_zirve": 1798692358
+  "2026-12-31|ENAUSDT|D|retest_zirve": 1798692358,
+  "2026-12-31|ENAUSDT|D|kirdi_zirve": 1798695348
  },
  "breaks": {
   "2026-12-23|1000PEPEUSDT|D|-1": {
@@ -1275,7 +1276,7 @@
   },
   "2026-12-31|HYPEUSDT|D|1": {
    "level": 66.44,
-   "away": 5.47862733293197,
+   "away": 5.764599638771822,
    "retested": false,
    "t": 1798676152025
   },
@@ -1377,6 +1378,16 @@
    "entry": 0.1298,
    "level": 0.1295,
    "t0": 1798692358255,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ENAUSDT",
+   "kind": "kirdi_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.1296,
+   "level": 0.1295,
+   "t0": 1798695348646,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
