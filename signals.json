@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04597,
-   "t0": 1798745460128
-  },
-  {
    "sym": "PEPEUSDT",
    "d": 0,
    "entry": 3.72e-06,
