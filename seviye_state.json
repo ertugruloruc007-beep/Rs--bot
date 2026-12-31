@@ -1362,16 +1362,6 @@
  },
  "signals": [
   {
-   "sym": "ENAUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.1296,
-   "level": 0.1295,
-   "t0": 1798695348646,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "SOLUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1384,9 +1374,9 @@
  ],
  "stats": {
   "all": {
-   "n": 494,
+   "n": 495,
    "win": 255,
-   "sum": -27.60117996618578
+   "sum": -28.912908361247496
   },
   "kirdi_dip": {
    "n": 104,
@@ -1394,9 +1384,9 @@
    "sum": -10.224801185357837
   },
   "kirdi_zirve": {
-   "n": 82,
+   "n": 83,
    "win": 41,
-   "sum": -3.8404362519747663
+   "sum": -5.152164647036484
   },
   "retest_zirve": {
    "n": 68,
