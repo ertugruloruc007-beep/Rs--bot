@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "BNBUSDT",
-   "d": 1,
-   "entry": 475.8,
-   "t0": 1798691457238
-  },
-  {
    "sym": "ZECUSDT",
    "d": 1,
    "entry": 1037.4,
@@ -30,18 +24,20 @@
    "d": 1,
    "entry": 0.01207,
    "t0": 1798698659147
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": 1,
+   "entry": 1058.1,
+   "t0": 1798698939123
   }
  ],
  "sent": {
   "NEARUSDT|high": 1798685144779,
-  "UNIUSDT|high": 1798677336684,
   "BNBUSDT|high": 1798696534128,
-  "ZECUSDT|high": 1798692940421,
+  "ZECUSDT|high": 1798698939123,
   "HOMEUSDT|low": 1798698659147,
   "ETHUSDT|high": 1798681849354,
-  "SOLUSDT|high": 1798677059688,
-  "DOGEUSDT|high": 1798677059688,
-  "XRPUSDT|high": 1798677336684,
   "BANANAUSDT|low": 1798678243020,
   "TAOUSDT|high": 1798679138759,
   "STRKUSDT|high": 1798684842852,
@@ -49,8 +45,8 @@
   "REDUSDT|high": 1798690842255
  },
  "stats": {
-  "n": 1604,
-  "win": 800,
-  "sum": 108.69852227689113
+  "n": 1605,
+  "win": 801,
+  "sum": 108.7195395110231
  }
 }
