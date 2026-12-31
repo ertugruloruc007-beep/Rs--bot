@@ -366,11 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-23|SOXLUSDT|D|yaklasiyor_dip": 1797996953,
-  "2026-12-23|BTWUSDT|D|yaklasiyor_dip": 1797996953,
-  "2026-12-23|TQQQUSDT|D|yaklasiyor_dip": 1797996953,
-  "2026-12-23|INTCUSDT|D|yaklasiyor_dip": 1797996953,
-  "2026-12-23|AMDUSDT|D|yaklasiyor_dip": 1797996953,
   "2026-12-23|BZUSDT|D|yaklasiyor_dip": 1798026949,
   "2026-12-23|CLUSDT|D|yaklasiyor_dip": 1798026949,
   "2026-12-23|SOXSUSDT|D|kirdi_zirve": 1798033859,
@@ -532,18 +527,6 @@
   "2026-12-31|ZECUSDT|D|kirdi_zirve": 1798679151
  },
  "breaks": {
-  "2026-12-23|NVDAUSDT|D|-1": {
-   "level": 133.58,
-   "away": 0.3368767779607853,
-   "retested": false,
-   "t": 1797996953295
-  },
-  "2026-12-23|SOXSUSDT|D|1": {
-   "level": 39.6,
-   "away": 1.0606060606060648,
-   "retested": false,
-   "t": 1797996953295
-  },
   "2026-12-23|1000PEPEUSDT|D|-1": {
    "level": 0.0038451,
    "away": 0.14043848014355992,
@@ -1290,7 +1273,7 @@
   },
   "2026-12-31|HYPEUSDT|D|1": {
    "level": 66.44,
-   "away": 4.13907284768212,
+   "away": 4.33473810957254,
    "retested": false,
    "t": 1798676152025
   },
