@@ -524,7 +524,8 @@
   "2026-12-31|ENAUSDT|D|yaklasiyor_zirve": 1798675546,
   "2026-12-31|BTCUSDT|D|kirdi_zirve": 1798676466,
   "2026-12-31|ETHUSDT|D|kirdi_zirve": 1798677073,
-  "2026-12-31|ZECUSDT|D|kirdi_zirve": 1798679151
+  "2026-12-31|ZECUSDT|D|kirdi_zirve": 1798679151,
+  "2026-12-31|ZECUSDT|D|retest_zirve": 1798689948
  },
  "breaks": {
   "2026-12-23|1000PEPEUSDT|D|-1": {
@@ -1291,7 +1292,7 @@
   },
   "2026-12-31|STRKUSDT|D|1": {
    "level": 0.07482,
-   "away": 10.518577920342159,
+   "away": 12.844159315691003,
    "retested": false,
    "t": 1798676748405
   },
@@ -1340,7 +1341,7 @@
   "2026-12-31|ZECUSDT|D|1": {
    "level": 993.5,
    "away": 1.2581781580271767,
-   "retested": false,
+   "retested": true,
    "t": 1798678877090
   },
   "2026-12-31|NEARUSDT|D|1": {
@@ -1356,7 +1357,18 @@
    "t": 1798679775849
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 995.4,
+   "level": 993.5,
+   "t0": 1798689948074,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 492,
