@@ -54,6 +54,12 @@
    "d": 1,
    "entry": 4.988,
    "t0": 1798677336684
+  },
+  {
+   "sym": "BANANAUSDT",
+   "d": 1,
+   "entry": 3.746,
+   "t0": 1798678243020
   }
  ],
  "sent": {
@@ -70,7 +76,8 @@
   "HYPEUSDT|high": 1798676738798,
   "SOLUSDT|high": 1798677059688,
   "DOGEUSDT|high": 1798677059688,
-  "XRPUSDT|high": 1798677336684
+  "XRPUSDT|high": 1798677336684,
+  "BANANAUSDT|low": 1798678243020
  },
  "stats": {
   "n": 1583,
