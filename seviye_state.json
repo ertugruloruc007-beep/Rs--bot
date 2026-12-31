@@ -581,7 +581,8 @@
   "2026-12-31|SOLUSDT|D|kirdi_zirve": 1798704077,
   "2026-12-31|UNIUSDT|D|kirdi_zirve": 1798714551,
   "2026-12-31|ADAUSDT|D|kirdi_zirve": 1798714551,
-  "2026-12-31|NVDAUSDT|D|kirdi_dip": 1798722353
+  "2026-12-31|NVDAUSDT|D|kirdi_dip": 1798722353,
+  "2026-12-31|NEARUSDT|D|retest_zirve": 1798728945
  },
  "breaks": {
   "2026-12-23|ANTUSDT|D|1": {
@@ -1397,7 +1398,7 @@
   "2026-12-31|NEARUSDT|D|1": {
    "level": 2.596,
    "away": 3.92912172573189,
-   "retested": false,
+   "retested": true,
    "t": 1798679459849
   },
   "2026-12-31|HOMEUSDT|D|-1": {
@@ -1495,6 +1496,16 @@
    "level": 135.47,
    "t0": 1798722353394,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "NEARUSDT",
+   "kind": "retest_zirve",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 2.599,
+   "level": 2.596,
+   "t0": 1798728945795,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
