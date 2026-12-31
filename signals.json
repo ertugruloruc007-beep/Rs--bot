@@ -42,10 +42,16 @@
    "d": 1,
    "entry": 0.0793,
    "t0": 1798684842852
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 1,
+   "entry": 2.649,
+   "t0": 1798685144779
   }
  ],
  "sent": {
-  "NEARUSDT|high": 1798679447616,
+  "NEARUSDT|high": 1798685144779,
   "UNIUSDT|high": 1798677336684,
   "BTCUSDT|high": 1798672546025,
   "BNBUSDT|high": 1798676738798,
