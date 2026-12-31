@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": 0,
-   "entry": 1606.28,
-   "t0": 1798732864288
-  },
-  {
    "sym": "ZECUSDT",
    "d": 0,
    "entry": 1008.2,
