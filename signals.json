@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "DOGEUSDT",
-   "d": 0,
-   "entry": 0.04609,
-   "t0": 1798741856598
-  },
-  {
-   "sym": "ADAUSDT",
-   "d": 0,
-   "entry": 0.1239,
-   "t0": 1798741856598
-  },
-  {
    "sym": "BNBUSDT",
    "d": 0,
    "entry": 461.4,
@@ -51,7 +39,6 @@
   }
  ],
  "sent": {
-  "SOLUSDT|high": 1798727459475,
   "PEPEUSDT|low": 1798749058454,
   "BNBUSDT|low": 1798742746738,
   "DOGEUSDT|low": 1798745460128,
