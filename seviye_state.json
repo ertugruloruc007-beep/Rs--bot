@@ -420,9 +420,6 @@
   }
  },
  "sent": {
-  "2026-12-23|SOXSUSDT|D|kirdi_zirve": 1798033859,
-  "2026-12-23|XAGUSDT|D|yaklasiyor_dip": 1798033859,
-  "2026-12-23|1000PEPEUSDT|D|kirdi_dip": 1798033859,
   "2026-12-23|ANTUSDT|D|kirdi_zirve": 1798042258,
   "2026-12-23|HOMEUSDT|D|yaklasiyor_zirve": 1798042258,
   "2026-12-23|ENAUSDT|D|yaklasiyor_zirve": 1798048254,
@@ -587,12 +584,6 @@
   "2026-12-31|NVDAUSDT|D|kirdi_dip": 1798722353
  },
  "breaks": {
-  "2026-12-23|1000PEPEUSDT|D|-1": {
-   "level": 0.0038451,
-   "away": 0.14043848014355992,
-   "retested": false,
-   "t": 1798033859212
-  },
   "2026-12-23|ANTUSDT|D|1": {
    "level": 148.04,
    "away": 2.4587949202918233,
