@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "XRPUSDT",
-   "d": 0,
-   "entry": 0.7356,
-   "t0": 1798744542110
-  },
-  {
    "sym": "DOGEUSDT",
    "d": 0,
    "entry": 0.04597,
@@ -30,7 +24,6 @@
   "PEPEUSDT|low": 1798749058454,
   "BNBUSDT|low": 1798742746738,
   "DOGEUSDT|low": 1798749941451,
-  "SUIUSDT|low": 1798730442253,
   "NEARUSDT|low": 1798736139089,
   "ENAUSDT|low": 1798731647758,
   "UNIUSDT|low": 1798731647758,
