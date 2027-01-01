@@ -1,10 +1,18 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "BANANAUSDT",
+   "d": -1,
+   "entry": 5.23,
+   "t0": 1798833931149
+  }
+ ],
  "sent": {
   "HYPEUSDT|high": 1798823738239,
   "BTCUSDT|low": 1798814131779,
-  "ZECUSDT|high": 1798825247792
+  "ZECUSDT|high": 1798825247792,
+  "BANANAUSDT|high": 1798833931149
  },
  "stats": {
   "n": 1646,
