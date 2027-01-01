@@ -1384,16 +1384,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "NEARUSDT",
-   "kind": "yaklasiyor_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.694,
-   "level": 2.701,
-   "t0": 1798801274433,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "HYPEUSDT",
    "kind": "kirdi_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1416,9 +1406,9 @@
  ],
  "stats": {
   "all": {
-   "n": 505,
+   "n": 506,
    "win": 258,
-   "sum": -35.96079597054312
+   "sum": -35.9979154954132
   },
   "kirdi_dip": {
    "n": 104,
@@ -1446,9 +1436,9 @@
    "sum": 8.501288406736183
   },
   "yaklasiyor_zirve": {
-   "n": 86,
+   "n": 87,
    "win": 43,
-   "sum": -16.065149902900828
+   "sum": -16.102269427770917
   }
  },
  "perps": {
