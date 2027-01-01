@@ -1334,18 +1334,7 @@
    "t": 1798814139498
   }
  },
- "signals": [
-  {
-   "sym": "ANTUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 142.98,
-   "level": 142.08,
-   "t0": 1798793449726,
-   "base": "https://fapi.binance.com/fapi/v1"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
    "n": 511,
