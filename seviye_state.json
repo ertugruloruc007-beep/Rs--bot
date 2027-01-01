@@ -1347,26 +1347,6 @@
   },
   {
    "sym": "BTCUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 48794.47,
-   "level": 48874.01,
-   "t0": 1798814139498,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "HYPEUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 71.89,
-   "level": 71.88,
-   "t0": 1798814139498,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BTCUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
    "d": 1,
@@ -1378,14 +1358,14 @@
  ],
  "stats": {
   "all": {
-   "n": 508,
-   "win": 259,
-   "sum": -36.47709755996113
+   "n": 510,
+   "win": 260,
+   "sum": -36.48635425963682
   },
   "kirdi_dip": {
-   "n": 104,
+   "n": 105,
    "win": 49,
-   "sum": -10.224801185357837
+   "sum": -11.013025752608998
   },
   "kirdi_zirve": {
    "n": 88,
@@ -1393,9 +1373,9 @@
    "sum": -7.385627472599522
   },
   "retest_zirve": {
-   "n": 73,
-   "win": 30,
-   "sum": -30.08694141275481
+   "n": 74,
+   "win": 31,
+   "sum": -29.307973545179337
   },
   "retest_dip": {
    "n": 67,
