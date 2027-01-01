@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": 0,
-   "entry": 1610.06,
-   "t0": 1798796454827
-  },
-  {
    "sym": "SOLUSDT",
    "d": 0,
    "entry": 60.75,
