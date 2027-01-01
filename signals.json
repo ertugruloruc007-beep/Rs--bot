@@ -18,16 +18,29 @@
    "d": 0,
    "entry": 1610.06,
    "t0": 1798796454827
+  },
+  {
+   "sym": "SOLUSDT",
+   "d": 0,
+   "entry": 60.75,
+   "t0": 1798797058588
+  },
+  {
+   "sym": "NEARUSDT",
+   "d": 0,
+   "entry": 2.624,
+   "t0": 1798797058588
   }
  ],
  "sent": {
   "NVDABUSDT|high": 1798782343102,
   "ENAUSDT|low": 1798782637962,
-  "NEARUSDT|high": 1798784158156,
+  "NEARUSDT|high": 1798797058588,
   "WLDUSDT|high": 1798786241786,
   "ENAUSDT|high": 1798794638176,
   "XRPUSDT|high": 1798795855795,
-  "ETHUSDT|high": 1798796454827
+  "ETHUSDT|high": 1798796454827,
+  "SOLUSDT|high": 1798797058588
  },
  "stats": {
   "n": 1633,
