@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470,
   "2026-12-24|ZECUSDT|D|retest_zirve": 1798134945,
   "2026-12-24|NEARUSDT|D|retest_zirve": 1798135563,
   "2026-12-24|ETHUSDT|D|retest_zirve": 1798146077,
@@ -518,12 +517,6 @@
   "2027-01-01|NEARUSDT|D|kirdi_zirve": 1798824662
  },
  "breaks": {
-  "2026-12-24|ZECUSDT|D|1": {
-   "level": 784.5,
-   "away": 4.550669216061191,
-   "retested": true,
-   "t": 1798133742354
-  },
   "2026-12-24|ANTUSDT|D|1": {
    "level": 156.5,
    "away": 0.43450479233227274,
