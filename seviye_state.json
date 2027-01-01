@@ -1291,7 +1291,7 @@
   },
   "2027-01-01|ETHUSDT|D|-1": {
    "level": 1577.42,
-   "away": 1.5861343205994587,
+   "away": 1.6064206108709251,
    "retested": true,
    "t": 1798838446934
   },
@@ -1309,36 +1309,6 @@
   }
  },
  "signals": [
-  {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1570.69,
-   "level": 1577.42,
-   "t0": 1798838446934,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "SOLUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 59.35,
-   "level": 59.05,
-   "t0": 1798838446934,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
-   "sym": "BNBUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 454.6,
-   "level": 459.0,
-   "t0": 1798838446934,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "ETHUSDT",
    "kind": "retest_dip",
@@ -1382,14 +1352,14 @@
  ],
  "stats": {
   "all": {
-   "n": 513,
-   "win": 261,
-   "sum": -41.05352162136627
+   "n": 516,
+   "win": 263,
+   "sum": -39.957357389545884
   },
   "kirdi_dip": {
-   "n": 105,
-   "win": 49,
-   "sum": -11.013025752608998
+   "n": 107,
+   "win": 51,
+   "sum": -8.703719145051462
   },
   "kirdi_zirve": {
    "n": 89,
@@ -1407,9 +1377,9 @@
    "sum": 18.821253531785793
   },
   "yaklasiyor_dip": {
-   "n": 91,
+   "n": 92,
    "win": 57,
-   "sum": 6.417685690733542
+   "sum": 5.204543314996389
   },
   "yaklasiyor_zirve": {
    "n": 87,
