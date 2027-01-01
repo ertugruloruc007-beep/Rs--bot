@@ -2,18 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "SOLUSDT",
-   "d": 0,
-   "entry": 60.75,
-   "t0": 1798797058588
-  },
-  {
-   "sym": "NEARUSDT",
-   "d": 0,
-   "entry": 2.624,
-   "t0": 1798797058588
-  },
-  {
    "sym": "HYPEUSDT",
    "d": -1,
    "entry": 71.2,
@@ -42,6 +30,12 @@
    "d": 1,
    "entry": 2.688,
    "t0": 1798803355302
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": 1,
+   "entry": 0.08381,
+   "t0": 1798804532280
   }
  ],
  "sent": {
@@ -51,7 +45,8 @@
   "XRPUSDT|high": 1798803355302,
   "ETHUSDT|high": 1798800358449,
   "SOLUSDT|high": 1798800930685,
-  "HYPEUSDT|high": 1798798237309
+  "HYPEUSDT|high": 1798798237309,
+  "STRKUSDT|high": 1798804532280
  },
  "stats": {
   "n": 1633,
