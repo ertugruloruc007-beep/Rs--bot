@@ -517,7 +517,8 @@
   "2027-01-01|HYPEUSDT|D|kirdi_zirve": 1798802149,
   "2027-01-01|NEARUSDT|D|retest_zirve": 1798807568,
   "2027-01-01|BTCUSDT|D|kirdi_dip": 1798814139,
-  "2027-01-01|HYPEUSDT|D|retest_zirve": 1798814139
+  "2027-01-01|HYPEUSDT|D|retest_zirve": 1798814139,
+  "2027-01-01|BTCUSDT|D|yaklasiyor_dip": 1798814746
  },
  "breaks": {
   "2026-12-24|NEARUSDT|D|1": {
@@ -1418,6 +1419,16 @@
    "entry": 71.89,
    "level": 71.88,
    "t0": 1798814139498,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 48953.16,
+   "level": 48874.01,
+   "t0": 1798814746883,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
