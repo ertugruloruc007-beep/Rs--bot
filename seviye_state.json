@@ -514,7 +514,8 @@
   "2027-01-01|BNBUSDT|D|yaklasiyor_dip": 1798838148,
   "2027-01-01|ETHUSDT|D|kirdi_dip": 1798838446,
   "2027-01-01|SOLUSDT|D|yaklasiyor_dip": 1798838446,
-  "2027-01-01|BNBUSDT|D|kirdi_dip": 1798838446
+  "2027-01-01|BNBUSDT|D|kirdi_dip": 1798838446,
+  "2027-01-01|ETHUSDT|D|retest_dip": 1798839338
  },
  "breaks": {
   "2026-12-25|DIAUSDT|D|-1": {
@@ -1288,7 +1289,7 @@
   "2027-01-01|ETHUSDT|D|-1": {
    "level": 1577.42,
    "away": 0.6238034258472789,
-   "retested": false,
+   "retested": true,
    "t": 1798838446934
   }
  },
@@ -1331,6 +1332,16 @@
    "entry": 454.6,
    "level": 459.0,
    "t0": 1798838446934,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1575.16,
+   "level": 1577.42,
+   "t0": 1798839338098,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
