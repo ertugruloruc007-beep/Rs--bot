@@ -1344,23 +1344,13 @@
    "level": 142.08,
    "t0": 1798793449726,
    "base": "https://fapi.binance.com/fapi/v1"
-  },
-  {
-   "sym": "BTCUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 48953.16,
-   "level": 48874.01,
-   "t0": 1798814746883,
-   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
   "all": {
-   "n": 510,
-   "win": 260,
-   "sum": -36.48635425963682
+   "n": 511,
+   "win": 261,
+   "sum": -36.30761196802581
   },
   "kirdi_dip": {
    "n": 105,
@@ -1383,9 +1373,9 @@
    "sum": 18.821253531785793
   },
   "yaklasiyor_dip": {
-   "n": 89,
-   "win": 56,
-   "sum": 8.501288406736183
+   "n": 90,
+   "win": 57,
+   "sum": 8.680030698347196
   },
   "yaklasiyor_zirve": {
    "n": 87,
