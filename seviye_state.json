@@ -1360,7 +1360,7 @@
   },
   "2027-01-01|HYPEUSDT|D|1": {
    "level": 71.88,
-   "away": 0.8764607679465911,
+   "away": 0.9181969949916678,
    "retested": false,
    "t": 1798801867386
   },
@@ -1383,16 +1383,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "HYPEUSDT",
-   "kind": "kirdi_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 72.0,
-   "level": 71.88,
-   "t0": 1798802149916,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "retest_zirve",
    "nm": "d\u00fcn\u00fcn",
@@ -1405,9 +1395,9 @@
  ],
  "stats": {
   "all": {
-   "n": 506,
-   "win": 258,
-   "sum": -35.9979154954132
+   "n": 507,
+   "win": 259,
+   "sum": -35.44235993985765
   },
   "kirdi_dip": {
    "n": 104,
@@ -1415,9 +1405,9 @@
    "sum": -10.224801185357837
   },
   "kirdi_zirve": {
-   "n": 87,
-   "win": 43,
-   "sum": -7.941183028155075
+   "n": 88,
+   "win": 44,
+   "sum": -7.385627472599522
   },
   "retest_zirve": {
    "n": 72,

@@ -36,6 +36,12 @@
    "d": -1,
    "entry": 0.1289,
    "t0": 1798809041702
+  },
+  {
+   "sym": "HYPEUSDT",
+   "d": -1,
+   "entry": 72.55,
+   "t0": 1798809650197
   }
  ],
  "sent": {
@@ -44,7 +50,7 @@
   "XRPUSDT|high": 1798803355302,
   "ETHUSDT|high": 1798800358449,
   "SOLUSDT|high": 1798800930685,
-  "HYPEUSDT|high": 1798805760362,
+  "HYPEUSDT|high": 1798809650197,
   "STRKUSDT|high": 1798804532280
  },
  "stats": {
