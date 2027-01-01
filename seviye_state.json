@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-24|BTCUSDT|D|kirdi_zirve": 1798123551,
   "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151,
   "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485,
   "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260,
@@ -1392,16 +1391,6 @@
    "base": "https://fapi.binance.com/fapi/v1"
   },
   {
-   "sym": "NEARUSDT",
-   "kind": "retest_zirve",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 2.706,
-   "level": 2.701,
-   "t0": 1798807568214,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "BTCUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1434,9 +1423,9 @@
  ],
  "stats": {
   "all": {
-   "n": 507,
+   "n": 508,
    "win": 259,
-   "sum": -35.44235993985765
+   "sum": -36.47709755996113
   },
   "kirdi_dip": {
    "n": 104,
@@ -1449,9 +1438,9 @@
    "sum": -7.385627472599522
   },
   "retest_zirve": {
-   "n": 72,
+   "n": 73,
    "win": 30,
-   "sum": -29.052203792651333
+   "sum": -30.08694141275481
   },
   "retest_dip": {
    "n": 67,
