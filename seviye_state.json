@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260,
   "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470,
   "2026-12-24|ZECUSDT|D|retest_zirve": 1798134945,
   "2026-12-24|NEARUSDT|D|retest_zirve": 1798135563,
@@ -518,42 +517,6 @@
   "2027-01-01|BTCUSDT|D|yaklasiyor_dip": 1798814746
  },
  "breaks": {
-  "2026-12-24|NVDAUSDT|D|1": {
-   "level": 141.69,
-   "away": 0.9668995694826767,
-   "retested": false,
-   "t": 1798129260215
-  },
-  "2026-12-24|SAMSUNGUSDT|D|1": {
-   "level": 139.19,
-   "away": 0.18679502837846892,
-   "retested": false,
-   "t": 1798129260215
-  },
-  "2026-12-24|TQQQUSDT|D|1": {
-   "level": 54.42,
-   "away": 1.2311650128629212,
-   "retested": false,
-   "t": 1798129260215
-  },
-  "2026-12-24|UNIUSDT|D|1": {
-   "level": 4.44,
-   "away": 0.7207207207207214,
-   "retested": false,
-   "t": 1798129260215
-  },
-  "2026-12-24|CRCLUSDT|D|1": {
-   "level": 47.76,
-   "away": 0.7956448911222834,
-   "retested": false,
-   "t": 1798129260215
-  },
-  "2026-12-24|ONDOUSDT|D|1": {
-   "level": 0.1652,
-   "away": 1.2711864406779605,
-   "retested": false,
-   "t": 1798129260215
-  },
   "2026-12-24|SNDKUSDT|D|1": {
    "level": 88.05,
    "away": 1.4764338444065839,
