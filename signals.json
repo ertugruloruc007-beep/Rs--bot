@@ -1,9 +1,17 @@
 {
  "version": 2,
- "signals": [],
+ "signals": [
+  {
+   "sym": "ZECUSDT",
+   "d": 0,
+   "entry": 986.5,
+   "t0": 1798766443545
+  }
+ ],
  "sent": {
   "PEPEUSDT|low": 1798749058454,
-  "DOGEUSDT|low": 1798749941451
+  "DOGEUSDT|low": 1798749941451,
+  "ZECUSDT|low": 1798766443545
  },
  "stats": {
   "n": 1633,
