@@ -366,7 +366,6 @@
   }
  },
  "sent": {
-  "2026-12-24|NEARUSDT|D|kirdi_zirve": 1798124151,
   "2026-12-24|SOLUSDT|D|kirdi_zirve": 1798124485,
   "2026-12-24|EWYUSDT|D|yaklasiyor_zirve": 1798129260,
   "2026-12-24|ZECUSDT|D|yaklasiyor_zirve": 1798133470,
@@ -520,12 +519,6 @@
   "2027-01-01|BTCUSDT|D|yaklasiyor_dip": 1798814746
  },
  "breaks": {
-  "2026-12-24|NEARUSDT|D|1": {
-   "level": 2.244,
-   "away": 1.4260249554367015,
-   "retested": true,
-   "t": 1798124151612
-  },
   "2026-12-24|NVDAUSDT|D|1": {
    "level": 141.69,
    "away": 0.9668995694826767,
