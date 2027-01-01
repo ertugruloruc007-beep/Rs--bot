@@ -2,12 +2,6 @@
  "version": 2,
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "d": -1,
-   "entry": 1616.25,
-   "t0": 1798800358449
-  },
-  {
    "sym": "SOLUSDT",
    "d": -1,
    "entry": 60.85,
@@ -40,7 +34,6 @@
  ],
  "sent": {
   "NEARUSDT|high": 1798803355302,
-  "WLDUSDT|high": 1798786241786,
   "ENAUSDT|high": 1798794638176,
   "XRPUSDT|high": 1798803355302,
   "ETHUSDT|high": 1798800358449,
@@ -49,8 +42,8 @@
   "STRKUSDT|high": 1798804532280
  },
  "stats": {
-  "n": 1634,
+  "n": 1635,
   "win": 806,
-  "sum": 60.82809272348867
+  "sum": 60.75570293230538
  }
 }
