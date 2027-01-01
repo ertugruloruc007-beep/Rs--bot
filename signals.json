@@ -12,17 +12,22 @@
    "d": -1,
    "entry": 73.8,
    "t0": 1798823738239
+  },
+  {
+   "sym": "ZECUSDT",
+   "d": -1,
+   "entry": 1047.4,
+   "t0": 1798825247792
   }
  ],
  "sent": {
   "NEARUSDT|high": 1798808489923,
   "ENAUSDT|high": 1798809041702,
-  "XRPUSDT|high": 1798803355302,
   "ETHUSDT|high": 1798810256413,
   "HYPEUSDT|high": 1798823738239,
   "STRKUSDT|high": 1798804532280,
   "BTCUSDT|low": 1798814131779,
-  "ZECUSDT|high": 1798820744679
+  "ZECUSDT|high": 1798825247792
  },
  "stats": {
   "n": 1643,
