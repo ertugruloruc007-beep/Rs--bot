@@ -525,7 +525,8 @@
   "2027-01-02|SOLUSDT|D|yaklasiyor_dip": 1798848072,
   "2027-01-02|BNBUSDT|D|yaklasiyor_dip": 1798848072,
   "2027-01-02|STRKUSDT|D|yaklasiyor_dip": 1798848341,
-  "2027-01-02|XRPUSDT|D|yaklasiyor_dip": 1798848665
+  "2027-01-02|XRPUSDT|D|yaklasiyor_dip": 1798848665,
+  "2027-01-02|BTCUSDT|D|retest_dip": 1798853743
  },
  "breaks": {
   "2026-12-25|ZECUSDT|D|1": {
@@ -1323,7 +1324,7 @@
   "2027-01-02|BTCUSDT|D|-1": {
    "level": 47021.51,
    "away": 1.1605752346107157,
-   "retested": false,
+   "retested": true,
    "t": 1798848969851
   },
   "2027-01-02|STRKUSDT|D|-1": {
@@ -1510,6 +1511,16 @@
    "entry": 0.7277,
    "level": 0.7233,
    "t0": 1798848665849,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "BTCUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 47129.25,
+   "level": 47021.51,
+   "t0": 1798853743551,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
