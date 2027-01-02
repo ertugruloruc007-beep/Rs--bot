@@ -1444,16 +1444,6 @@
  },
  "signals": [
   {
-   "sym": "STRKUSDT",
-   "kind": "yaklasiyor_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": 1,
-   "entry": 0.07277,
-   "level": 0.07239,
-   "t0": 1798848341730,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "XRPUSDT",
    "kind": "yaklasiyor_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1476,9 +1466,9 @@
  ],
  "stats": {
   "all": {
-   "n": 525,
+   "n": 526,
    "win": 268,
-   "sum": -36.10275454039429
+   "sum": -37.09217325689834
   },
   "kirdi_dip": {
    "n": 109,
@@ -1501,9 +1491,9 @@
    "sum": 21.850404735294887
   },
   "yaklasiyor_dip": {
-   "n": 97,
+   "n": 98,
    "win": 58,
-   "sum": 3.225575688675996
+   "sum": 2.2361569721719423
   },
   "yaklasiyor_zirve": {
    "n": 87,
