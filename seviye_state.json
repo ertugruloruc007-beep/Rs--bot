@@ -1055,19 +1055,15 @@
    "away": 0.7880547490667825,
    "retested": false,
    "t": 1798849541567
+  },
+  "2027-01-02|ENAUSDT|D|-1": {
+   "level": 0.1202,
+   "away": 0.8319467554076545,
+   "retested": false,
+   "t": 1798851051309
   }
  },
  "signals": [
-  {
-   "sym": "XRPUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 0.731,
-   "level": 0.7323,
-   "t0": 1798843546576,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
   {
    "sym": "XRPUSDT",
    "kind": "retest_dip",
@@ -1141,14 +1137,14 @@
  ],
  "stats": {
   "all": {
-   "n": 519,
-   "win": 265,
-   "sum": -38.05923368023167
+   "n": 520,
+   "win": 266,
+   "sum": -36.32188757900049
   },
   "kirdi_dip": {
-   "n": 108,
-   "win": 52,
-   "sum": -7.636645974319748
+   "n": 109,
+   "win": 53,
+   "sum": -5.899299873088562
   },
   "kirdi_zirve": {
    "n": 89,
