@@ -372,7 +372,6 @@
   }
  },
  "sent": {
-  "2026-12-25|SOLUSDT|D|retest_zirve": 1798196482,
   "2026-12-25|BNBUSDT|D|retest_zirve": 1798199758,
   "2026-12-25|LITUSDT|D|yaklasiyor_zirve": 1798231850,
   "2026-12-25|ONDOUSDT|D|kirdi_dip": 1798231850,
@@ -1418,23 +1417,12 @@
    "t": 1798869046381
   }
  },
- "signals": [
-  {
-   "sym": "BNBUSDT",
-   "kind": "retest_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 446.4,
-   "level": 447.4,
-   "t0": 1798880496033,
-   "base": "https://data-api.binance.vision/api/v3"
-  }
- ],
+ "signals": [],
  "stats": {
   "all": {
-   "n": 528,
+   "n": 529,
    "win": 268,
-   "sum": -38.26251881329625
+   "sum": -38.97936469143246
   },
   "kirdi_dip": {
    "n": 109,
@@ -1452,9 +1440,9 @@
    "sum": -29.307973545179337
   },
   "retest_dip": {
-   "n": 70,
+   "n": 71,
    "win": 39,
-   "sum": 21.477090922747472
+   "sum": 20.760245044611263
   },
   "yaklasiyor_dip": {
    "n": 99,
