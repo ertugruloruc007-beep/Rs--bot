@@ -1266,7 +1266,7 @@
   },
   "2027-01-02|ETHUSDT|D|-1": {
    "level": 1542.74,
-   "away": 2.3075826127539254,
+   "away": 2.442407664285626,
    "retested": false,
    "t": 1798848665849
   },
@@ -1465,16 +1465,6 @@
  },
  "signals": [
   {
-   "sym": "NEARUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 2.461,
-   "level": 2.467,
-   "t0": 1798894266687,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "PUMPUSDT",
    "kind": "retest_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1487,14 +1477,14 @@
  ],
  "stats": {
   "all": {
-   "n": 532,
-   "win": 271,
-   "sum": -37.118999014088295
+   "n": 533,
+   "win": 272,
+   "sum": -36.30632124082539
   },
   "kirdi_dip": {
-   "n": 110,
-   "win": 54,
-   "sum": -4.35382163488163
+   "n": 111,
+   "win": 55,
+   "sum": -3.5411438616187256
   },
   "kirdi_zirve": {
    "n": 89,
