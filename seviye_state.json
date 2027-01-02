@@ -211,7 +211,8 @@
   "2027-01-02|BTCUSDT|D|yaklasiyor_dip": 1798848072,
   "2027-01-02|ETHUSDT|D|yaklasiyor_dip": 1798848072,
   "2027-01-02|SOLUSDT|D|yaklasiyor_dip": 1798848072,
-  "2027-01-02|BNBUSDT|D|yaklasiyor_dip": 1798848072
+  "2027-01-02|BNBUSDT|D|yaklasiyor_dip": 1798848072,
+  "2027-01-02|STRKUSDT|D|yaklasiyor_dip": 1798848341
  },
  "breaks": {
   "2026-12-25|DIAUSDT|D|-1": {
@@ -1060,6 +1061,16 @@
    "entry": 449.0,
    "level": 447.4,
    "t0": 1798848072667,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "STRKUSDT",
+   "kind": "yaklasiyor_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": 1,
+   "entry": 0.07277,
+   "level": 0.07239,
+   "t0": 1798848341730,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
