@@ -553,7 +553,8 @@
   "2027-01-02|XRPUSDT|D|retest_dip": 1798891848,
   "2027-01-02|ETHUSDT|D|kirdi_dip": 1798892149,
   "2027-01-02|NEARUSDT|D|kirdi_dip": 1798894266,
-  "2027-01-02|PUMPUSDT|D|retest_dip": 1798901152
+  "2027-01-02|PUMPUSDT|D|retest_dip": 1798901152,
+  "2027-01-02|STRKUSDT|D|retest_dip": 1798902345
  },
  "breaks": {
   "2026-12-25|WLDUSDT|D|-1": {
@@ -1291,7 +1292,7 @@
   "2027-01-02|STRKUSDT|D|-1": {
    "level": 0.07239,
    "away": 1.864898466639025,
-   "retested": false,
+   "retested": true,
    "t": 1798848969851
   },
   "2027-01-02|HYPEUSDT|D|-1": {
@@ -1473,6 +1474,16 @@
    "level": 0.003506,
    "t0": 1798901152127,
    "base": "https://fapi.binance.com/fapi/v1"
+  },
+  {
+   "sym": "STRKUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 0.07238,
+   "level": 0.07239,
+   "t0": 1798902345376,
+   "base": "https://data-api.binance.vision/api/v3"
   }
  ],
  "stats": {
