@@ -372,8 +372,6 @@
   }
  },
  "sent": {
-  "2026-12-25|SOLUSDT|D|kirdi_zirve": 1798191951,
-  "2026-12-25|XRPUSDT|D|yaklasiyor_zirve": 1798191951,
   "2026-12-25|ETHUSDT|D|kirdi_zirve": 1798195861,
   "2026-12-25|SOLUSDT|D|retest_zirve": 1798196482,
   "2026-12-25|BNBUSDT|D|retest_zirve": 1798199758,
@@ -526,12 +524,6 @@
   "2027-01-02|BNBUSDT|D|retest_dip": 1798880496
  },
  "breaks": {
-  "2026-12-25|SOLUSDT|D|1": {
-   "level": 62.25,
-   "away": 0.658634538152605,
-   "retested": true,
-   "t": 1798191951283
-  },
   "2026-12-25|BNBUSDT|D|1": {
    "level": 471.9,
    "away": 0.6781097690188695,
