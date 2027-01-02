@@ -1,10 +1,7 @@
 {
  "version": 2,
  "signals": [],
- "sent": {
-  "ADAUSDT|low": 1798876858005,
-  "XRPUSDT|low": 1798876858005
- },
+ "sent": {},
  "stats": {
   "n": 1686,
   "win": 844,
