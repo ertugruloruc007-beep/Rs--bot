@@ -372,8 +372,6 @@
   }
  },
  "sent": {
-  "2026-12-25|ETHUSDT|D|yaklasiyor_zirve": 1798188948,
-  "2026-12-25|ZECUSDT|D|retest_zirve": 1798189274,
   "2026-12-25|BTCUSDT|D|yaklasiyor_zirve": 1798189848,
   "2026-12-25|SOLUSDT|D|kirdi_zirve": 1798191951,
   "2026-12-25|XRPUSDT|D|yaklasiyor_zirve": 1798191951,
@@ -525,15 +523,10 @@
   "2027-01-02|BNBUSDT|D|yaklasiyor_dip": 1798848072,
   "2027-01-02|STRKUSDT|D|yaklasiyor_dip": 1798848341,
   "2027-01-02|XRPUSDT|D|yaklasiyor_dip": 1798848665,
-  "2027-01-02|BTCUSDT|D|retest_dip": 1798853743
+  "2027-01-02|BTCUSDT|D|retest_dip": 1798853743,
+  "2027-01-02|BNBUSDT|D|retest_dip": 1798880496
  },
  "breaks": {
-  "2026-12-25|NEARUSDT|D|1": {
-   "level": 2.292,
-   "away": 0.08726003490402373,
-   "retested": false,
-   "t": 1798188948113
-  },
   "2026-12-25|SOLUSDT|D|1": {
    "level": 62.25,
    "away": 0.658634538152605,
@@ -1299,7 +1292,7 @@
   "2027-01-02|BNBUSDT|D|-1": {
    "level": 447.4,
    "away": 1.3410818059901655,
-   "retested": false,
+   "retested": true,
    "t": 1798848665849
   },
   "2027-01-02|BTCUSDT|D|-1": {
@@ -1453,7 +1446,18 @@
    "t": 1798869046381
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "BNBUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 446.4,
+   "level": 447.4,
+   "t0": 1798880496033,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 528,
