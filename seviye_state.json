@@ -519,7 +519,8 @@
   "2027-01-02|STRKUSDT|D|yaklasiyor_dip": 1798848341,
   "2027-01-02|XRPUSDT|D|yaklasiyor_dip": 1798848665,
   "2027-01-02|BTCUSDT|D|retest_dip": 1798853743,
-  "2027-01-02|BNBUSDT|D|retest_dip": 1798880496
+  "2027-01-02|BNBUSDT|D|retest_dip": 1798880496,
+  "2027-01-02|NEARUSDT|D|retest_dip": 1798889139
  },
  "breaks": {
   "2026-12-25|MSTRUSDT|D|1": {
@@ -1413,11 +1414,22 @@
   "2027-01-02|NEARUSDT|D|-1": {
    "level": 2.467,
    "away": 2.067288204296723,
-   "retested": false,
+   "retested": true,
    "t": 1798869046381
   }
  },
- "signals": [],
+ "signals": [
+  {
+   "sym": "NEARUSDT",
+   "kind": "retest_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 2.462,
+   "level": 2.467,
+   "t0": 1798889139843,
+   "base": "https://data-api.binance.vision/api/v3"
+  }
+ ],
  "stats": {
   "all": {
    "n": 529,
