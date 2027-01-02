@@ -549,24 +549,6 @@
   "2027-01-02|NEARUSDT|D|kirdi_dip": 1798894266
  },
  "breaks": {
-  "2026-12-25|MSTRUSDT|D|1": {
-   "level": 66.41,
-   "away": 0.015057973196815413,
-   "retested": false,
-   "t": 1798208449988
-  },
-  "2026-12-25|BIRBUSDT|D|1": {
-   "level": 0.1095,
-   "away": 1.1506849315068468,
-   "retested": false,
-   "t": 1798208449988
-  },
-  "2026-12-25|AAVEUSDT|D|1": {
-   "level": 96.67,
-   "away": 0.07241129616219424,
-   "retested": false,
-   "t": 1798208449988
-  },
   "2026-12-25|WLDUSDT|D|-1": {
    "level": 0.2545,
    "away": 0.3143418467583587,
@@ -1458,16 +1440,6 @@
  },
  "signals": [
   {
-   "sym": "ETHUSDT",
-   "kind": "kirdi_dip",
-   "nm": "d\u00fcn\u00fcn",
-   "d": -1,
-   "entry": 1534.8,
-   "level": 1542.74,
-   "t0": 1798892149019,
-   "base": "https://data-api.binance.vision/api/v3"
-  },
-  {
    "sym": "NEARUSDT",
    "kind": "kirdi_dip",
    "nm": "d\u00fcn\u00fcn",
@@ -1480,14 +1452,14 @@
  ],
  "stats": {
   "all": {
-   "n": 531,
-   "win": 270,
-   "sum": -38.66447725229523
+   "n": 532,
+   "win": 271,
+   "sum": -37.118999014088295
   },
   "kirdi_dip": {
-   "n": 109,
-   "win": 53,
-   "sum": -5.899299873088562
+   "n": 110,
+   "win": 54,
+   "sum": -4.35382163488163
   },
   "kirdi_zirve": {
    "n": 89,
