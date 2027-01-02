@@ -1,7 +1,16 @@
 {
  "version": 2,
- "signals": [],
- "sent": {},
+ "signals": [
+  {
+   "sym": "UNIUSDT",
+   "d": -1,
+   "entry": 4.378,
+   "t0": 1798899059736
+  }
+ ],
+ "sent": {
+  "UNIUSDT|low": 1798899059736
+ },
  "stats": {
   "n": 1686,
   "win": 844,
