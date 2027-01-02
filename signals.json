@@ -18,6 +18,12 @@
    "d": -1,
    "entry": 69.09,
    "t0": 1798857056107
+  },
+  {
+   "sym": "STRKUSDT",
+   "d": -1,
+   "entry": 0.07112,
+   "t0": 1798858238051
   }
  ],
  "sent": {
@@ -28,7 +34,7 @@
   "XRPUSDT|low": 1798843537555,
   "ZECUSDT|low": 1798856436929,
   "NEARUSDT|low": 1798849531922,
-  "STRKUSDT|low": 1798847438803,
+  "STRKUSDT|low": 1798858238051,
   "HYPEUSDT|low": 1798857056107,
   "ENAUSDT|low": 1798848961729,
   "PEPEUSDT|low": 1798853454511
