@@ -520,7 +520,8 @@
   "2027-01-02|BTCUSDT|D|retest_dip": 1798853743,
   "2027-01-02|BNBUSDT|D|retest_dip": 1798880496,
   "2027-01-02|NEARUSDT|D|retest_dip": 1798889139,
-  "2027-01-02|XRPUSDT|D|retest_dip": 1798891848
+  "2027-01-02|XRPUSDT|D|retest_dip": 1798891848,
+  "2027-01-02|ETHUSDT|D|kirdi_dip": 1798892149
  },
  "breaks": {
   "2026-12-25|MSTRUSDT|D|1": {
@@ -1437,6 +1438,16 @@
    "entry": 0.7217,
    "level": 0.7233,
    "t0": 1798891848479,
+   "base": "https://data-api.binance.vision/api/v3"
+  },
+  {
+   "sym": "ETHUSDT",
+   "kind": "kirdi_dip",
+   "nm": "d\u00fcn\u00fcn",
+   "d": -1,
+   "entry": 1534.8,
+   "level": 1542.74,
+   "t0": 1798892149019,
    "base": "https://data-api.binance.vision/api/v3"
   }
  ],
